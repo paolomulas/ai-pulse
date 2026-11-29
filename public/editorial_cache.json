@@ -15508,8 +15508,97 @@
       "retry_after": "2026-11-16T21:07:55.182250+00:00"
     },
     "4a925ee01de978814da3eb548ecb1d9aca777d08682d96e9e61646de4c23c33e": {
-      "fingerprint": "1ee566af549cfad075f3f63ddf01a39a2927083d85038c237bd13f9de453dfe0",
-      "retry_after": "2026-11-29T08:07:07.494684+00:00"
+      "fingerprint": "4e578899379cdb9f87dbbc8fbd778b6f19a938bfd296afa9e2189c0ec8d6f8fe",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Repomix: emballa l'intero repository in un unico file per l'IA",
+            "summary": "Repomix è uno strumento open source in TypeScript che raccoglie un intero repository di codice in un unico file ottimizzato per l'intelligenza artificiale, facilitando l'interazione con vari LLM.",
+            "why_it_matters": "Semplifica notevolmente il flusso di lavoro degli sviluppatori che desiderano alimentare assistenti IA con interi codebase senza dover gestire singoli file.",
+            "extended_analysis": "Lo sviluppo software moderno si avvale sempre più di modelli linguistici di grandi dimensioni per la generazione di codice, il debug e l'analisi. Tuttavia, condividere progetti complessi composti da decine o centinaia di file con strumenti come Claude, ChatGPT o DeepSeek può risultare macchinoso. Repomix risolve questa criticità aggregando l'intera struttura in un unico file strutturato in modo efficiente per i contesti IA.\n\nIl progetto, sviluppato in TypeScript e ospitato su GitHub, ha superato la soglia delle 29.500 stelle, evidenziando un forte interesse da parte della community di sviluppatori. La sua flessibilità consente l'integrazione con una vasta gamma di modelli e piattaforme, da Gemini a Llama e Grok.",
+            "context": "Con la diffusione dei Large Language Models nel ciclo di vita dello sviluppo software, la gestione del contesto di programmazione è diventata un fattore chiave per l'efficienza degli ingegneri.",
+            "key_takeaways": [
+              "Unisce un intero repository in un unico file compatibile con l'IA.",
+              "Compatibile con molteplici LLM tra cui Claude, ChatGPT e DeepSeek.",
+              "Progetto open source in TypeScript con oltre 29.500 stelle su GitHub."
+            ],
+            "highlights": [
+              "Sviluppato principalmente in TypeScript.",
+              "Ha raggiunto 29.500 stelle su GitHub."
+            ]
+          },
+          "en": {
+            "title": "Repomix: Pack Your Entire Codebase Into a Single AI-Ready File",
+            "summary": "Repomix is a powerful open-source tool designed to pack an entire code repository into a single, AI-optimized file, streamlining interactions with major language models.",
+            "why_it_matters": "It directly addresses the friction of feeding complex multi-file codebases into AI assistants, improving productivity for developers working with LLMs.",
+            "extended_analysis": "As developers increasingly rely on Large Language Models for code review, refactoring, and debugging, managing large repositories within prompt context windows remains a challenge. Repomix automates the consolidation of entire codebases into structured files tailored for tools like Claude, ChatGPT, DeepSeek, and Gemini.\n\nHosted on GitHub and written in TypeScript, the project has gained significant traction, accumulating over 29,500 stars. This widespread adoption reflects the growing demand for utilities that bridge traditional version control repositories and modern generative AI workflows.",
+            "context": "The integration of generative AI into software engineering workflows has created a strong need for efficient tools that format and transmit large volumes of source code to neural models.",
+            "key_takeaways": [
+              "Consolidates whole repositories into a single file for AI ingestion.",
+              "Supports a wide array of LLMs including Claude, ChatGPT, and Llama.",
+              "TypeScript-based project with over 29,500 stars on GitHub."
+            ],
+            "highlights": [
+              "Written in TypeScript.",
+              "Exceeded 29,500 GitHub stars."
+            ]
+          },
+          "es": {
+            "title": "Repomix: Empaqueta tu repositorio en un archivo apto para IA",
+            "summary": "Repomix es una herramienta que consolida repositorios de código completos en un único archivo optimizado para modelos de lenguaje y herramientas de inteligencia artificial.",
+            "why_it_matters": "Facilita la transferencia de bases de código complejas a asistentes de IA, resolviendo problemas de gestión de contexto para los desarrolladores.",
+            "extended_analysis": "A medida que los ingenieros de software integran los modelos de lenguaje en sus tareas diarias, compartir proyectos enteros compuestos por múltiples archivos puede volverse ineficiente. Repomix simplifica este proceso empaquetando todo el repositorio en un formato estructurado y fácil de leer para sistemas como Claude, ChatGPT y DeepSeek.\n\nEscrito en TypeScript y disponible en GitHub, el proyecto cuenta con más de 29.500 estrellas, lo que demuestra su alta aceptación y utilidad dentro de la comunidad de desarrollo de software.",
+            "context": "La creciente adopción de la inteligencia artificial generativa en la programación impulsa la creación de utilidades especializadas para optimizar el intercambio de código.",
+            "key_takeaways": [
+              "Empaqueta repositorios enteros en un solo archivo para IA.",
+              "Diseñado para funcionar con una amplia variedad de LLM.",
+              "Proyecto de código abierto en TypeScript con más de 29.500 estrellas."
+            ],
+            "highlights": [
+              "Desarrollado en TypeScript.",
+              "Más de 29.500 estrellas en GitHub."
+            ]
+          },
+          "zh-CN": {
+            "title": "Repomix：将整个代码仓库打包为适合AI的文件",
+            "summary": "Repomix 是一个强大的工具，可将整个代码仓库打包成一个针对人工智能优化的高效文件，便于与各大语言模型进行交互。",
+            "why_it_matters": "它有效解决了开发者在使用AI大模型时传输多文件复杂代码库的不便，提升了工作流效率。",
+            "extended_analysis": "随着大语言模型在软件开发中的广泛应用，如何将包含众多文件的复杂项目内容高效输入给AI工具成为了一个常见挑战。Repomix 通过将整个仓库整合为单一文件，完美适配了 Claude、ChatGPT、DeepSeek 等模型的上下文需求。\n\n该项目使用 TypeScript 编写并在 GitHub 上开源，目前已获得超过 29,500 颗星标，展现出极高的开发者关注度和实际应用价值。",
+            "context": "生成式人工智能在软件工程中的普及，催生了大量用于优化源代码传输与管理的辅助工具。",
+            "key_takeaways": [
+              "将完整代码仓库打包为单个AI友好型文件。",
+              "广泛支持 Claude、ChatGPT、DeepSeek 等主流大模型。",
+              "基于 TypeScript 开发，在 GitHub 上拥有超 29,500 星标。"
+            ],
+            "highlights": [
+              "使用 TypeScript 语言编写。",
+              "在 GitHub 上获得超过 29,500 颗星标。"
+            ]
+          },
+          "de": {
+            "title": "Repomix: Das gesamte Code-Repository in eine AI-Datei packen",
+            "summary": "Repomix ist ein leistungsstarkes Tool, das ein komplettes Code-Repository in eine einzige, für Künstliche Intelligenz optimierte Datei zusammenfasst.",
+            "why_it_matters": "Es erleichtert Entwicklern die Übergabe komplexer, mehrteiliger Codebasen an Sprachmodelle erheblich und optimiert den Arbeitsablauf.",
+            "extended_analysis": "Da Entwickler zunehmend Large Language Models für Code-Analysen und -Generierung nutzen, ist die effiziente Handhabung großer Projektstrukturen von entscheidender Bedeutung. Repomix fasst den gesamten Quellcode zusammen, sodass er nahtlos von Assistenten wie Claude, ChatGPT oder DeepSeek verarbeitet werden kann.\n\nDas in TypeScript geschriebene Open-Source-Projekt auf GitHub hat bereits über 29.500 Sterne erhalten, was die große Beliebtheit und den Nutzen in der Entwickler-Community unterstreicht.",
+            "context": "Die Einbindung generativer KI in die Softwareentwicklung erfordert spezialisierte Hilfsmittel, um den Austausch von Programmcode mit neuronalen Modellen zu erleichtern.",
+            "key_takeaways": [
+              "Fasst komplette Repositories in einer einzigen Datei für KI zusammen.",
+              "Unterstützt zahlreiche LLMs wie Claude, ChatGPT und Llama.",
+              "TypeScript-basiertes Projekt mit über 29.500 Sternen auf GitHub."
+            ],
+            "highlights": [
+              "Implementiert in TypeScript.",
+              "Über 29.500 GitHub-Sterne."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     },
     "5da9a95de14e592d935b175e57b6db6233feb2ef6963da3fadf3bec2d780003b": {
       "fingerprint": "e1cdd9173cf1bdf278b262b38b7b274e46b6d95d8755c81b8b82e2f1526af91d",
@@ -16879,7 +16968,7 @@
     },
     "e19fbb75eb44457e4dbe61ac0c57dd698fc70ccefdd1c171e2f4db8584de6c3d": {
       "fingerprint": "c055a898ee0c9e38ce8017583a99bd936892520a046586f80d78fca830b2c359",
-      "retry_after": "2026-11-23T03:04:34.490362+00:00"
+      "retry_after": "2026-11-29T16:27:13.241279+00:00"
     },
     "5341874158d4456a5c960451fe677bd04da960fbc11de657a14f586322700cd6": {
       "fingerprint": "8ee4c6cf1c65997403d2725ab076a362f34a45c6e6eac6d8d7e6dc53656edd6d",
@@ -17938,16 +18027,194 @@
     },
     "7772f4ab61e0897780cb9d7585a1f2ae6c5efdb7ec27b6afab2273a3ccc90537": {
       "fingerprint": "0b744a05e38bb8d6cf883b166532fc5ec366d619f7a6b5eae641890ebb7547d5",
-      "retry_after": "2026-11-29T02:55:33.318127+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Fabian Hedin di Lovable: oltre un milione di progetti a settimana",
+            "summary": "In questo episodio, il cofondatore e CTO di Lovable Fabian Hedin discute la crescita della piattaforma di vibe coding con sede a Stoccolma. Vengono esplorati traguardi commerciali e progetti settimanali, offrendo uno sguardo sul futuro della creazione software.",
+            "why_it_matters": "Comprendere come strumenti di sviluppo accessibili stiano cambiando la creazione di software permette di valutare il futuro della produttività tecnologica.",
+            "extended_analysis": "La conversazione con Fabian Hedin offre una prospettiva ravvicinata sull'evoluzione del vibe coding e sul successo di Lovable. Il podcast esamina come la piattaforma consenta a chiunque di realizzare prodotti e strumenti interni.\n\nL'analisi si concentra sulle implicazioni di una simile adozione di massa nel panorama tecnologico globale, evidenziando il ruolo di Stoccolma come hub innovativo. Resta da monitorare come questi volumi di progetti influenzeranno lo sviluppo software tradizionale.",
+            "context": "Il panorama attuale dello sviluppo software vede una crescente diffusione di strumenti di programmazione assistita e accessibile. L'ascesa di piattaforme orientate a un pubblico ampio riflette una domanda globale di automazione e prototipazione rapida.",
+            "key_takeaways": [
+              "Lovable gestisce oltre un milione di progetti a settimana.",
+              "La società ha raggiunto un ARR di 600 milioni di dollari.",
+              "Il cofondatore Fabian Hedin discute le prospettive del vibe coding."
+            ],
+            "highlights": [
+              "Ospite Fabian Hedin, cofondatore e CTO di Lovable.",
+              "Discussione sui traguardi di crescita della startup di Stoccolma."
+            ]
+          },
+          "en": {
+            "title": "Inside Lovable with CTO Fabian Hedin: 1M+ Weekly Projects",
+            "summary": "Fabian Hedin, co-founder and CTO of Lovable, joins The Cognitive Revolution to discuss the Stockholm-based vibe coding pioneer. The episode explores scaling past one million weekly projects and building internal tools and products.",
+            "why_it_matters": "Examining how modern development platforms empower broader audiences helps contextualize the shifting landscape of software creation and business tooling.",
+            "extended_analysis": "This episode provides an inside look at Lovable, detailing its journey as a vibe coding pioneer based in Stockholm. Fabian Hedin shares insights on empowering users to build products and internal tools regardless of traditional coding backgrounds.\n\nThe discussion highlights the scale of modern AI-assisted development tools and their potential impact on software creation workflows. Future observations will focus on how these platforms sustain adoption and transform digital creation.",
+            "context": "The software development ecosystem is rapidly adopting tools that lower technical barriers for building applications. Startups in this space are capturing significant market attention through rapid scaling and high demand.",
+            "key_takeaways": [
+              "Lovable reaches over one million projects per week.",
+              "The platform achieves a reported 600 million dollars ARR.",
+              "Fabian Hedin explains the vision behind empowering all creators."
+            ],
+            "highlights": [
+              "Featuring Fabian Hedin, co-founder and CTO of Lovable.",
+              "Insights into the Stockholm-based vibe coding movement."
+            ]
+          },
+          "es": {
+            "title": "Fabian Hedin de Lovable: Más de un millón de proyectos semanales",
+            "summary": "En este episodio, el cofundador y CTO de Lovable, Fabian Hedin, analiza el auge del vibe coding desde Estocolmo. La conversación examina cómo la plataforma impulsa a usuarios de todo tipo a crear productos y herramientas.",
+            "why_it_matters": "Analizar el crecimiento de plataformas accesibles permite entender la evolución en la creación de software y herramientas empresariales.",
+            "extended_analysis": "La entrevista con Fabian Hedin aborda el fenómeno de Lovable y su impacto en el desarrollo de software moderno. Se discute cómo la plataforma facilita la construcción de aplicaciones y herramientas internas para una audiencia amplia.\n\nEl análisis profundiza en las implicaciones del crecimiento acelerado de la startup y su enfoque en el vibe coding. Se prestará atención a cómo evoluciona la adopción de estas tecnologías en el ecosistema global.",
+            "context": "El sector tecnológico experimenta una demanda constante de herramientas que simplifiquen el desarrollo de software. Las soluciones orientadas a la accesibilidad están transformando la manera en que se conceptualizan las aplicaciones.",
+            "key_takeaways": [
+              "Lovable procesa más de un millón de proyectos por semana.",
+              "Se detalla un ARR de 600 millones de dólares.",
+              "Fabian Hedin reflexiona sobre el empoderamiento de los creadores."
+            ],
+            "highlights": [
+              "Invitado: Fabian Hedin, CTO y cofundador de Lovable.",
+              "Enfoque en el desarrollo de software y vibe coding."
+            ]
+          },
+          "zh-CN": {
+            "title": "对话Lovable CTO Fabian Hedin：每周超百万项目",
+            "summary": "本期节目邀请了斯德哥尔摩vibe coding先驱Lovable的联合创始人兼CTO Fabian Hedin。讨论涵盖了平台如何赋能所有人打造产品和内部工具，以及相关的业务里程碑。",
+            "why_it_matters": "了解易用开发平台的发展有助于评估软件创作与企业工具的未来走向。",
+            "extended_analysis": "本期播客深入探讨了Lovable的发展历程及其在vibe coding领域的实践。Fabian Hedin分享了平台如何让用户轻松构建产品和内部工具，展现了现代软件开发的新可能。\n\n分析指出，这类技术对扩大软件创造者群体的潜力巨大。未来值得关注其如何持续保持高速增长并影响传统开发模式。",
+            "context": "当前软件开发领域正迎来降低技术门槛工具的快速普及。市场对手工编码替代方案的需求持续增长，推动了相关创新企业的崛起。",
+            "key_takeaways": [
+              "Lovable每周处理超过一百万个项目。",
+              "公司达到了6亿美元的ARR规模。",
+              "Fabian Hedin探讨了赋能开发者的愿景。"
+            ],
+            "highlights": [
+              "嘉宾：Lovable联合创始人兼CTO Fabian Hedin。",
+              "探讨斯德哥尔摩vibe coding的发展与规模。"
+            ]
+          },
+          "de": {
+            "title": "Lovable-CTO Fabian Hedin: Über eine Million Projekte pro Woche",
+            "summary": "In dieser Episode spricht Fabian Hedin, Mitgründer und CTO von Lovable, über den Erfolg der Plattform im Bereich Vibe Coding. Es wird beleuchtet, wie Nutzer in die Lage versetzt werden, eigene Produkte und Tools zu entwickeln.",
+            "why_it_matters": "Die Betrachtung zugänglicher Entwicklungswerkzeuge hilft dabei, den Wandel in der Softwareerstellung und Geschäftsinstrumenten einzuordnen.",
+            "extended_analysis": "Das Gespräch mit Fabian Hedin bietet Einblicke in die Arbeit von Lovable als Vibe-Coding-Pionier aus Stockholm. Die Episode beleuchtet, wie die Plattform Anwendern das Erstellen von Produkten und internen Tools ermöglicht.\n\nIm Fokus stehen die Skalierung der Plattform und die Bedeutung neuer Entwicklungsansätze im globalen Technologieumfeld. Beobachtet wird, wie sich diese Werkzeuge auf traditionelle Entwicklungsprozesse auswirken.",
+            "context": "Das Software-Ökosystem verzeichnet eine zunehmende Verbreitung von Tools, die den Einstieg in die Programmierung erleichtern. Start-ups in diesem Bereich reagieren auf eine weltweite Nachfrage nach schnellerer und zugänglicherer Anwendungsentwicklung.",
+            "key_takeaways": [
+              "Lovable verzeichnet über eine Million Projekte pro Woche.",
+              "Die Plattform erreicht ein ARR von 600 Millionen US-Dollar.",
+              "Fabian Hedin erläutert den Ansatz des Vibe Codings."
+            ],
+            "highlights": [
+              "Zu Gast ist Fabian Hedin, Mitgründer und CTO von Lovable.",
+              "Einblicke in die Entwicklung der in Stockholm ansässigen Plattform."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 35,
+        "editor_pick_reason": ""
+      }
     },
     "ab2ababc8d21ffff70ffdad19e073bcbf380530ec5030372c8791b23d4999b46": {
       "fingerprint": "abe3a3ab138188e2ccaa23039cda3d283aa6ad4122ff26b90e5779b72ba9f4b7",
-      "retry_after": "2026-11-29T02:55:33.415389+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Scalare Lovable: Fabian Hedin racconta la crescita a 600M ARR",
+            "summary": "Il CTO di Lovable, Fabian Hedin, discute la rapida crescita della piattaforma a 600 milioni di dollari di ARR e un milione di progetti a settimana. L'episodio esplora come la drastica riduzione dei costi del software stia offrendo nuove opportunità ai creatori.",
+            "why_it_matters": "Comprendere le dinamiche di crescita di piattaforme con milioni di progetti settimanali aiuta a delineare il futuro dello sviluppo software e l'accesso alla creazione tecnologica per un pubblico più ampio.",
+            "extended_analysis": "In questo episodio del podcast The Cognitive Revolution, Fabian Hedin approfondisce la straordinaria traiettoria di crescita di Lovable, focalizzandosi sul traguardo dei 600 milioni di dollari di ARR e sul superamento di un milione di progetti creati a settimana.\n\nLa discussione si concentra sull'impatto della riduzione dei costi di sviluppo e su come questo fattore permetta a un numero sempre maggiore di persone di plasmare il mondo digitale. Vengono inoltre esaminate tematiche cruciali per il mercato attuale, tra cui l'adozione aziendale, l'automazione della sicurezza e gli strumenti strategici per la crescita del business.",
+            "context": "Il panorama tecnologico odierno vede una crescente spinta verso l'automazione e l'abbattimento delle barriere economiche nello sviluppo software. Piattaforme come Lovable riflettono la trasformazione in corso nel modo in cui le aziende e i singoli creatori realizzano applicazioni digitali.",
+            "key_takeaways": [
+              "Lovable ha raggiunto una scala significativa con un milione di progetti a settimana.",
+              "La riduzione drastica dei costi del software consente a nuovi creatori di sviluppare soluzioni.",
+              "L'episodio esamina l'adozione aziendale, la sicurezza automatizzata e la crescita del business."
+            ],
+            "highlights": [
+              "Intervista a Fabian Hedin, CTO di Lovable.",
+              "Discussione sulla crescita a 600M ARR e un milione di progetti settimanali."
+            ]
+          },
+          "en": {
+            "title": "Scaling Lovable: CTO Fabian Hedin on Reaching 600M ARR",
+            "summary": "Lovable CTO Fabian Hedin discusses the platform's rapid scale to $600M ARR and one million projects a week. The conversation explores how dramatically lower software costs are empowering a new wave of creators.",
+            "why_it_matters": "Analyzing platforms handling massive project volumes offers a clear window into how software development costs are dropping and reshaping digital creation for everyday users.",
+            "extended_analysis": "In this episode of The Cognitive Revolution, host and guest examine the remarkable mechanics behind Lovable's scaling to $600M ARR and over a million projects weekly. The conversation highlights the shifting economics of software creation, making it accessible to non-traditional developers.\n\nFurthermore, Hedin addresses critical aspects of enterprise integration, detailing automated security practices and tools specifically designed to foster business growth. The discussion provides a pragmatic look at the current intersection of automation, business scalability, and lowered barriers to entry in tech.",
+            "context": "The software industry is experiencing a profound shift toward low-barrier creation tools, allowing broader market segments to build applications. Examining enterprise adoption metrics provides insight into how modern platforms scale securely.",
+            "key_takeaways": [
+              "Lovable reached a scale of one million projects created per week.",
+              "Lower software creation costs are directly empowering new creators to build.",
+              "Enterprise adoption, automated security, and growth tools are central themes."
+            ],
+            "highlights": [
+              "Featuring Fabian Hedin, CTO of Lovable.",
+              "Insights into achieving $600M ARR and managing high project volumes."
+            ]
+          },
+          "es": {
+            "title": "Escalando Lovable: El CTO Fabian Hedin analiza los 600M de ARR",
+            "summary": "El CTO de Lovable, Fabian Hedin, analiza el rápido crecimiento de la plataforma hasta alcanzar los 600 millones de dólares en ARR y un millón de proyectos semanales. La charla explora cómo los menores costes de software empoderan a nuevos creadores.",
+            "why_it_matters": "Analizar plataformas con volúmenes masivos de proyectos permite comprender cómo la reducción de costes en el desarrollo de software está transformando la creación digital.",
+            "extended_analysis": "En este episodio de The Cognitive Revolution, Fabian Hedin detalla el meteórico ascenso de Lovable hasta los 600 millones de ARR y el hito de un millón de proyectos semanales. El debate se centra en cómo la caída drástica en los costes de desarrollo abre las puertas a una nueva generación de creadores.\n\nEl episodio también aborda cuestiones fundamentales para el sector empresarial, como la adopción corporativa, las prácticas de seguridad automatizadas y las herramientas orientadas al crecimiento comercial. Una mirada detallada a la evolución de las plataformas de desarrollo modernas.",
+            "context": "El ecosistema tecnológico actual busca constantemente democratizar el desarrollo mediante la reducción de barreras económicas. Comprender cómo las empresas adoptan estas soluciones revela las tendencias clave en escalabilidad y seguridad.",
+            "key_takeaways": [
+              "Lovable procesa más de un millón de proyectos a la semana.",
+              "La reducción de costes permite que nuevos perfiles actúen como creadores de software.",
+              "Se discuten la adopción empresarial, la seguridad automatizada y el crecimiento."
+            ],
+            "highlights": [
+              "Entrevista a Fabian Hedin, CTO de Lovable.",
+              "Análisis del crecimiento hasta 600 millones de ARR y un millón de proyectos semanales."
+            ]
+          },
+          "zh-CN": {
+            "title": "扩展 Lovable：CTO Fabian Hedin 谈 6 亿美元 ARR 与业务规模化",
+            "summary": "Lovable 首席技术官 Fabian Hedin 探讨了该平台迅速扩展至 6 亿美元 ARR 以及每周处理 100 万个项目的历程。访谈深入探讨了软件成本的大幅降低如何赋能新一代创作者。",
+            "why_it_matters": "了解处理海量项目的平台发展轨迹，有助于洞察软件开发成本下降如何重塑数字创造力以及企业的技术采纳趋势。",
+            "extended_analysis": "在本期《The Cognitive Revolution》播客中，Lovable CTO Fabian Hedin 分享了公司如何实现 6 亿美元 ARR 并在每周达到 100 万个项目的快速规模化。讨论重点关注了软件开发成本急剧下降所带来的深远影响，使得更多人能够参与到数字世界的构建中。\n\n此外，访谈还涉及企业级市场的采纳路径、自动化安全实践以及推动业务增长的具体工具。整期节目为观察当前软件自动化与商业扩展的交汇点提供了务实的视角。",
+            "context": "当前的软件行业正朝着更低的开发门槛和更高的自动化程度发展。分析高增长平台的商业与安全实践，为了解现代技术生态的扩张提供了重要参考。",
+            "key_takeaways": [
+              "Lovable 的周项目创建量达到了 100 万个的规模。",
+              "软件开发成本的大幅降低为新创作者提供了有力支持。",
+              "探讨了企业级采纳、自动化安全和业务增长工具等核心议题。"
+            ],
+            "highlights": [
+              "嘉宾：Lovable CTO Fabian Hedin。",
+              "讨论了达到 6 亿美元 ARR 和每周百万级项目的规模化历程。"
+            ]
+          },
+          "de": {
+            "title": "Lovable skalieren: CTO Fabian Hedin über 600M ARR und Projektwachstum",
+            "summary": "Lovable-CTO Fabian Hedin diskutiert das schnelle Wachstum der Plattform auf 600 Millionen Dollar ARR und eine Million Projekte pro Woche. Die Episode beleuchtet, wie drastisch gesunkene Softwarekosten neue Entwickler befähigen.",
+            "why_it_matters": "Die Analyse von Plattformen mit massiven Projektvolumina zeigt, wie sinkende Entwicklungskosten die digitale Erstellung für ein breiteres Publikum zugänglich machen.",
+            "extended_analysis": "In dieser Episode von The Cognitive Revolution spricht Fabian Hedin über die bemerkenswerte Skalierung von Lovable hin zu 600 Millionen Dollar ARR und der Marke von einer Million Projekten pro Woche. Im Mittelpunkt stehen die veränderten wirtschaftlichen Rahmenbedingungen der Softwareentwicklung.\n\nZudem werden kritische Themen der Unternehmensintegration beleuchtet, darunter die Einführung in Unternehmen, automatisierte Sicherheitsverfahren und strategische Tools für das Geschäftswachstum. Die Diskussion bietet einen fundierten Einblick in die aktuellen Trends rund um Automatisierung und Skalierbarkeit.",
+            "context": "Die Softwarebranche erlebt einen Wandel hin zu barriereärmeren Erstellungswerkzeugen. Die Betrachtung von Unternehmensadoption und Sicherheitsstandards verdeutlicht, wie moderne Plattformen verlässlich wachsen.",
+            "key_takeaways": [
+              "Lovable erreicht ein Volumen von einer Million Projekten pro Woche.",
+              "Gesunkene Softwarekosten ermöglichen es neuen Entwicklern, eigene Lösungen zu bauen.",
+              "Unternehmensadoption, automatisierte Sicherheit und Wachstumstools stehen im Fokus."
+            ],
+            "highlights": [
+              "Zu Gast ist Fabian Hedin, CTO von Lovable.",
+              "Einblicke in das Erreichen von 600M ARR und hohe Projektzahlen."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 45,
+        "editor_pick_reason": ""
+      }
     }
   },
   "daily": {
     "date": "2026-11-29",
-    "count": 3,
+    "count": 6,
     "picks": 1
   }
 }
