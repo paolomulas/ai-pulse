@@ -5220,97 +5220,8 @@
       "retry_after": "2026-11-04T09:19:59.264487+00:00"
     },
     "853c63f738f0cecf3b918959597f2fe6b45198d548e4fb968b54eebfaeac3990": {
-      "fingerprint": "c3754120afdfe4c5c69df358f481c3387b317ef64330c970824d039f98281351",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "Memoria persistente tra sessioni per agenti IA con claude-mem",
-            "summary": "Il progetto open source claude-mem su GitHub introduce una memoria persistente tra le sessioni per agenti di intelligenza artificiale. Cattura l'attività della sessione, la comprime tramite IA e la ripropone come contesto utile nelle sessioni future.",
-            "why_it_matters": "Risolve il limite dei contesti isolati tra le diverse sessioni degli agenti, migliorando la continuità operativa in strumenti come Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot e OpenCode.",
-            "extended_analysis": "Lo sviluppo di agenti di IA capaci di operare su sessioni multiple richiede soluzioni efficaci per la gestione dello storico e della memoria. Il repository TypeScript thedotmack/claude-mem affronta questo problema catturando le azioni dell'agente, comprimendole e iniettando il contesto rilevante nei flussi successivi.\n\nCon un ampio consenso registrato su GitHub, questo approccio mira a superare la frammentazione delle conversazioni e delle attività di programmazione o automazione. Resta da osservare come evolveranno l'efficienza della compressione e la compatibilità con i vari strumenti supportati.",
-            "context": "Nel panorama attuale degli strumenti di sviluppo basati su IA, la gestione del contesto a lungo termine rappresenta una sfida tecnica rilevante per mantenere coerenza e ridurre la ripetitività.",
-            "key_takeaways": [
-              "Cattura e compressione tramite IA delle attività di sessione degli agenti.",
-              "Iniezione di contesto mirato nelle sessioni future.",
-              "Compattezza e supporto per molteplici ambienti come Claude Code, Codex, Copilot e altri."
-            ],
-            "highlights": [
-              "Implementato in TypeScript.",
-              "Supporta diversi assistenti tra cui Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot e OpenCode."
-            ]
-          },
-          "en": {
-            "title": "Persistent cross-session context for AI agents with claude-mem",
-            "summary": "The open-source project claude-mem on GitHub provides persistent context across sessions for AI agents. It captures session activity, compresses it using AI, and injects relevant context into future interactions.",
-            "why_it_matters": "It addresses session fragmentation by allowing AI agents to retain history and operational continuity across multiple tools like Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, and OpenCode.",
-            "extended_analysis": "Maintaining coherent context across multiple sessions remains a key engineering challenge for AI coding and automation agents. The thedotmack/claude-mem project tackles this by recording agent actions, summarizing them via AI, and restoring pertinent background information when new sessions begin.\n\nBacked by substantial community attention on GitHub, this tool highlights a growing demand for session state management. Observers will monitor how compression accuracy scales and how effectively it integrates across its diverse ecosystem of supported platforms.",
-            "context": "As AI assistants become more deeply integrated into developer workflows, bridging the memory gap between isolated sessions is critical for complex, multi-step tasks.",
-            "key_takeaways": [
-              "Captures agent activity and compresses data using AI.",
-              "Injects context automatically into future sessions.",
-              "Designed to work with multiple platforms including Claude Code, Codex, and Copilot."
-            ],
-            "highlights": [
-              "Written in TypeScript.",
-              "Compatible with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode, and more."
-            ]
-          },
-          "es": {
-            "title": "Contexto persistente entre sesiones para agentes de IA con claude-mem",
-            "summary": "El proyecto de código abierto claude-mem en GitHub introduce memoria persistente entre sesiones para agentes de IA. Captura la actividad, la comprime mediante IA y reinyecta el contexto relevante en futuras interacciones.",
-            "why_it_matters": "Soluciona la fragmentación de memoria entre sesiones de agentes, mejorando la continuidad operativa en herramientas como Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot y OpenCode.",
-            "extended_analysis": "La persistencia del contexto es fundamental para que los agentes de desarrollo y automatización mantengan la coherencia a lo largo del tiempo. El repositorio claude-mem registra las acciones de las sesiones, las procesa con IA y suministra información de contexto relevante para usos futuros.\n\nCon un destacado respaldo en GitHub, este enfoque busca superar las limitaciones de las sesiones aisladas. Será clave observar el rendimiento de la compresión de datos y su integración con los distintos entornos soportados.",
-            "context": "En el ecosistema actual de asistentes de IA, la gestión eficiente del historial entre sesiones independientes sigue siendo un área clave de optimización técnica.",
-            "key_takeaways": [
-              "Captura y compresión mediante IA de la actividad de las sesiones.",
-              "Inyección automática de contexto en interacciones futuras.",
-              "Compatibilidad con múltiples plataformas como Claude Code, Codex y Copilot."
-            ],
-            "highlights": [
-              "Desarrollado en TypeScript.",
-              "Compatible con Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode y más."
-            ]
-          },
-          "zh-CN": {
-            "title": "使用 claude-mem 为 AI 代理实现跨会话持久上下文",
-            "summary": "GitHub 上的开源项目 claude-mem 为 AI 代理引入了跨会话的持久上下文功能。它捕获会话活动，通过 AI 进行压缩，并将相关上下文注入到未来的会话中。",
-            "why_it_matters": "它解决了代理在不同会话之间上下文隔离的问题，提升了 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot 和 OpenCode 等工具的操作连贯性。",
-            "extended_analysis": "在多会话场景下保持 AI 代理的上下文一致性是一项重要的工程挑战。thedotmack/claude-mem 项目通过记录代理的操作、利用 AI 进行摘要并为后续会话注入关键背景信息来应对这一问题。\n\n该项目在 GitHub 上受到了广泛关注，反映出开发者对会话状态管理的需求日益增长。未来值得关注其压缩效率以及在各种受支持平台上的集成表现。",
-            "context": "随着 AI 辅助工具在开发工作流中的深入应用，跨越隔离会话的长期记忆管理对于处理复杂任务至关重要。",
-            "key_takeaways": [
-              "捕获代理活动并通过 AI 压缩数据。",
-              "将相关背景信息自动注入未来会话。",
-              "支持 Claude Code、Codex、Copilot 等多个平台。"
-            ],
-            "highlights": [
-              "使用 TypeScript 编写。",
-              "支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等工具。"
-            ]
-          },
-          "de": {
-            "title": "Persistenter Sitzungskontext für KI-Agenten mit claude-mem",
-            "summary": "Das Open-Source-Projekt claude-mem auf GitHub ermöglicht einen sitzungsübergreifenden, persistenten Kontext für KI-Agenten. Es erfasst Sitzungsaktivitäten, komprimiert diese mittels KI und injiziert relevanten Kontext in zukünftige Sitzungen.",
-            "why_it_matters": "Es überwindet die Grenzen isolierter Sitzungen und verbessert die operationelle Kontinuität von Agenten in Werkzeugen wie Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot und OpenCode.",
-            "extended_analysis": "Die Verwaltung des langfristigen Kontexts ist eine zentrale technische Herausforderung für KI-gestützte Entwicklungs- und Automatisierungsagenten. Das TypeScript-Repository thedotmack/claude-mem erfasst Agentenaktionen, komprimiert die Daten und stellt bei neuen Sitzungen den nötigen Hintergrund bereit.\n\nDas Projekt verzeichnet auf GitHub großes Interesse und zeigt den Bedarf an effektivem Sitzungs-State-Management. Beobachter werden verfolgen, wie sich die Komprimierungsgenauigkeit und die Integration in die verschiedenen unterstützten Plattformen weiterentwickeln.",
-            "context": "Im Bereich der KI-Assistenzsysteme ist die nahtlose Übergabe von Sitzungsinformationen entscheidend, um die Konsistenz bei komplexen, mehrstufigen Aufgaben zu wahren.",
-            "key_takeaways": [
-              "Erfassung und KI-gestützte Komprimierung von Sitzungsaktivitäten.",
-              "Automatische Injektion von relevantem Kontext in zukünftige Sitzungen.",
-              "Unterstützung für Umgebungen wie Claude Code, Codex, Copilot und weitere."
-            ],
-            "highlights": [
-              "Implementiert in TypeScript.",
-              "Kompatibel mit Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode und mehr."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 70,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "5b462f15334061f3aada495a832b8714a394f090d533aa2372d2d622f59b45b8",
+      "retry_after": "2026-11-30T00:54:18.558971+00:00"
     },
     "1a6a0943de758c3d2c463522c2482e3dc3dbc2dd514f119024154afda058f673": {
       "fingerprint": "27ff6f3d2b1c9cd6bec659864de3851c3b3b397ae7aa4f7bcf4c5c732dfd32d9",
@@ -15508,97 +15419,8 @@
       "retry_after": "2026-11-16T21:07:55.182250+00:00"
     },
     "4a925ee01de978814da3eb548ecb1d9aca777d08682d96e9e61646de4c23c33e": {
-      "fingerprint": "4e578899379cdb9f87dbbc8fbd778b6f19a938bfd296afa9e2189c0ec8d6f8fe",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "Repomix: emballa l'intero repository in un unico file per l'IA",
-            "summary": "Repomix è uno strumento open source in TypeScript che raccoglie un intero repository di codice in un unico file ottimizzato per l'intelligenza artificiale, facilitando l'interazione con vari LLM.",
-            "why_it_matters": "Semplifica notevolmente il flusso di lavoro degli sviluppatori che desiderano alimentare assistenti IA con interi codebase senza dover gestire singoli file.",
-            "extended_analysis": "Lo sviluppo software moderno si avvale sempre più di modelli linguistici di grandi dimensioni per la generazione di codice, il debug e l'analisi. Tuttavia, condividere progetti complessi composti da decine o centinaia di file con strumenti come Claude, ChatGPT o DeepSeek può risultare macchinoso. Repomix risolve questa criticità aggregando l'intera struttura in un unico file strutturato in modo efficiente per i contesti IA.\n\nIl progetto, sviluppato in TypeScript e ospitato su GitHub, ha superato la soglia delle 29.500 stelle, evidenziando un forte interesse da parte della community di sviluppatori. La sua flessibilità consente l'integrazione con una vasta gamma di modelli e piattaforme, da Gemini a Llama e Grok.",
-            "context": "Con la diffusione dei Large Language Models nel ciclo di vita dello sviluppo software, la gestione del contesto di programmazione è diventata un fattore chiave per l'efficienza degli ingegneri.",
-            "key_takeaways": [
-              "Unisce un intero repository in un unico file compatibile con l'IA.",
-              "Compatibile con molteplici LLM tra cui Claude, ChatGPT e DeepSeek.",
-              "Progetto open source in TypeScript con oltre 29.500 stelle su GitHub."
-            ],
-            "highlights": [
-              "Sviluppato principalmente in TypeScript.",
-              "Ha raggiunto 29.500 stelle su GitHub."
-            ]
-          },
-          "en": {
-            "title": "Repomix: Pack Your Entire Codebase Into a Single AI-Ready File",
-            "summary": "Repomix is a powerful open-source tool designed to pack an entire code repository into a single, AI-optimized file, streamlining interactions with major language models.",
-            "why_it_matters": "It directly addresses the friction of feeding complex multi-file codebases into AI assistants, improving productivity for developers working with LLMs.",
-            "extended_analysis": "As developers increasingly rely on Large Language Models for code review, refactoring, and debugging, managing large repositories within prompt context windows remains a challenge. Repomix automates the consolidation of entire codebases into structured files tailored for tools like Claude, ChatGPT, DeepSeek, and Gemini.\n\nHosted on GitHub and written in TypeScript, the project has gained significant traction, accumulating over 29,500 stars. This widespread adoption reflects the growing demand for utilities that bridge traditional version control repositories and modern generative AI workflows.",
-            "context": "The integration of generative AI into software engineering workflows has created a strong need for efficient tools that format and transmit large volumes of source code to neural models.",
-            "key_takeaways": [
-              "Consolidates whole repositories into a single file for AI ingestion.",
-              "Supports a wide array of LLMs including Claude, ChatGPT, and Llama.",
-              "TypeScript-based project with over 29,500 stars on GitHub."
-            ],
-            "highlights": [
-              "Written in TypeScript.",
-              "Exceeded 29,500 GitHub stars."
-            ]
-          },
-          "es": {
-            "title": "Repomix: Empaqueta tu repositorio en un archivo apto para IA",
-            "summary": "Repomix es una herramienta que consolida repositorios de código completos en un único archivo optimizado para modelos de lenguaje y herramientas de inteligencia artificial.",
-            "why_it_matters": "Facilita la transferencia de bases de código complejas a asistentes de IA, resolviendo problemas de gestión de contexto para los desarrolladores.",
-            "extended_analysis": "A medida que los ingenieros de software integran los modelos de lenguaje en sus tareas diarias, compartir proyectos enteros compuestos por múltiples archivos puede volverse ineficiente. Repomix simplifica este proceso empaquetando todo el repositorio en un formato estructurado y fácil de leer para sistemas como Claude, ChatGPT y DeepSeek.\n\nEscrito en TypeScript y disponible en GitHub, el proyecto cuenta con más de 29.500 estrellas, lo que demuestra su alta aceptación y utilidad dentro de la comunidad de desarrollo de software.",
-            "context": "La creciente adopción de la inteligencia artificial generativa en la programación impulsa la creación de utilidades especializadas para optimizar el intercambio de código.",
-            "key_takeaways": [
-              "Empaqueta repositorios enteros en un solo archivo para IA.",
-              "Diseñado para funcionar con una amplia variedad de LLM.",
-              "Proyecto de código abierto en TypeScript con más de 29.500 estrellas."
-            ],
-            "highlights": [
-              "Desarrollado en TypeScript.",
-              "Más de 29.500 estrellas en GitHub."
-            ]
-          },
-          "zh-CN": {
-            "title": "Repomix：将整个代码仓库打包为适合AI的文件",
-            "summary": "Repomix 是一个强大的工具，可将整个代码仓库打包成一个针对人工智能优化的高效文件，便于与各大语言模型进行交互。",
-            "why_it_matters": "它有效解决了开发者在使用AI大模型时传输多文件复杂代码库的不便，提升了工作流效率。",
-            "extended_analysis": "随着大语言模型在软件开发中的广泛应用，如何将包含众多文件的复杂项目内容高效输入给AI工具成为了一个常见挑战。Repomix 通过将整个仓库整合为单一文件，完美适配了 Claude、ChatGPT、DeepSeek 等模型的上下文需求。\n\n该项目使用 TypeScript 编写并在 GitHub 上开源，目前已获得超过 29,500 颗星标，展现出极高的开发者关注度和实际应用价值。",
-            "context": "生成式人工智能在软件工程中的普及，催生了大量用于优化源代码传输与管理的辅助工具。",
-            "key_takeaways": [
-              "将完整代码仓库打包为单个AI友好型文件。",
-              "广泛支持 Claude、ChatGPT、DeepSeek 等主流大模型。",
-              "基于 TypeScript 开发，在 GitHub 上拥有超 29,500 星标。"
-            ],
-            "highlights": [
-              "使用 TypeScript 语言编写。",
-              "在 GitHub 上获得超过 29,500 颗星标。"
-            ]
-          },
-          "de": {
-            "title": "Repomix: Das gesamte Code-Repository in eine AI-Datei packen",
-            "summary": "Repomix ist ein leistungsstarkes Tool, das ein komplettes Code-Repository in eine einzige, für Künstliche Intelligenz optimierte Datei zusammenfasst.",
-            "why_it_matters": "Es erleichtert Entwicklern die Übergabe komplexer, mehrteiliger Codebasen an Sprachmodelle erheblich und optimiert den Arbeitsablauf.",
-            "extended_analysis": "Da Entwickler zunehmend Large Language Models für Code-Analysen und -Generierung nutzen, ist die effiziente Handhabung großer Projektstrukturen von entscheidender Bedeutung. Repomix fasst den gesamten Quellcode zusammen, sodass er nahtlos von Assistenten wie Claude, ChatGPT oder DeepSeek verarbeitet werden kann.\n\nDas in TypeScript geschriebene Open-Source-Projekt auf GitHub hat bereits über 29.500 Sterne erhalten, was die große Beliebtheit und den Nutzen in der Entwickler-Community unterstreicht.",
-            "context": "Die Einbindung generativer KI in die Softwareentwicklung erfordert spezialisierte Hilfsmittel, um den Austausch von Programmcode mit neuronalen Modellen zu erleichtern.",
-            "key_takeaways": [
-              "Fasst komplette Repositories in einer einzigen Datei für KI zusammen.",
-              "Unterstützt zahlreiche LLMs wie Claude, ChatGPT und Llama.",
-              "TypeScript-basiertes Projekt mit über 29.500 Sternen auf GitHub."
-            ],
-            "highlights": [
-              "Implementiert in TypeScript.",
-              "Über 29.500 GitHub-Sterne."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 75,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "edc65a3b1ed32197367648819a3f1bfaac99463f56e85eb27337b37034496721",
+      "retry_after": "2026-11-30T00:54:18.423442+00:00"
     },
     "5da9a95de14e592d935b175e57b6db6233feb2ef6963da3fadf3bec2d780003b": {
       "fingerprint": "e1cdd9173cf1bdf278b262b38b7b274e46b6d95d8755c81b8b82e2f1526af91d",
@@ -16774,7 +16596,7 @@
     },
     "3e32bae570ff21ee59e510c657138291c10e18dd5aba048c9dfb1703176c3b65": {
       "fingerprint": "5a63a9b04e428f28064624da26a8bb8b50822400e08e5a83f5d48fdb2deb89b8",
-      "retry_after": "2026-11-28T19:07:58.153757+00:00"
+      "retry_after": "2026-11-30T00:54:18.485264+00:00"
     },
     "b49099cde7e97e60f531fdab0739ace017515f672d5de4fd5e17e7dadf65f19d": {
       "fingerprint": "b91739a14a724a9576bcb9dcb7062a6a5b8b93a9132f60486f9f84fa8c6a5970",
@@ -16971,8 +16793,8 @@
       "retry_after": "2026-11-29T16:27:13.241279+00:00"
     },
     "5341874158d4456a5c960451fe677bd04da960fbc11de657a14f586322700cd6": {
-      "fingerprint": "8ee4c6cf1c65997403d2725ab076a362f34a45c6e6eac6d8d7e6dc53656edd6d",
-      "retry_after": "2026-11-26T02:13:36.615777+00:00"
+      "fingerprint": "648fb503b3d462655438c375b1ebe9016f9ec400db25230ea8ae7a5c80b0a6b8",
+      "retry_after": "2026-11-30T00:54:18.340372+00:00"
     },
     "03465724b88b0cc08e0a5ae9483bc1e9585ff8591a35ba6673e019752e0e92f1": {
       "fingerprint": "b9cfcc7d197327a8a40bb881660a99c25152b130a2ee24863d82e6ce12ceff4c",
