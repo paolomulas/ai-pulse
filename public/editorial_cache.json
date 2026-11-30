@@ -15419,8 +15419,8 @@
       "retry_after": "2026-11-16T21:07:55.182250+00:00"
     },
     "4a925ee01de978814da3eb548ecb1d9aca777d08682d96e9e61646de4c23c33e": {
-      "fingerprint": "edc65a3b1ed32197367648819a3f1bfaac99463f56e85eb27337b37034496721",
-      "retry_after": "2026-11-30T00:54:18.423442+00:00"
+      "fingerprint": "e3629afe5d34068faff270ec08b8f87c6d545c2d88cb94b51ea44efc1d196546",
+      "retry_after": "2026-11-30T07:20:51.124670+00:00"
     },
     "5da9a95de14e592d935b175e57b6db6233feb2ef6963da3fadf3bec2d780003b": {
       "fingerprint": "e1cdd9173cf1bdf278b262b38b7b274e46b6d95d8755c81b8b82e2f1526af91d",
@@ -16009,8 +16009,8 @@
       "retry_after": "2026-11-19T06:23:09.494657+00:00"
     },
     "385c19a396dc45aecd3c0d0d445d56254a65afa4574977c1d6e200599b99bcf3": {
-      "fingerprint": "db1165e66a9b0196f4a474437e9fa33c554a120cdf145ea42972f16102a9f05b",
-      "retry_after": "2026-11-23T07:43:06.186433+00:00"
+      "fingerprint": "6fadc10218fae4ef6a6ca6f5df2c448383cc7fd7eef947cbdc2b56443e9fcae6",
+      "retry_after": "2026-11-30T07:20:51.250828+00:00"
     },
     "e36f272acbd4b27f2348e1a0a3179001100d92f50f4886c500461bd0a2d4bf29": {
       "fingerprint": "d1b53669de9155686f3a913379115722f1ccbd76f88db8a3baba4fdbb37c86cc",
@@ -16596,7 +16596,7 @@
     },
     "3e32bae570ff21ee59e510c657138291c10e18dd5aba048c9dfb1703176c3b65": {
       "fingerprint": "5a63a9b04e428f28064624da26a8bb8b50822400e08e5a83f5d48fdb2deb89b8",
-      "retry_after": "2026-11-30T00:54:18.485264+00:00"
+      "retry_after": "2026-11-30T07:20:51.184123+00:00"
     },
     "b49099cde7e97e60f531fdab0739ace017515f672d5de4fd5e17e7dadf65f19d": {
       "fingerprint": "b91739a14a724a9576bcb9dcb7062a6a5b8b93a9132f60486f9f84fa8c6a5970",
@@ -18032,11 +18032,15 @@
         "relevance_score": 45,
         "editor_pick_reason": ""
       }
+    },
+    "e299630b866e2d7ebb7f543050983e5dd910dbcd47a219178da9f4e988c6a6ce": {
+      "fingerprint": "d2de9eade967eb81c774b3ab2637e916713ad11a3f92b69d11565165b1dafb5a",
+      "retry_after": "2026-11-30T07:20:51.051032+00:00"
     }
   },
   "daily": {
-    "date": "2026-11-29",
-    "count": 6,
-    "picks": 1
+    "date": "2026-11-30",
+    "count": 0,
+    "picks": 0
   }
 }
