@@ -18423,97 +18423,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "abce8ee3b82dc5d82e567ce0b671abfb18b8d876c7a536fcf4c389a92a736ac5",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "LibreChat: Piattaforma IA Open Source e Self-Hosted",
-            "summary": "LibreChat è una piattaforma di intelligenza artificiale open source e self-hosted che offre un accesso unificato a molteplici modelli, inclusi OpenAI, Claude, Gemini, DeepSeek e modelli locali. La soluzione include funzionalità avanzate come agenti, supporto MCP, interprete di codice e accesso multi-utente.",
-            "why_it_matters": "Questo progetto offre un controllo centralizzato e flessibile sull'utilizzo dell'intelligenza artificiale, consentendo agli utenti di gestire vari modelli avanzati e locali in un unico ambiente protetto.",
-            "extended_analysis": "La piattaforma si distingue nel panorama open source per l'integrazione di strumenti complessi come subagenti, capacità di navigazione web, memoria, progetti e generazione di contenuti multimediali come voce e immagini. Sviluppato in TypeScript, il repository GitHub ha raggiunto una notevole popolarità con oltre 47.000 stelle.\n\nNel contesto attuale, in cui la privacy dei dati e la diversificazione dei modelli linguistici sono priorità cruciali, le soluzioni self-hosted come LibreChat offrono un'alternativa solida per le organizzazioni e gli sviluppatori che desiderano mantenere il controllo totale della propria infrastruttura IA.",
-            "context": "Il panorama delle interfacce IA open source sta evolvendo rapidamente per soddisfare la crescente domanda di interoperabilità tra diversi provider commerciali e modelli locali.",
-            "key_takeaways": [
-              "Accesso unificato a molteplici modelli commerciali e locali.",
-              "Architettura self-hosted con supporto per la sicurezza multi-utente.",
-              "Inclusione di funzionalità avanzate come agenti, memoria e interprete di codice."
-            ],
-            "highlights": [
-              "Piattaforma open source scritta in TypeScript.",
-              "Oltre 47.000 stelle registrate sul repository GitHub."
-            ]
-          },
-          "en": {
-            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
-            "summary": "LibreChat is an open-source, self-hosted AI platform providing unified access to multiple models, including OpenAI, Claude, Gemini, DeepSeek, and local alternatives. It features advanced capabilities such as agents, subagents, MCP support, code interpreter, web search, and secure multi-user access.",
-            "why_it_matters": "The platform delivers centralized control and flexibility for interacting with diverse AI technologies, bridging commercial APIs and local models within a single secure environment.",
-            "extended_analysis": "Designed for versatility, LibreChat incorporates sophisticated elements like memory, projects, scheduled chats, and multimodal support for voice and image generation. Built using TypeScript, the project has garnered significant attention within the developer community, surpassing 47,000 stars on GitHub.\n\nAs organizations and individuals increasingly seek alternatives to vendor lock-in and demand strict data governance, self-hosted integration layers have become essential tools for managing complex AI workflows without compromising privacy.",
-            "context": "The demand for unified, privacy-focused interfaces capable of routing prompts to various foundational models continues to drive open-source software adoption.",
-            "key_takeaways": [
-              "Unified gateway for major commercial and local AI models.",
-              "Self-hosted deployment ensuring secure multi-user access.",
-              "Advanced tooling including agents, code execution, and web search."
-            ],
-            "highlights": [
-              "Open-source TypeScript repository.",
-              "Over 47,000 GitHub stars."
-            ]
-          },
-          "es": {
-            "title": "LibreChat: Plataforma de Inteligencia Artificial Open Source",
-            "summary": "LibreChat es una plataforma de IA de código abierto y autohospedada que ofrece acceso unificado a múltiples modelos, como OpenAI, Claude, Gemini, DeepSeek y opciones locales. Incluye funciones avanzadas como agentes, soporte MCP, intérprete de código y acceso multiusuario seguro.",
-            "why_it_matters": "Proporciona una solución centralizada y flexible para interactuar con diversas tecnologías de inteligencia artificial bajo un entorno controlado y seguro.",
-            "extended_analysis": "La plataforma integra herramientas complejas como subagentes, búsqueda web, memoria, proyectos y generación de contenido multimedia. Desarrollado en TypeScript, el proyecto ha alcanzado una notable adopción en la comunidad con más de 47.000 estrellas en GitHub.\n\nEn un escenario donde la soberanía de los datos y la versatilidad tecnológica son prioritarias, las herramientas autohospedadas permiten a los usuarios combinar modelos comerciales y locales según sus necesidades específicas.",
-            "context": "El ecosistema de código abierto busca constantemente unificar el acceso a diversos proveedores de modelos de lenguaje bajo interfaces modulares.",
-            "key_takeaways": [
-              "Acceso unificado a diversos modelos comerciales y locales.",
-              "Entorno autohospedado con gestión multiusuario.",
-              "Incorporación de capacidades avanzadas de agentes y ejecución de código."
-            ],
-            "highlights": [
-              "Plataforma de código abierto desarrollada en TypeScript.",
-              "Más de 47.000 estrellas en el repositorio de GitHub."
-            ]
-          },
-          "zh-CN": {
-            "title": "LibreChat：开源自托管AI聚合平台",
-            "summary": "LibreChat是一个开源且支持自托管的AI平台，提供对OpenAI、Claude、Gemini、DeepSeek及本地模型等多种人工智能的统一访问。该平台集成了智能体、MCP支持、代码解释器、网络搜索和多用户安全访问等高级功能。",
-            "why_it_matters": "它为用户在单一安全环境中管理和调用多样化的商业与本地AI模型提供了集中化的控制与高度的灵活性。",
-            "extended_analysis": "该项目通过集成子智能体、记忆、项目管理、定时聊天以及语音和图像生成等多模态功能，满足了复杂的开发与交互需求。基于TypeScript构建，该开源项目在GitHub上已获得超过47,000颗星标。\n\n在数据隐私和模型多样性日益受到重视的背景下，自托管的聚合平台为组织和开发者构建可控的AI工作流提供了实用的技术途径。",
-            "context": "开源社区正持续推进跨模型聚合界面的发展，以简化多供应商AI环境的部署与管理。",
-            "key_takeaways": [
-              "统一接入主流商业模型与本地大模型。",
-              "支持自托管部署及安全的的多用户访问控制。",
-              "内置智能体、代码解释器和网络搜索等高级工具。"
-            ],
-            "highlights": [
-              "基于TypeScript开发的开源项目。",
-              "GitHub星标数已超过47,000个。"
-            ]
-          },
-          "de": {
-            "title": "LibreChat: Die Open-Source und Self-Hosted KI-Plattform",
-            "summary": "LibreChat ist eine Open-Source- und Self-Hosted-KI-Plattform, die einen einheitlichen Zugriff auf verschiedene Modelle wie OpenAI, Claude, Gemini, DeepSeek und lokale Alternativen bietet. Sie umfasst erweiterte Funktionen wie Agenten, MCP-Unterstützung, Code-Interpreter und sicheren Mehrbenutzerzugriff.",
-            "why_it_matters": "Die Plattform ermöglicht eine zentralisierte und flexible Steuerung beim Umgang mit unterschiedlichen KI-Technologien in einer kontrollierten Umgebung.",
-            "extended_analysis": "Das Projekt integriert komplexe Werkzeuge wie Subagenten, Websuche, Speicher, Projekte und multimodale Funktionen für Sprach- und Bildgenerierung. Die in TypeScript geschriebene Anwendung hat in der Entwicklergemeinschaft große Aufmerksamkeit erlangt und zählt über 47.000 Sterne auf GitHub.\n\nIn einer Zeit, in der Datensouveränität und Flexibilität bei der Modellauswahl entscheidend sind, bieten selbst gehostete Schnittstellen eine verlässliche Möglichkeit, verschiedenste KI-Dienste zentral zu verwalten.",
-            "context": "Das Interesse an quelloffenen, plattformunabhängigen Schnittstellen zur Anbindung unterschiedlicher Sprachmodelle wächst kontinuierlich.",
-            "key_takeaways": [
-              "Einheitlicher Zugriff auf kommerzielle und lokale KI-Modelle.",
-              "Self-Hosted-Architektur mit sicherem Mehrbenutzer-Support.",
-              "Erweiterte Funktionen wie Agenten, Code-Ausführung und Websuche."
-            ],
-            "highlights": [
-              "Open-Source-Repository entwickelt in TypeScript.",
-              "Über 47.000 Sterne auf GitHub."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 75,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "34114a1e4be29b97ebb1d84490447551f765b7401be97107ffca9b17dc687fba",
+      "retry_after": "2026-12-05T22:37:53.674806+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18521,7 +18432,7 @@
     },
     "c8ea142429c6854d5e4dd4c65f867e8b68cdfe97677c26180fe94b72dbbdb498": {
       "fingerprint": "d25807ef1c6b81b33202fc30f943ad61656645d05bf7484f68c66fb58873812a",
-      "retry_after": "2026-12-05T13:46:42.925177+00:00"
+      "retry_after": "2026-12-05T22:37:53.495140+00:00"
     },
     "74aa21cea715d273c442e692a946925445543173886f1627f2e90cb4873da2d7": {
       "fingerprint": "90c437f665814a4eb8ddc814aadcfc87f4e94fd64c242b03b51ca9cb62022d48",
@@ -18708,6 +18619,14 @@
         "relevance_score": 65,
         "editor_pick_reason": ""
       }
+    },
+    "8b9d0c3fb57eac55098ceaa29abe34aa2c0a0e5c435a92799bf2e0362489de2d": {
+      "fingerprint": "7ff67836dd1b1c53ffa112990dc2741b3af1ce6f9c58da482b8a4b583c0470d9",
+      "retry_after": "2026-12-05T22:37:53.559205+00:00"
+    },
+    "f6aa679babd7a46ab86e2b4ffd82304ea8316bbfc99227de705e29fe05500181": {
+      "fingerprint": "7d932d77e0f8c2079a81182d7f0f84087cfc3fa1ea283ba694d8d6faad59ec47",
+      "retry_after": "2026-12-05T22:37:53.625476+00:00"
     }
   },
   "daily": {
