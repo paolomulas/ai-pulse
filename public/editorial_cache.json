@@ -18423,8 +18423,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "579d4de69296114ef0a5d85a74daf81872ce7e11c1a5a073a80e6e41318c7c0d",
-      "retry_after": "2026-12-08T09:12:08.844408+00:00"
+      "fingerprint": "d7279d868cf9113c0493ae3255d6bb3cf78ae6736cd856508476e8f1d5c43401",
+      "retry_after": "2026-12-08T20:26:13.396656+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18432,7 +18432,7 @@
     },
     "c8ea142429c6854d5e4dd4c65f867e8b68cdfe97677c26180fe94b72dbbdb498": {
       "fingerprint": "d25807ef1c6b81b33202fc30f943ad61656645d05bf7484f68c66fb58873812a",
-      "retry_after": "2026-12-08T09:12:08.579502+00:00"
+      "retry_after": "2026-12-08T20:26:13.205933+00:00"
     },
     "74aa21cea715d273c442e692a946925445543173886f1627f2e90cb4873da2d7": {
       "fingerprint": "90c437f665814a4eb8ddc814aadcfc87f4e94fd64c242b03b51ca9cb62022d48",
@@ -18622,7 +18622,7 @@
     },
     "8b9d0c3fb57eac55098ceaa29abe34aa2c0a0e5c435a92799bf2e0362489de2d": {
       "fingerprint": "7ff67836dd1b1c53ffa112990dc2741b3af1ce6f9c58da482b8a4b583c0470d9",
-      "retry_after": "2026-12-08T09:12:08.631491+00:00"
+      "retry_after": "2026-12-08T20:26:13.270674+00:00"
     },
     "f6aa679babd7a46ab86e2b4ffd82304ea8316bbfc99227de705e29fe05500181": {
       "fingerprint": "7d932d77e0f8c2079a81182d7f0f84087cfc3fa1ea283ba694d8d6faad59ec47",
@@ -18651,6 +18651,10 @@
     "1a0b3b89eb0d40e00004b92f693a84b73bb976191c32d371df4a39de7f500a61": {
       "fingerprint": "ec3d0caefbf3070e23fccae43ee3b3bd40af47f9d85abe35002d368484549bf7",
       "retry_after": "2026-12-08T09:12:08.793489+00:00"
+    },
+    "a3952cc13de263debb20c28708e6972644e8401c031f4bad1e0761c0ef609096": {
+      "fingerprint": "a3388f4ca7bb20cf27b256eba0f2ab1d9c64a65322cb73fadce7b57c5ae46adb",
+      "retry_after": "2026-12-08T20:26:13.328082+00:00"
     }
   },
   "daily": {
