@@ -18423,8 +18423,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "b580602800060f7de80aa4227f6cc01d00efb835574cc46c513baa798fa6448a",
-      "retry_after": "2026-12-11T15:44:58.748750+00:00"
+      "fingerprint": "572e69f8e4a394b7807a03fb90b12a2819b1d94e9c1b46b2fc2f004b568c5eda",
+      "retry_after": "2026-12-12T08:54:16.392001+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18432,7 +18432,7 @@
     },
     "c8ea142429c6854d5e4dd4c65f867e8b68cdfe97677c26180fe94b72dbbdb498": {
       "fingerprint": "d25807ef1c6b81b33202fc30f943ad61656645d05bf7484f68c66fb58873812a",
-      "retry_after": "2026-12-11T15:44:58.557413+00:00"
+      "retry_after": "2026-12-12T08:54:16.211970+00:00"
     },
     "74aa21cea715d273c442e692a946925445543173886f1627f2e90cb4873da2d7": {
       "fingerprint": "90c437f665814a4eb8ddc814aadcfc87f4e94fd64c242b03b51ca9cb62022d48",
@@ -18658,7 +18658,7 @@
     },
     "b79e12ae96f93647a6cf1142254dee2dde0bb44005c708b7f63c272e540a2c6f": {
       "fingerprint": "deb6c3c162912529507f563de60f3cf9c4d7eff524278bd729aceb7c3f1afe29",
-      "retry_after": "2026-12-11T15:44:58.630603+00:00"
+      "retry_after": "2026-12-12T08:54:16.269994+00:00"
     },
     "f8cad1ec7781743136944037ff655a1ff3dd4a96b0b0e021f3cc4a6bf3ca3447": {
       "fingerprint": "7c2a6565a14472dd6f18d70cb6998488dfc4375ad2c31993b8b0623e27ee6802",
@@ -18849,10 +18849,14 @@
         "relevance_score": 88,
         "editor_pick_reason": "Annuncio di rilievo da parte di OpenAI riguardante una nuova generazione di modelli linguistici di frontiera con ottimizzazioni significative dei costi e delle prestazioni."
       }
+    },
+    "8a70d410b1973fe64b96223828494f7c74e3b0857525f3f54fcfd3952a84b21b": {
+      "fingerprint": "dab1df8bf8c92f3deaf0039761fe6df06939ecb557048f03eb36eda212c1d5e7",
+      "retry_after": "2026-12-12T08:54:16.326313+00:00"
     }
   },
   "daily": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "count": 0,
     "picks": 0
   }
