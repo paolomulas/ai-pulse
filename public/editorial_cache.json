@@ -18423,8 +18423,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "79686631858ea6eca1761c82e6ff255f9b2fdb02fd49b4b7885486714112a1db",
-      "retry_after": "2026-12-16T20:56:31.188265+00:00"
+      "fingerprint": "8b206216f5a4f9ac949e049b2ec0e4569f8533aa75eea44fbed464c4cc0c88c7",
+      "retry_after": "2026-12-17T04:38:49.982997+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18940,97 +18940,8 @@
       }
     },
     "8a70d410b1973fe64b96223828494f7c74e3b0857525f3f54fcfd3952a84b21b": {
-      "fingerprint": "bc286bb514e8e167a7fb8d6e6b2f6d8be2e3d52ce6221b7e7e97b373341149eb",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "Colibri: un motore di inferenza gerarchico per modelli MoE",
-            "summary": "È stato rilasciato Colibri, un motore di inferenza gerarchico progettato per modelli a mixture of experts (MoE) di frontiera. Gestisce gli esperti caldi sulla GPU tramite CUDA o Vulkan, quelli tiepidi in RAM e quelli freddi direttamente tramite streaming da NVMe.",
-            "why_it_matters": "Questo approccio permette di eseguire modelli avanzati sull'hardware già posseduto, distribuendo il carico di memoria su GPU, RAM e storage veloce.",
-            "extended_analysis": "Scritto in C, il progetto mira a ottimizzare l'esecuzione locale sfruttando una gerarchia di memorizzazione multilivello. Dividendo i componenti dei modelli MoE in base alla frequenza di utilizzo, si riduce la pressione sulla memoria della sola scheda video.\n\nSebbene si tratti di un'architettura promettente per l'hardware consumer ed enterprise di fascia media, sarà necessario verificare le prestazioni reali in termini di latenza e velocità di streaming NVMe nei diversi contesti d'uso.",
-            "context": "L'esecuzione locale di modelli di intelligenza artificiale di grandi dimensioni richiede tradizionalmente risorse hardware notevoli, in particolare memoria video dedicata. Soluzioni basate su gerarchie di memoria mirano a superare questi colli di bottiglia.",
-            "key_takeaways": [
-              "Motore di inferenza scritto in C per modelli MoE.",
-              "Gestione gerarchica: GPU (CUDA, Vulkan), RAM e NVMe.",
-              "Progettato per funzionare sull'hardware esistente."
-            ],
-            "highlights": [
-              "Supporta backend CUDA e Vulkan per la gestione degli esperti caldi.",
-              "Sfrutta lo streaming da memorie NVMe per gli esperti freddi."
-            ]
-          },
-          "en": {
-            "title": "Colibri: A Hierarchical Inference Engine for Frontier MoE Models",
-            "summary": "Colibri is a hierarchical inference engine built for frontier mixture of experts (MoE) models. It maps hot experts to the GPU using CUDA or Vulkan, keeps warm experts in RAM, and streams cold experts directly from NVMe storage.",
-            "why_it_matters": "The engine makes it possible to run large-scale AI models on hardware users already own by intelligently staggering data across multiple storage tiers.",
-            "extended_analysis": "Written in C, Colibri aims to tackle the memory bottlenecks inherent in running massive language models locally. By categorizing experts into tiers based on activity, it minimizes reliance on high-cost, high-capacity GPU VRAM.\n\nWhile the architectural concept offers a compelling path toward accessible local execution, real-world throughput and latency will depend heavily on the specific NVMe read speeds and system memory bandwidth available.",
-            "context": "Running modern frontier AI models locally often hits a hard wall due to strict VRAM capacity limits. Hierarchical memory management represents a growing software-level strategy to bypass these physical constraints.",
-            "key_takeaways": [
-              "Hierarchical inference engine written in C.",
-              "Multi-tier expert placement across GPU, RAM, and NVMe.",
-              "Designed to run on existing consumer and local hardware."
-            ],
-            "highlights": [
-              "Uses CUDA and Vulkan backends for GPU-accelerated hot experts.",
-              "Streams cold experts dynamically from NVMe storage."
-            ]
-          },
-          "es": {
-            "title": "Colibri: un motor de inferencia jerárquico para modelos MoE",
-            "summary": "Colibri es un motor de inferencia jerárquico diseñado para modelos de mezcla de expertos (MoE) de frontera. Asigna los expertos activos a la GPU mediante CUDA o Vulkan, los templados a la RAM y los fríos los transmite directamente desde NVMe.",
-            "why_it_matters": "Esta arquitectura permite ejecutar modelos avanzados en el hardware que los usuarios ya poseen, optimizando el uso de la memoria del sistema.",
-            "extended_analysis": "Escrito en C, el proyecto busca resolver los retos de memoria asociados con la ejecución local de modelos masivos. Al distribuir la carga entre GPU, memoria principal y almacenamiento rápido, se reduce la necesidad de costosas configuraciones de hardware.\n\nAunque el planteamiento técnico resulta interesante para la optimización de recursos, las pruebas de rendimiento en escenarios reales determinarán su eficacia práctica en términos de velocidad de inferencia.",
-            "context": "La ejecución de grandes modelos lingüísticos locales choca habitualmente con las limitaciones físicas de la memoria de video. Las soluciones de gestión jerárquica buscan sortear estos obstáculos mediante software.",
-            "key_takeaways": [
-              "Motor de inferencia jerárquico programado en C.",
-              "Distribución de expertos en GPU, RAM y NVMe.",
-              "Pensado para funcionar con el hardware ya disponible."
-            ],
-            "highlights": [
-              "Compatible con CUDA y Vulkan para los expertos en GPU.",
-              "Transmisión de datos desde almacenamiento NVMe para expertos fríos."
-            ]
-          },
-          "zh-CN": {
-            "title": "Colibri：面向前沿MoE模型的层次化推理引擎",
-            "summary": "Colibri 是一个专为前沿混合专家（MoE）模型设计的层次化推理引擎。它通过 CUDA 或 Vulkan 将热门专家分配到 GPU 上，将温门专家保留在内存中，并直接从 NVMe 存储流式传输冷门专家。",
-            "why_it_matters": "该引擎通过在多级存储之间合理分配数据，让用户能够在现有的硬件上运行大型人工智能模型。",
-            "extended_analysis": "该项目使用 C 语言编写，旨在解决在本地运行庞大模型时遇到的内存瓶颈。通过根据使用频率将模型组件分层，它降低了对大容量 GPU 显存的绝对依赖。\n\n尽管这种架构为本地部署提供了新的思路，但其实际运行中的延迟表现和数据吞吐量仍需结合具体的硬件配置进行评估。",
-            "context": "在本地运行现代前沿人工智能模型时，往往会受到显存容量的严苛限制。层次化内存管理是一种绕过这些物理限制的常见软件优化策略。",
-            "key_takeaways": [
-              "使用 C 语言编写的层次化推理引擎。",
-              "横跨 GPU、RAM 和 NVMe 的多级专家分配机制。",
-              "旨在利用现有硬件运行先进模型。"
-            ],
-            "highlights": [
-              "支持 CUDA 和 Vulkan 后端以处理 GPU 上的专家。",
-              "通过 NVMe 存储动态流式传输冷门专家。"
-            ]
-          },
-          "de": {
-            "title": "Colibri: Eine hierarchische Inferenz-Engine für MoE-Modelle",
-            "summary": "Colibri ist eine hierarchische Inferenz-Engine für fortgeschrittene Mixture-of-Experts-Modelle (MoE). Sie platziert aktive Experten mittels CUDA oder Vulkan auf der GPU, wärmere im Arbeitsspeicher und lädt kalte Experten direkt per Streaming von NVMe-Speichern.",
-            "why_it_matters": "Dieser Ansatz ermöglicht es, anspruchsvolle KI-Modelle auf bereits vorhandener Hardware auszuführen, indem die Speicherlast intelligent verteilt wird.",
-            "extended_analysis": "Das in C geschriebene Projekt zielt darauf ab, die Speichergrenzen beim lokalen Betrieb großer Sprachmodelle zu überwinden. Durch die Aufteilung der Experten nach Nutzungshäufigkeit wird der Bedarf an teurem dediziertem Grafikkartenspeicher reduziert.\n\nWährend das architektonische Konzept vielversprechend ist, bleibt abzuwarten, wie sich die Streaming-Geschwindigkeiten von NVMe-Laufwerken auf die tatsächliche Latenz im täglichen Betrieb auswirken.",
-            "context": "Der lokale Betrieb moderner KI-Modelle stößt häufig an die physikalischen Grenzen des Grafikspeichers. Hierarchiebasierte Speicherverwaltung ist ein Ansatz, um diese Hürden auf Softwareebene zu umgehen.",
-            "key_takeaways": [
-              "In C geschriebene hierarchische Inferenz-Engine.",
-              "Mehrstufige Expertenverwaltung über GPU, RAM und NVMe.",
-              "Entwickelt für den Betrieb auf vorhandener Hardware."
-            ],
-            "highlights": [
-              "Nutzt CUDA- und Vulkan-Backends für GPU-gestützte Experten.",
-              "Streaming von kalten Experten direkt von NVMe-Speichern."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 72,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "2f1ba0e0d189410b3a81ea7addbc0b18e747651e66d38dc380d7ea5febc54b33",
+      "retry_after": "2026-12-17T04:38:49.911128+00:00"
     },
     "1b6229ca02e0650deb28e3cc1e5370d41312970991d2373cafce9f5ef7c6d809": {
       "fingerprint": "cf1a3fff537ca2b28b752a47d0548f07726aa860193ef2b06e39def3eb6d4d1d",
@@ -19131,11 +19042,15 @@
     },
     "7de414ac846f72b877d32ec9e0d96e8ce29d53dfe16653a1a647422e61df31aa": {
       "fingerprint": "4f8aee87b4149c8cf391b90d79152e0b139137c29722d51ae949cb5444dfaf86",
-      "retry_after": "2026-12-16T20:56:29.038128+00:00"
+      "retry_after": "2026-12-17T04:38:49.840381+00:00"
     },
     "fe9024c378b1a8b0d2ede4cbce922e5729f6c54b157a961ec966e397c6976d7f": {
       "fingerprint": "d92d8c5fff15c061eaf198c5045dff4d788497edb07edc1dfd1e607191783b5f",
       "retry_after": "2026-12-16T20:56:30.309754+00:00"
+    },
+    "7f5f1844d769f29cfaf5179917a0a6daa07a20a0e97e65ba14aaca1a3e3f0b6e": {
+      "fingerprint": "60d2752768b792af3a5f2342b33d307ba201ee8913039b11a53e2d7b904be1e8",
+      "retry_after": "2026-12-17T04:38:49.786478+00:00"
     }
   },
   "daily": {
