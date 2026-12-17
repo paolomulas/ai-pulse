@@ -18423,97 +18423,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "fbb868d705c4978f05101bfa8d81f474e7013f7f0ce1d931b7d281bbb16e27c0",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "LibreChat: Piattaforma IA open-source e self-hosted",
-            "summary": "LibreChat è una piattaforma di intelligenza artificiale open-source e self-hosted progettata per offrire un accesso unificato a molteplici modelli, tra cui OpenAI, Claude, Gemini, DeepSeek e modelli locali. La soluzione include funzionalità avanzate come agenti, subagenti, MCP, competenze e supporto multimodale.",
-            "why_it_matters": "Consente agli utenti e alle organizzazioni di gestire molteplici servizi di IA in un unico ambiente self-hosted, combinando la flessibilità dei modelli locali e commerciali con una gestione sicura degli accessi multi-utente.",
-            "extended_analysis": "La piattaforma scritta in TypeScript offre un ecosistema ricco di strumenti per la gestione di flussi di lavoro complessi, tra cui interprete di codice, ricerca web, memoria, progetti e chat programmate. La disponibilità di funzionalità come canali per agenti e generazione di voce e immagini amplia notevolmente le possibilità d'uso.\n\nIl progetto, ospitato su GitHub e forte di oltre 48.000 stelle, rappresenta una soluzione rilevante per chi cerca un'alternativa unificata e controllabile in autonomia nel panorama delle interfacce di intelligenza artificiale.",
-            "context": "Nel panorama attuale dell'intelligenza artificiale, la necessità di centralizzare l'accesso a diversi modelli linguistici e strumenti tramite soluzioni self-hosted è in forte crescita, guidata da esigenze di privacy e flessibilità operativa.",
-            "key_takeaways": [
-              "Accesso unificato a OpenAI, Claude, Gemini, DeepSeek e modelli locali.",
-              "Architettura open-source e self-hosted con supporto multi-utente sicuro.",
-              "Inclusione di funzionalità avanzate come agenti, subagenti, MCP e strumenti di navigazione web."
-            ],
-            "highlights": [
-              "Piattaforma sviluppata in TypeScript con oltre 48.000 stelle su GitHub.",
-              "Supporto per chat multimodali, generazione di immagini e voce, interprete di codice e memoria."
-            ]
-          },
-          "en": {
-            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
-            "summary": "LibreChat is an open-source, self-hosted AI platform that provides unified access to OpenAI, Claude, Gemini, DeepSeek, and local models. The project integrates advanced capabilities including agents, subagents, MCP, skills, artifacts, a code interpreter, and secure multi-user access.",
-            "why_it_matters": "It gives users and organizations a centralized, self-hosted environment to interact with multiple commercial and local AI models while maintaining control over data and secure access.",
-            "extended_analysis": "Built with TypeScript, LibreChat offers a comprehensive feature set designed for flexible workflows, featuring web search, memory, projects, scheduled chats, agent channels, and multimodal chat alongside voice and image generation.\n\nHosted on GitHub with over 48,000 stars, the project addresses the growing demand for customizable and unified AI interfaces that bridge cloud-based APIs and locally hosted models.",
-            "context": "As the AI ecosystem expands across various proprietary providers and open-weight models, developers and teams increasingly seek unified, self-hosted interfaces to streamline deployment and governance.",
-            "key_takeaways": [
-              "Unified access to major commercial models and local alternatives.",
-              "Self-hosted architecture with secure multi-user access controls.",
-              "Extensive feature ecosystem including agents, subagents, and development tools."
-            ],
-            "highlights": [
-              "TypeScript-based repository with over 48,000 GitHub stars.",
-              "Supports advanced tools such as code interpreters, web search, memory, and multimodal chat."
-            ]
-          },
-          "es": {
-            "title": "LibreChat: Plataforma de IA de código abierto y autohospedada",
-            "summary": "LibreChat es una plataforma de inteligencia artificial de código abierto y autohospedada que ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales. La solución integra capacidades avanzadas como agentes, subagentes, MCP, habilidades, intérprete de código y acceso multiusuario seguro.",
-            "why_it_matters": "Permite a los usuarios y organizaciones gestionar múltiples servicios de IA en un entorno centralizado y autohospedado, combinando la flexibilidad de los modelos locales y comerciales bajo un control de acceso seguro.",
-            "extended_analysis": "Desarrollado en TypeScript, el proyecto incluye herramientas orientadas a flujos de trabajo complejos, como búsqueda web, memoria, proyectos, chats programados y funciones multimodales que abarcan generación de voz e imágenes.\n\nCon más de 48.000 estrellas en GitHub, LibreChat se posiciona como una opción destacada para quienes buscan una alternativa unificada y autogestionada en el ecosistema de interfaces de inteligencia artificial.",
-            "context": "En el contexto actual de adopción de la IA, la demanda de plataformas unificadas que permitan alternar entre distintos proveedores comerciales y modelos locales de forma privada sigue en aumento.",
-            "key_takeaways": [
-              "Acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales.",
-              "Plataforma autohospedada de código abierto con gestión segura de múltiples usuarios.",
-              "Soporte para agentes, subagentes, herramientas de búsqueda y capacidades multimodales."
-            ],
-            "highlights": [
-              "Proyecto basado en TypeScript alojado en GitHub con más de 48.000 estrellas.",
-              "Incluye características como intérprete de código, memoria y generación de imágenes y voz."
-            ]
-          },
-          "zh-CN": {
-            "title": "LibreChat：开源自托管的统一人工智能平台",
-            "summary": "LibreChat 是一个开源且支持自托管的 AI 平台，为 OpenAI、Claude、Gemini、DeepSeek 以及本地模型提供统一访问接口。该平台集成代理、子代理、MCP、代码解释器、网页搜索及安全的多用户访问等丰富功能。",
-            "why_it_matters": "它为用户和组织提供了一个集中且可自托管的环境，能够在保障安全访问的同时，灵活调用多种商业和本地人工智能模型。",
-            "extended_analysis": "该项目使用 TypeScript 编写，旨在通过模块化和多功能工具支持复杂的工作流。除了多模态聊天外，还支持语音与图像生成、记忆管理、项目协作以及定时聊天等实用特性。\n\n凭借在 GitHub 上获得的超过 4,8000 枚星标，LibreChat 成为寻求整合多元化 AI 服务与自主掌控界面的开发者的重要开源选择。",
-            "context": "随着各类闭源和开源 AI 模型的迅速普及，开发者和企业对能够无缝切换并安全托管的统一管理界面的需求日益增长。",
-            "key_takeaways": [
-              "统一接入主流商业模型与本地大语言模型。",
-              "采用自托管架构并具备安全的多用户访问控制。",
-              "内置代理、MCP、代码解释器及网页搜索等高级功能。"
-            ],
-            "highlights": [
-              "基于 TypeScript 开发，在 GitHub 拥有超过 48,000 星标。",
-              "支持多模态对话、图像与语音生成以及记忆管理工具。"
-            ]
-          },
-          "de": {
-            "title": "LibreChat: Die Open-Source-KI-Plattform zum Selbsthosten",
-            "summary": "LibreChat ist eine Open-Source-KI-Plattform zum Selbsthosten, die einen einheitlichen Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle ermöglicht. Die Lösung integriert erweiterte Funktionen wie Agenten, Subagenten, MCP, Code-Interpreter und sicheren Mehrbenutzerzugriff.",
-            "why_it_matters": "Sie bietet Anwendern und Organisationen eine zentralisierte, selbst gehostete Umgebung zur Nutzung verschiedener kommerzieller und lokaler KI-Modelle bei gleichzeitiger Kontrolle über den sicheren Zugriff.",
-            "extended_analysis": "Die in TypeScript geschriebene Plattform bietet ein umfassendes Ökosystem für flexible Workflows, einschließlich Websuche, Speicher, Projekten, geplanten Chats sowie multimodalen Funktionen für Sprach- und Bildgenerierung.\n\nMit über 48.000 Sternen auf GitHub ist das Projekt eine etablierte Open-Source-Lösung für Entwickler und Teams, die eine anpassbare und zentralisierte Schnittstelle für unterschiedliche KI-Dienste suchen.",
-            "context": "Im Zuge der schnellen Entwicklung von KI-Modellen steigt der Bedarf an einheitlichen, selbst gehosteten Schnittstellen, die den datenschutzkonformen und flexiblen Zugriff auf verschiedene Anbieter erleichtern.",
-            "key_takeaways": [
-              "Einheitlicher Zugriff auf führende kommerzielle und lokale KI-Modelle.",
-              "Selbst gehostete Architektur mit sicherem Mehrbenutzer-Zugriffsmanagement.",
-              "Umfangreicher Funktionsumfang inklusive Agenten, Subagenten und Code-Interpretern."
-            ],
-            "highlights": [
-              "TypeScript-basiertes Repository mit über 48.000 GitHub-Sternen.",
-              "Unterstützt multimodale Chats, Websuche, Speicher sowie Sprach- und Bildgenerierung."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 75,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "d8468cbdb37eff4406023f9ac4a94483525b875a112b408950da025eb8edb2d4",
+      "retry_after": "2026-12-17T15:50:15.725634+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -19118,8 +19029,97 @@
       }
     },
     "8a70d410b1973fe64b96223828494f7c74e3b0857525f3f54fcfd3952a84b21b": {
-      "fingerprint": "2f1ba0e0d189410b3a81ea7addbc0b18e747651e66d38dc380d7ea5febc54b33",
-      "retry_after": "2026-12-17T04:38:49.911128+00:00"
+      "fingerprint": "98cc75ec797e8f323332f97f3aa1b07c57b0cff7d431772182a09ad35e7c0657",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Colibri: motore di inferenza gerarchico per modelli MoE",
+            "summary": "È stato rilasciato Colibri, un motore di inferenza gerarchico scritto in C per modelli Mixture of Experts di frontiera. Gestisce gli esperti caldi sulla GPU tramite CUDA o Vulkan, quelli tiepidi nella RAM e quelli freddi direttamente tramite streaming da NVMe.",
+            "why_it_matters": "Questo approccio permette di eseguire modelli avanzati sull'hardware già posseduto, distribuendo i carichi di lavoro su memoria e storage differenti in base alla necessità.",
+            "extended_analysis": "Il progetto si propone di ottimizzare l'esecuzione locale di modelli complessi sfruttando una gerarchia di memoria stratificata. Mantenendo i componenti più attivi su acceleratori grafici e quelli meno frequenti su RAM o memorie di massa veloci come gli NVMe, si riducono le barriere hardware tradizionali.\n\nScritto interamente in C, il software punta all'efficienza e alla compatibilità su diverse configurazioni di sistema esistenti, offrendo un'alternativa interessante per sviluppatori e ricercatori che lavorano con architetture Mixture of Experts su macchine consumer o workstation.",
+            "context": "L'esecuzione locale di modelli di intelligenza artificiale di grandi dimensioni richiede solitamente ingenti risorse hardware dedicate. Soluzioni come Colibri esplorano nuove strade per sfruttare le risorse di sistema già disponibili.",
+            "key_takeaways": [
+              "Motore di inferenza gerarchico per modelli Mixture of Experts (MoE).",
+              "Gestione stratificata: GPU (CUDA/Vulkan), RAM e streaming da NVMe.",
+              "Scritto in C per funzionare sull'hardware già esistente."
+            ],
+            "highlights": [
+              "Disponibile su GitHub sotto licenza Apache-2.0.",
+              "Supporta back-end grafici multipli e streaming da memoria NVMe."
+            ]
+          },
+          "en": {
+            "title": "Colibri: Hierarchical Inference Engine for Frontier MoE Models",
+            "summary": "Colibri is a hierarchical inference engine written in C designed for frontier Mixture of Experts models. It keeps active experts on the GPU via CUDA or Vulkan, warm ones in RAM, and streams cold experts from NVMe storage.",
+            "why_it_matters": "It enables running advanced large language models on hardware users already own by intelligently distributing model parameters across different memory tiers.",
+            "extended_analysis": "The project tackles the hardware constraints of running massive Mixture of Experts models locally by creating a tiered execution pipeline. By mapping hot parameters to high-performance GPU memory, warm parameters to system RAM, and cold parameters to fast NVMe storage, it opens up possibilities for consumer-grade setups.\n\nWritten in C for maximum efficiency, Colibri offers a practical framework for developers seeking to deploy frontier model architectures without requiring enterprise-grade cluster infrastructure.",
+            "context": "Running modern frontier AI models locally remains challenging due to massive memory footprints. Hierarchical memory management represents a growing area of interest for efficient hardware utilization.",
+            "key_takeaways": [
+              "Hierarchical inference engine tailored for Mixture of Experts (MoE) models.",
+              "Multi-tier storage allocation across GPU, RAM, and NVMe drives.",
+              "Written in C to run efficiently on standard user hardware."
+            ],
+            "highlights": [
+              "Open-source repository hosted on GitHub under Apache-2.0 license.",
+              "Supports CUDA and Vulkan backends for GPU acceleration."
+            ]
+          },
+          "es": {
+            "title": "Colibri: Motor de inferencia jerárquico para modelos MoE",
+            "summary": "Se ha presentado Colibri, un motor de inferencia jerárquico escrito en C para modelos Mixture of Experts avanzados. Gestiona expertos calientes en la GPU mediante CUDA o Vulkan, templados en la RAM y fríos mediante streaming desde NVMe.",
+            "why_it_matters": "Permite ejecutar modelos complejos en el hardware disponible de los usuarios mediante una distribución inteligente de la memoria y el almacenamiento.",
+            "extended_analysis": "El proyecto aborda las limitaciones de hardware al ejecutar modelos grandes dividiendo los datos según su frecuencia de uso. Los parámetros más activos se quedan en la GPU, mientras que el resto se reparte entre la memoria RAM y unidades NVMe rápidas.\n\nDesarrollado en C, busca ofrecer una alta compatibilidad y rendimiento en sistemas estándar, facilitando la experimentación y el despliegue local de arquitecturas avanzadas sin necesidad de infraestructura de servidores dedicada.",
+            "context": "La ejecución local de modelos de inteligencia artificial avanzados choca habitualmente con los límites de la VRAM. Las arquitecturas jerárquicas buscan mitigar este cuello de botella.",
+            "key_takeaways": [
+              "Motor de inferencia jerárquico para modelos Mixture of Experts.",
+              "Asignación en GPU (CUDA/Vulkan), RAM y almacenamiento NVMe.",
+              "Programado en C para aprovechar el hardware ya existente."
+            ],
+            "highlights": [
+              "Proyecto de código abierto disponible en GitHub.",
+              "Licencia Apache-2.0 y compatibilidad con múltiples backends."
+            ]
+          },
+          "zh-CN": {
+            "title": "Colibri：面向前沿混合专家模型的层次化推理引擎",
+            "summary": "Colibri 是一款用 C 语言编写的面向前沿混合专家（MoE）模型的层次化推理引擎。它将活跃的专家保留在通过 CUDA 或 Vulkan 驱动的 GPU 上，温数据放在内存中，冷数据则通过 NVMe 存储进行流式传输。",
+            "why_it_matters": "该项目让用户能够在现有的硬件设备上运行复杂的大型模型，通过分层存储策略突破硬件内存限制。",
+            "extended_analysis": "通过构建分层执行管道，Colibri 旨在缓解运行超大规模 MoE 模型时的硬件瓶颈。它把高频访问的参数保留在高性能显存中，温热参数存于系统内存，而不常用的冷参数则直接从 NVMe 固态硬盘流式加载。\n\n该引擎使用 C 语言编写，注重运行效率与系统兼容性，为开发者在消费级或常规工作站上部署前沿模型架构提供了切实可行的技术路径。",
+            "context": "在本地运行现代前沿人工智能模型往往需要庞大的显存资源。探索分层内存管理已成为提高硬件利用率的重要方向。",
+            "key_takeaways": [
+              "专为混合专家（MoE）模型设计的层次化推理引擎。",
+              "实现 GPU、内存与 NVMe 存储之间的多级资源分配。",
+              "采用 C 语言编写，适配用户现有的硬件环境。"
+            ],
+            "highlights": [
+              "托管于 GitHub 的开源项目，采用 Apache-2.0 许可证。",
+              "支持 CUDA 与 Vulkan 图形后端加速。"
+            ]
+          },
+          "de": {
+            "title": "Colibri: Hierarchische Inferenz-Engine für MoE-Modelle",
+            "summary": "Colibri ist eine in C geschriebene, hierarchische Inferenz-Engine für fortgeschrittene Mixture of Experts-Modelle. Sie hält aktive Experten über CUDA oder Vulkan auf der GPU, wärmere im RAM und streamt kalte direkt von NVMe-Speichern.",
+            "why_it_matters": "Dies ermöglicht die Ausführung komplexer Sprachmodelle auf bereits vorhandener Hardware durch intelligente Aufteilung der Modellparameter auf verschiedene Speicherebenen.",
+            "extended_analysis": "Das Projekt adressiert die typischen Hardware-Hürden beim lokalen Betrieb großer Mixture of Experts-Modelle. Durch eine abgestufte Speicherarchitektur werden rechenintensive Parameter auf der GPU gehalten, während weniger aktive Teile in den Arbeitsspeicher oder auf schnelle NVMe-Laufwerke ausgelagert werden.\n\nDa die Software in C verfasst ist, zielt sie auf hohe Effizienz und Kompatibilität mit bestehenden Computersystemen ab. Damit bietet sie Entwicklern eine praktische Möglichkeit, moderne Modellarchitekturen ohne dedizierte Server-Cluster zu nutzen.",
+            "context": "Der lokale Betrieb von KI-Modellen stößt oft schnell an Grenzen des verfügbaren VRAMs. Hierarchisches Speichermanagement ist ein aktueller Ansatz, um diese Hardware-Grenzen besser zu bewältigen.",
+            "key_takeaways": [
+              "Hierarchische Inferenz-Engine speziell für Mixture of Experts-Modelle.",
+              "Mehrstufige Speicherverwaltung über GPU (CUDA/Vulkan), RAM und NVMe.",
+              "In C geschrieben für den Einsatz auf bereits vorhandener Hardware."
+            ],
+            "highlights": [
+              "Open-Source-Repository auf GitHub unter Apache-2.0-Lizenz.",
+              "Unterstützt verschiedene GPU-Backends und NVMe-Streaming."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     },
     "1b6229ca02e0650deb28e3cc1e5370d41312970991d2373cafce9f5ef7c6d809": {
       "fingerprint": "cf1a3fff537ca2b28b752a47d0548f07726aa860193ef2b06e39def3eb6d4d1d",
@@ -19220,7 +19220,7 @@
     },
     "7de414ac846f72b877d32ec9e0d96e8ce29d53dfe16653a1a647422e61df31aa": {
       "fingerprint": "4f8aee87b4149c8cf391b90d79152e0b139137c29722d51ae949cb5444dfaf86",
-      "retry_after": "2026-12-17T04:38:49.840381+00:00"
+      "retry_after": "2026-12-17T15:50:05.952545+00:00"
     },
     "fe9024c378b1a8b0d2ede4cbce922e5729f6c54b157a961ec966e397c6976d7f": {
       "fingerprint": "d92d8c5fff15c061eaf198c5045dff4d788497edb07edc1dfd1e607191783b5f",
@@ -19228,7 +19228,7 @@
     },
     "7f5f1844d769f29cfaf5179917a0a6daa07a20a0e97e65ba14aaca1a3e3f0b6e": {
       "fingerprint": "60d2752768b792af3a5f2342b33d307ba201ee8913039b11a53e2d7b904be1e8",
-      "retry_after": "2026-12-17T04:38:49.786478+00:00"
+      "retry_after": "2026-12-17T15:50:05.153332+00:00"
     },
     "52c56ce87082eb02471f883e54b36c3390a75a31e936cfee8a8ea0e3893bab21": {
       "fingerprint": "539b9a062af02d7e2895b05c702352784532de0bf8eca4a0b91d32c121060278",
@@ -19419,7 +19419,7 @@
   },
   "daily": {
     "date": "2026-12-17",
-    "count": 4,
+    "count": 5,
     "picks": 0
   }
 }
