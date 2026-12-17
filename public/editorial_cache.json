@@ -18423,8 +18423,97 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "8b206216f5a4f9ac949e049b2ec0e4569f8533aa75eea44fbed464c4cc0c88c7",
-      "retry_after": "2026-12-17T04:38:49.982997+00:00"
+      "fingerprint": "fbb868d705c4978f05101bfa8d81f474e7013f7f0ce1d931b7d281bbb16e27c0",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "LibreChat: Piattaforma IA open-source e self-hosted",
+            "summary": "LibreChat è una piattaforma di intelligenza artificiale open-source e self-hosted progettata per offrire un accesso unificato a molteplici modelli, tra cui OpenAI, Claude, Gemini, DeepSeek e modelli locali. La soluzione include funzionalità avanzate come agenti, subagenti, MCP, competenze e supporto multimodale.",
+            "why_it_matters": "Consente agli utenti e alle organizzazioni di gestire molteplici servizi di IA in un unico ambiente self-hosted, combinando la flessibilità dei modelli locali e commerciali con una gestione sicura degli accessi multi-utente.",
+            "extended_analysis": "La piattaforma scritta in TypeScript offre un ecosistema ricco di strumenti per la gestione di flussi di lavoro complessi, tra cui interprete di codice, ricerca web, memoria, progetti e chat programmate. La disponibilità di funzionalità come canali per agenti e generazione di voce e immagini amplia notevolmente le possibilità d'uso.\n\nIl progetto, ospitato su GitHub e forte di oltre 48.000 stelle, rappresenta una soluzione rilevante per chi cerca un'alternativa unificata e controllabile in autonomia nel panorama delle interfacce di intelligenza artificiale.",
+            "context": "Nel panorama attuale dell'intelligenza artificiale, la necessità di centralizzare l'accesso a diversi modelli linguistici e strumenti tramite soluzioni self-hosted è in forte crescita, guidata da esigenze di privacy e flessibilità operativa.",
+            "key_takeaways": [
+              "Accesso unificato a OpenAI, Claude, Gemini, DeepSeek e modelli locali.",
+              "Architettura open-source e self-hosted con supporto multi-utente sicuro.",
+              "Inclusione di funzionalità avanzate come agenti, subagenti, MCP e strumenti di navigazione web."
+            ],
+            "highlights": [
+              "Piattaforma sviluppata in TypeScript con oltre 48.000 stelle su GitHub.",
+              "Supporto per chat multimodali, generazione di immagini e voce, interprete di codice e memoria."
+            ]
+          },
+          "en": {
+            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
+            "summary": "LibreChat is an open-source, self-hosted AI platform that provides unified access to OpenAI, Claude, Gemini, DeepSeek, and local models. The project integrates advanced capabilities including agents, subagents, MCP, skills, artifacts, a code interpreter, and secure multi-user access.",
+            "why_it_matters": "It gives users and organizations a centralized, self-hosted environment to interact with multiple commercial and local AI models while maintaining control over data and secure access.",
+            "extended_analysis": "Built with TypeScript, LibreChat offers a comprehensive feature set designed for flexible workflows, featuring web search, memory, projects, scheduled chats, agent channels, and multimodal chat alongside voice and image generation.\n\nHosted on GitHub with over 48,000 stars, the project addresses the growing demand for customizable and unified AI interfaces that bridge cloud-based APIs and locally hosted models.",
+            "context": "As the AI ecosystem expands across various proprietary providers and open-weight models, developers and teams increasingly seek unified, self-hosted interfaces to streamline deployment and governance.",
+            "key_takeaways": [
+              "Unified access to major commercial models and local alternatives.",
+              "Self-hosted architecture with secure multi-user access controls.",
+              "Extensive feature ecosystem including agents, subagents, and development tools."
+            ],
+            "highlights": [
+              "TypeScript-based repository with over 48,000 GitHub stars.",
+              "Supports advanced tools such as code interpreters, web search, memory, and multimodal chat."
+            ]
+          },
+          "es": {
+            "title": "LibreChat: Plataforma de IA de código abierto y autohospedada",
+            "summary": "LibreChat es una plataforma de inteligencia artificial de código abierto y autohospedada que ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales. La solución integra capacidades avanzadas como agentes, subagentes, MCP, habilidades, intérprete de código y acceso multiusuario seguro.",
+            "why_it_matters": "Permite a los usuarios y organizaciones gestionar múltiples servicios de IA en un entorno centralizado y autohospedado, combinando la flexibilidad de los modelos locales y comerciales bajo un control de acceso seguro.",
+            "extended_analysis": "Desarrollado en TypeScript, el proyecto incluye herramientas orientadas a flujos de trabajo complejos, como búsqueda web, memoria, proyectos, chats programados y funciones multimodales que abarcan generación de voz e imágenes.\n\nCon más de 48.000 estrellas en GitHub, LibreChat se posiciona como una opción destacada para quienes buscan una alternativa unificada y autogestionada en el ecosistema de interfaces de inteligencia artificial.",
+            "context": "En el contexto actual de adopción de la IA, la demanda de plataformas unificadas que permitan alternar entre distintos proveedores comerciales y modelos locales de forma privada sigue en aumento.",
+            "key_takeaways": [
+              "Acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales.",
+              "Plataforma autohospedada de código abierto con gestión segura de múltiples usuarios.",
+              "Soporte para agentes, subagentes, herramientas de búsqueda y capacidades multimodales."
+            ],
+            "highlights": [
+              "Proyecto basado en TypeScript alojado en GitHub con más de 48.000 estrellas.",
+              "Incluye características como intérprete de código, memoria y generación de imágenes y voz."
+            ]
+          },
+          "zh-CN": {
+            "title": "LibreChat：开源自托管的统一人工智能平台",
+            "summary": "LibreChat 是一个开源且支持自托管的 AI 平台，为 OpenAI、Claude、Gemini、DeepSeek 以及本地模型提供统一访问接口。该平台集成代理、子代理、MCP、代码解释器、网页搜索及安全的多用户访问等丰富功能。",
+            "why_it_matters": "它为用户和组织提供了一个集中且可自托管的环境，能够在保障安全访问的同时，灵活调用多种商业和本地人工智能模型。",
+            "extended_analysis": "该项目使用 TypeScript 编写，旨在通过模块化和多功能工具支持复杂的工作流。除了多模态聊天外，还支持语音与图像生成、记忆管理、项目协作以及定时聊天等实用特性。\n\n凭借在 GitHub 上获得的超过 4,8000 枚星标，LibreChat 成为寻求整合多元化 AI 服务与自主掌控界面的开发者的重要开源选择。",
+            "context": "随着各类闭源和开源 AI 模型的迅速普及，开发者和企业对能够无缝切换并安全托管的统一管理界面的需求日益增长。",
+            "key_takeaways": [
+              "统一接入主流商业模型与本地大语言模型。",
+              "采用自托管架构并具备安全的多用户访问控制。",
+              "内置代理、MCP、代码解释器及网页搜索等高级功能。"
+            ],
+            "highlights": [
+              "基于 TypeScript 开发，在 GitHub 拥有超过 48,000 星标。",
+              "支持多模态对话、图像与语音生成以及记忆管理工具。"
+            ]
+          },
+          "de": {
+            "title": "LibreChat: Die Open-Source-KI-Plattform zum Selbsthosten",
+            "summary": "LibreChat ist eine Open-Source-KI-Plattform zum Selbsthosten, die einen einheitlichen Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle ermöglicht. Die Lösung integriert erweiterte Funktionen wie Agenten, Subagenten, MCP, Code-Interpreter und sicheren Mehrbenutzerzugriff.",
+            "why_it_matters": "Sie bietet Anwendern und Organisationen eine zentralisierte, selbst gehostete Umgebung zur Nutzung verschiedener kommerzieller und lokaler KI-Modelle bei gleichzeitiger Kontrolle über den sicheren Zugriff.",
+            "extended_analysis": "Die in TypeScript geschriebene Plattform bietet ein umfassendes Ökosystem für flexible Workflows, einschließlich Websuche, Speicher, Projekten, geplanten Chats sowie multimodalen Funktionen für Sprach- und Bildgenerierung.\n\nMit über 48.000 Sternen auf GitHub ist das Projekt eine etablierte Open-Source-Lösung für Entwickler und Teams, die eine anpassbare und zentralisierte Schnittstelle für unterschiedliche KI-Dienste suchen.",
+            "context": "Im Zuge der schnellen Entwicklung von KI-Modellen steigt der Bedarf an einheitlichen, selbst gehosteten Schnittstellen, die den datenschutzkonformen und flexiblen Zugriff auf verschiedene Anbieter erleichtern.",
+            "key_takeaways": [
+              "Einheitlicher Zugriff auf führende kommerzielle und lokale KI-Modelle.",
+              "Selbst gehostete Architektur mit sicherem Mehrbenutzer-Zugriffsmanagement.",
+              "Umfangreicher Funktionsumfang inklusive Agenten, Subagenten und Code-Interpretern."
+            ],
+            "highlights": [
+              "TypeScript-basiertes Repository mit über 48.000 GitHub-Sternen.",
+              "Unterstützt multimodale Chats, Websuche, Speicher sowie Sprach- und Bildgenerierung."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18747,7 +18836,96 @@
     },
     "b79e12ae96f93647a6cf1142254dee2dde0bb44005c708b7f63c272e540a2c6f": {
       "fingerprint": "deb6c3c162912529507f563de60f3cf9c4d7eff524278bd729aceb7c3f1afe29",
-      "retry_after": "2026-12-16T20:56:30.064827+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Lo stato del commercio agentico con Jan Čurn di Apify",
+            "summary": "In questo episodio di Latent Space, il CEO di Apify Jan Čurn analizza l'ascesa del commercio agentico. Si esplora lo scenario in cui un agente AI spende denaro autonomamente, come nel caso del pagamento per una chiamata API o un servizio di scraping.",
+            "why_it_matters": "Comprendere come gli agenti autonomi gestiranno le transazioni economiche è fondamentale per anticipare le prossime sfide dell'infrastruttura digitale e dei pagamenti.",
+            "extended_analysis": "L'episodio affronta il panorama emergente in cui i sistemi di intelligenza artificiale non si limitano a elaborare dati, ma compiono scelte economiche. Quando un agente deve trovare eventi su Luma e decide di pagare uno scraper basato sui risultati, emergono interrogativi chiave sulla gestione del budget autonomo.\n\nLa discussione offre spunti preziosi sulle implicazioni pratiche ed economiche di questa transizione, evidenziando le dinamiche operative tra agenti autonomi e servizi digitali a pagamento.",
+            "context": "Il podcast Latent Space esplora le frontiere dell'intelligenza artificiale e dello sviluppo software, esaminando in questo episodio l'intersezione tra automazione avanzata e transazioni monetarie.",
+            "key_takeaways": [
+              "Analisi del funzionamento del commercio agentico e delle transazioni autonome.",
+              "Discussione sui micro-pagamenti e sui servizi di scraping attivati da agenti AI.",
+              "Prospettive sull'allocazione del budget per i sistemi di intelligenza artificiale."
+            ],
+            "highlights": [
+              "Ospite dell'episodio: Jan Čurn, CEO di Apify.",
+              "Discussione incentrata sui casi d'uso pratici degli agenti che effettuano acquisti di API."
+            ]
+          },
+          "en": {
+            "title": "The State of Agentic Commerce with Apify CEO Jan Čurn",
+            "summary": "In this episode of Latent Space, Apify CEO Jan Čurn explores the state of agentic commerce. The discussion examines scenarios where AI agents autonomously buy API calls or scraper results to complete tasks.",
+            "why_it_matters": "Understanding how autonomous agents handle financial transactions is crucial for foreseeing the next evolution in digital infrastructure and software workflows.",
+            "extended_analysis": "The episode dives into the emerging landscape where artificial intelligence systems execute economic decisions. When an agent needs to gather event data and decides to pay a result-based scraper, fundamental questions arise regarding autonomous budget management.\n\nThe conversation highlights the practical and economic implications of this shift, offering a clear look at the operational dynamics between autonomous agents and paid digital services.",
+            "context": "Latent Space investigates the cutting edge of artificial intelligence and software engineering, focusing here on the intersection of advanced automation and monetary transactions.",
+            "key_takeaways": [
+              "Exploration of agentic commerce and autonomous financial transactions.",
+              "Examination of micro-payments and scraper services triggered by AI agents.",
+              "Insights into budget allocation strategies for autonomous AI systems."
+            ],
+            "highlights": [
+              "Featured guest: Jan Čurn, CEO of Apify.",
+              "Focus on practical scenarios involving agents purchasing API calls."
+            ]
+          },
+          "es": {
+            "title": "El estado del comercio agéntico con Jan Čurn, CEO de Apify",
+            "summary": "En este episodio de Latent Space, el CEO de Apify, Jan Čurn, analiza el auge del comercio agéntico. Se examina qué sucede cuando un agente de IA compra de forma autónoma llamadas a API o servicios de scraping.",
+            "why_it_matters": "Comprender cómo los agentes autónomos gestionan las transacciones financieras es clave para anticipar los cambios en la infraestructura digital.",
+            "extended_analysis": "El episodio aborda el panorama en el que los sistemas de inteligencia artificial toman decisiones económicas. Cuando un agente necesita recopilar datos de eventos y paga por un servicio de extracción basado en resultados, surgen retos sobre la gestión autónoma del presupuesto.\n\nLa conversación ofrece perspectivas sobre las implicaciones operativas de esta transición entre agentes y servicios de pago.",
+            "context": "El podcast Latent Space explora las fronteras de la inteligencia artificial, analizando en esta entrega la intersección entre la automatización avanzada y las transacciones monetarias.",
+            "key_takeaways": [
+              "Análisis del comercio agéntico y las transacciones autónomas.",
+              "Discusión sobre micro-pagos y servicios de scraping activados por IA.",
+              "Perspectivas sobre la asignación de presupuestos para agentes."
+            ],
+            "highlights": [
+              "Invitado: Jan Čurn, CEO de Apify.",
+              "Enfoque en casos prácticos de agentes que adquieren llamadas a API."
+            ]
+          },
+          "zh-CN": {
+            "title": "Apify CEO Jan Čurn谈智能体商业的现状",
+            "summary": "在本期Latent Space播客中，Apify首席执行官Jan Čurn探讨了智能体商业（Agentic Commerce）的发展现状。节目分析了AI智能体自主购买API调用或抓取服务的具体场景。",
+            "why_it_matters": "理解自主智能体如何处理经济交易，对于预见数字基础设施和工作流的未来演变至关重要。",
+            "extended_analysis": "本期节目深入探讨了人工智能系统执行经济决策的新兴格局。当智能体需要收集活动数据并决定为按结果计费的抓取工具付费时，关于自主预算管理的实质性问题随之浮现。\n\n对话展示了这一转变的实际与经济影响，清晰呈现了自主智能体与付费数字服务之间的运行动态。",
+            "context": "Latent Space播客专注于探索人工智能与软件工程的前沿，本期聚焦于高级自动化与货币交易的交汇点。",
+            "key_takeaways": [
+              "探讨智能体商业及自主金融交易的发展。",
+              "审视由AI智能体触发的小额支付与数据抓取服务。",
+              "了解自主AI系统的预算分配策略。"
+            ],
+            "highlights": [
+              "特邀嘉宾：Apify CEO Jan Čurn。",
+              "聚焦智能体购买API调用的实际场景。"
+            ]
+          },
+          "de": {
+            "title": "Der Stand des Agentic Commerce mit Apify-CEO Jan Čurn",
+            "summary": "In dieser Episode von Latent Space beleuchtet Apify-CEO Jan Čurn den Zustand des Agentic Commerce. Diskutiert wird, wie KI-Agenten eigenständig API-Aufrufe oder Scraping-Dienste erwerben, um Aufgaben zu lösen.",
+            "why_it_matters": "Zu verstehen, wie autonome Agenten finanzielle Transaktionen abwickeln, ist entscheidend, um die nächste Entwicklung der digitalen Infrastruktur zu antizipieren.",
+            "extended_analysis": "Die Episode widmet sich der aufkommenden Landschaft, in der Künstliche Intelligenz wirtschaftliche Entscheidungen trifft. Wenn ein Agent Veranstaltungsdaten sucht und beschließt, für einen ergebnisbasierten Scraper zu bezahlen, wirft dies Fragen zur autonomen Budgetverwaltung auf.\n\nDas Gespräch bietet Einblicke in die praktischen und wirtschaftlichen Implikationen dieses Wandels und beleuchtet die operative Dynamik zwischen autonomen Agenten und kostenpflichtigen digitalen Diensten.",
+            "context": "Der Podcast Latent Space untersucht die Grenzen von Künstlicher Intelligenz und Softwareentwicklung und widmet sich hier der Schnittstelle zwischen fortgeschrittener Automatisierung und Geldtransaktionen.",
+            "key_takeaways": [
+              "Analyse von Agentic Commerce und autonomen Finanztransaktionen.",
+              "Betrachtung von Mikrozahlungen und Scraping-Diensten durch KI-Agenten.",
+              "Einblicke in Budgetierungsstrategien für autonome KI-Systeme."
+            ],
+            "highlights": [
+              "Zu Gast: Jan Čurn, CEO von Apify.",
+              "Schwerpunkt auf praktischen Szenarien des API-Kaufs durch Agenten."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 40,
+        "editor_pick_reason": ""
+      }
     },
     "f8cad1ec7781743136944037ff655a1ff3dd4a96b0b0e021f3cc4a6bf3ca3447": {
       "fingerprint": "7c2a6565a14472dd6f18d70cb6998488dfc4375ad2c31993b8b0623e27ee6802",
@@ -19051,11 +19229,197 @@
     "7f5f1844d769f29cfaf5179917a0a6daa07a20a0e97e65ba14aaca1a3e3f0b6e": {
       "fingerprint": "60d2752768b792af3a5f2342b33d307ba201ee8913039b11a53e2d7b904be1e8",
       "retry_after": "2026-12-17T04:38:49.786478+00:00"
+    },
+    "52c56ce87082eb02471f883e54b36c3390a75a31e936cfee8a8ea0e3893bab21": {
+      "fingerprint": "539b9a062af02d7e2895b05c702352784532de0bf8eca4a0b91d32c121060278",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "ERP agentici e contabilità in tempo reale con Stephen Hedlund",
+            "summary": "In questo episodio di The Cognitive Revolution, il conduttore ospita Stephen Hedlund, Head of Finance & Growth di Rillet. Si discute di ERP agentici, contabilità in tempo reale e modelli di prezzo basati sui risultati.",
+            "why_it_matters": "Esplora come l'automazione avanzata e i sistemi ERP definiti come agentici stiano ridefinendo la gestione finanziaria e aziendale.",
+            "extended_analysis": "Il podcast approfondisce il concetto di sistemi ERP (Enterprise Resource Planning), tradizionalmente utilizzati come fonte di verità finanziaria e contabile per le grandi aziende. Tramite la conversazione con Stephen Hedlund, l'episodio esamina l'evoluzione verso soluzioni definite agentiche.\n\nVengono inoltre affrontati temi cruciali come la contabilità in tempo reale e i nuovi approcci commerciali basati sui risultati, offrendo uno sguardo sulle tendenze in corso nel settore della tecnologia finanziaria aziendale.",
+            "context": "Il panorama dei software aziendali si sta evolvendo rapidamente con l'introduzione di strumenti definiti agentici, mirati a trasformare la gestione dei dati finanziari e contabili complessi.",
+            "key_takeaways": [
+              "Definizione e ruolo dei sistemi ERP come fonte di verità finanziaria.",
+              "Il concetto di ERP agentico presentato da Rillet.",
+              "L'importanza della contabilità in tempo reale e dei prezzi basati sui risultati."
+            ],
+            "highlights": [
+              "Ospite Stephen Hedlund, Head of Finance & Growth di Rillet.",
+              "Discussione focalizzata su ERP agentici e contabilità in tempo reale."
+            ]
+          },
+          "en": {
+            "title": "Agentic ERP and Real-Time Accounting with Stephen Hedlund",
+            "summary": "In this episode of The Cognitive Revolution, the host welcomes Stephen Hedlund, Head of Finance & Growth at Rillet. The conversation covers agentic ERP systems, real-time accounting, and outcome-based pricing models.",
+            "why_it_matters": "It offers a look into how advanced automation and agentic enterprise software are reshaping core financial operations and accounting workflows.",
+            "extended_analysis": "The episode explores Enterprise Resource Planning (ERP) systems, which traditionally serve as an enterprise's foundational source of truth for finance and accounting. Through the discussion with Stephen Hedlund, the podcast examines Rillet's positioning as an agentic ERP.\n\nListeners also explore innovations in real-time books and outcome pricing strategies, shedding light on the shifting dynamics of enterprise finance technology.",
+            "context": "Enterprise software is seeing continuous evolution toward automation and agent-driven workflows, transforming how organizations handle financial record-keeping.",
+            "key_takeaways": [
+              "Understanding the traditional function of ERP systems in enterprise finance.",
+              "Insights into Rillet's approach as an agentic ERP.",
+              "Exploration of real-time accounting and outcome pricing models."
+            ],
+            "highlights": [
+              "Features Stephen Hedlund, Head of Finance & Growth at Rillet.",
+              "Focuses on agentic ERP, real-time books, and outcome pricing."
+            ]
+          },
+          "es": {
+            "title": "ERP agénticos y contabilidad en tiempo real con Stephen Hedlund",
+            "summary": "En este episodio de The Cognitive Revolution, el invitado es Stephen Hedlund, Head of Finance & Growth en Rillet. Se analiza el concepto de ERP agéntico, la contabilidad en tiempo real y los precios basados en resultados.",
+            "why_it_matters": "Examina cómo la automatización avanzada y los sistemas empresariales agénticos están transformando la gestión financiera corporativa.",
+            "extended_analysis": "El podcast profundiza en los sistemas ERP (Enterprise Resource Planning), que actúan como la fuente central de verdad financiera y contable para las grandes empresas. A través de la entrevista con Stephen Hedlund, se explora la propuesta de Rillet como un ERP agéntico.\n\nAsimismo, se abordan temas clave como los libros contables en tiempo real y los modelos de precios por resultados, ofreciendo perspectivas sobre el futuro del software financiero.",
+            "context": "El sector del software empresarial experimenta cambios continuos orientados a la automatización inteligente y a la gestión financiera en tiempo real.",
+            "key_takeaways": [
+              "El rol fundamental de los sistemas ERP en las finanzas empresariales.",
+              "La propuesta de valor de Rillet en el ámbito de los ERP agénticos.",
+              "El impacto de la contabilidad en tiempo real y los precios por resultados."
+            ],
+            "highlights": [
+              "Invitado Stephen Hedlund, Head of Finance & Growth en Rillet.",
+              "Conversación sobre ERP agéntico y contabilidad en tiempo real."
+            ]
+          },
+          "zh-CN": {
+            "title": "对话斯蒂芬·赫德lund：探讨智能体ERP与实时财务",
+            "summary": "在本期《认知革命》播客中，主持人邀请了Rillet财务与增长负责人斯蒂芬·赫德lund。节目探讨了自称“智能体ERP”的系统、实时财务账目以及结果定价模式。",
+            "why_it_matters": "本期节目展示了高级自动化与智能体企业软件如何重塑核心财务运营和会计工作流。",
+            "extended_analysis": "播客深入探讨了企业资源规划（ERP）系统，这些系统传统上是企业财务和会计可信赖的核心来源。通过与斯蒂芬·赫德lund的对话，节目审视了Rillet作为智能体ERP的定位。\n\n听众还将了解实时账目和结果定价策略方面的创新，揭示企业财务技术不断变化的动态。",
+            "context": "企业软件正持续向自动化和智能驱动的工作流演进，彻底改变组织处理财务记录的方式。",
+            "key_takeaways": [
+              "了解ERP系统在企业财务中的传统职能。",
+              "深入了解Rillet作为智能体ERP的方法。",
+              "探索实时会计与结果定价模型。"
+            ],
+            "highlights": [
+              "嘉宾为Rillet财务与增长负责人斯蒂芬·赫德lund。",
+              "聚焦智能体ERP、实时账目与结果定价。"
+            ]
+          },
+          "de": {
+            "title": "Agentische ERP und Echtzeit-Buchhaltung mit Stephen Hedlund",
+            "summary": "In dieser Episode von The Cognitive Revolution ist Stephen Hedlund, Head of Finance & Growth bei Rillet, zu Gast. Im Mittelpunkt stehen agentische ERP-Systeme, Echtzeit-Buchhaltung und ergebnisbasierte Preismodelle.",
+            "why_it_matters": "Beleuchtet, wie fortschrittliche Automatisierung und agentische Unternehmenssoftware zentrale Finanzprozesse und Buchhaltungs-Workflows neu definieren.",
+            "extended_analysis": "Der Podcast widmet sich Enterprise Resource Planning (ERP)-Systemen, die traditionell als verlässliche Quelle für Finanz- und Buchhaltungsdaten in Unternehmen dienen. Im Gespräch mit Stephen Hedlund wird Rillet als agentisches ERP vorgestellt.\n\nZudem werden Innovationen bei Echtzeit-Buchhaltungsbüchern und ergebnisbasierten Preisstrategien diskutiert, was Einblicke in den Wandel der Finanztechnologie für Unternehmen gewährt.",
+            "context": "Die Unternehmenssoftware entwickelt sich rasant in Richtung Automatisierung und agentenbasierter Workflows, wodurch die Handhabung von Finanzdaten nachhaltig verändert wird.",
+            "key_takeaways": [
+              "Die traditionelle Rolle von ERP-Systemen im Unternehmensfinanzwesen.",
+              "Einblicke in den Ansatz von Rillet als agentisches ERP.",
+              "Erklärung von Echtzeit-Buchhaltung und ergebnisbasierten Preisen."
+            ],
+            "highlights": [
+              "Mit Gast Stephen Hedlund, Head of Finance & Growth bei Rillet.",
+              "Fokus auf agentische ERP, Echtzeit-Bücher und Outcome Pricing."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 40,
+        "editor_pick_reason": ""
+      }
+    },
+    "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1": {
+      "fingerprint": "9b0efda1dfe4013c019f5852d52bbb20112063bf568d8e8cc2b31e5c7b0924c4",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "OpenAI propone standard di sicurezza condivisi per l'IA",
+            "summary": "OpenAI ha delineato una proposta per stabilire standard di sicurezza condivisi nell'intelligenza artificiale, con l'obiettivo di garantire che l'umanità mantenga il controllo sul futuro man mano che i sistemi diventano più capaci.",
+            "why_it_matters": "La proposta affronta la necessità di bilanciare la forte competizione commerciale e nazionale con standard di sicurezza comuni, evitando che chi adotta maggiore cautela subisca svantaggi competitivi.",
+            "extended_analysis": "Nel documento, i vertici di OpenAI evidenziano come lo sviluppo dell'IA stia accelerando in vari settori, dalla ricerca scientifica alla sicurezza nazionale. Tuttavia, guardando verso una futura superintelligenza, l'azienda sottolinea la necessità di preservare l'autonomia individuale e di imporre limiti a quanto i sistemi possano superare le capacità umane, basandosi anche su metriche come la perplexity.\n\nPer superare soglie di capacità avanzate, OpenAI suggerisce di richiedere salvaguardie adeguate e standard monitorabili, evitando che decisioni critiche sulla sicurezza vengano prese senza il confronto con altri laboratori del settore.",
+            "context": "Il dibattito sulla governance e sui limiti di sicurezza dell'intelligenza artificiale avanzata coinvolge sia le dinamiche di mercato tra aziende concorrenti sia le priorità strategiche e di sicurezza nazionale dei governi.",
+            "key_takeaways": [
+              "L'obiettivo dichiarato è mantenere l'essere umano al controllo dello sviluppo dell'IA.",
+              "Si propongono limiti evolutivi alle capacità della superintelligenza rispetto all'uomo.",
+              "Si suggerisce l'uso della perplexity e di metriche simili per definire standard condivisi."
+            ],
+            "highlights": [
+              "Proposta di standard di sicurezza condivisi per l'IA avanzata.",
+              "Necessità di salvaguardie certificate per superare le soglie di capacità."
+            ]
+          },
+          "en": {
+            "title": "OpenAI Proposes Shared Safety Standards for AI Future",
+            "summary": "OpenAI has published a proposal for shared AI safety standards designed to help ensure humans remain in control of the future as artificial intelligence systems grow significantly more capable.",
+            "why_it_matters": "Establishing common standards helps prevent labs exercising caution from facing competitive disadvantages, while addressing the governance challenges of approaching superintelligence.",
+            "extended_analysis": "The proposal examines AI development through commercial, national, and human lenses, arguing that while market competition drives progress, a shared framework is vital as systems advance. OpenAI suggests evolving limits on capability relative to humans and requiring demonstrated safeguards before crossing specific thresholds.\n\nThe document highlights perplexity—used alongside other evaluations—as a promising metric for establishing shared capability standards, emphasizing monitorability as systems become harder to oversee.",
+            "context": "As advanced artificial intelligence accelerates across commercial and national security domains, developers face complex trade-offs between rapid innovation and rigorous safety measures.",
+            "key_takeaways": [
+              "OpenAI proposes establishing shared safety standards for future AI capabilities.",
+              "The framework suggests evolving limits on intelligence relative to humans.",
+              "Perplexity is proposed as a potential foundation for measuring capability thresholds."
+            ],
+            "highlights": [
+              "Published proposal by OpenAI leadership addressing superintelligence.",
+              "Call for shared metrics to prevent isolated safety decisions at a competitive cost."
+            ]
+          },
+          "es": {
+            "title": "OpenAI propone estándares de seguridad compartidos para la IA",
+            "summary": "OpenAI ha presentado una propuesta de estándares de seguridad compartidos para garantizar que los seres humanos mantengan el control del futuro a medida que la inteligencia artificial avanza.",
+            "why_it_matters": "La iniciativa busca equilibrar la competencia comercial y nacional con marcos de seguridad comunes, evitando que la cautela suponga una desventaja competitiva para los laboratorios.",
+            "extended_analysis": "El texto analiza el desarrollo de la inteligencia artificial desde perspectivas comerciales, nacionales y humanas, señalando que la competencia fomenta el progreso pero requiere normas acordadas ante la llegada de la superinteligencia.\n\nSe proponen límites evolutivos en las capacidades de los modelos respecto a los humanos y la exigencia de salvaguardas verificables antes de superar ciertos umbrales, utilizando la perplejidad como una métrica base.",
+            "context": "El rápido avance de la inteligencia artificial plantea desafíos regulatorios y de seguridad globales, impulsando debates sobre cómo alinear la innovación técnica con el control humano.",
+            "key_takeaways": [
+              "Se proponen estándares compartidos para gestionar el desarrollo de la superinteligencia.",
+              "Se sugieren límites evolutivos a las capacidades de los modelos frente a los humanos.",
+              "Se destaca la perplejidad como métrica útil para medir umbrales de capacidad."
+            ],
+            "highlights": [
+              "Publicación centrada en mantener el control humano sobre la IA.",
+              "Enfoque en la necesidad de estándares monitorizables en el sector."
+            ]
+          },
+          "zh-CN": {
+            "title": "OpenAI提出共享人工智能安全标准的构想",
+            "summary": "OpenAI发布了一项关于共享AI安全标准的提案，旨在确保随着人工智能技术日益强大，人类能够在未来继续保持控制权。",
+            "why_it_matters": "该提议旨在平衡激烈的商业与国家竞争，通过建立共同的安全基准，防止采取谨慎态度的研发机构在竞争中处于劣势。",
+            "extended_analysis": "文章从商业、国家和人类三个维度探讨了人工智能的发展。虽然市场竞争有助于推动技术进步并防止权力过度集中，但在迈向超级智能的过程中，行业需要建立共同的标准。\n\n提案建议对模型超越人类的能力设定进化限制，并在跨越关键能力阈值之前要求具备经过验证的安全保障措施，同时探讨了利用困惑度（perplexity）等指标来建立基准的可能性。",
+            "context": "随着人工智能在科学研究和国家安全领域的应用不断加速，确保技术可控并建立行业共识已成为全球技术治理的重要议题。",
+            "key_takeaways": [
+              "OpenAI提出建立共享的AI安全标准以确保人类控制权。",
+              "建议对超级智能相对于人类的能力设定动态限制。",
+              "提出利用困惑度等评估方法来测算能力阈值。"
+            ],
+            "highlights": [
+              "由OpenAI领导层发布的关于未来AI安全的文章。",
+              "强调在商业竞争中建立跨实验室安全共识的必要性。"
+            ]
+          },
+          "de": {
+            "title": "OpenAI schlägt gemeinsame KI-Sicherheitsstandards vor",
+            "summary": "OpenAI hat einen Vorschlag für gemeinsame Sicherheitsstandards in der künstlichen Intelligenz vorgelegt, um sicherzustellen, dass der Mensch bei wachsenden Fähigkeiten die Kontrolle behält.",
+            "why_it_matters": "Der Ansatz soll kommerzielle Konkurrenz mit gemeinsamen Sicherheitsregeln vereinbaren, damit vorsichtig agierende Labore keinen wettbewerbliche Nachteile erleiden.",
+            "extended_analysis": "Das Papier beleuchtet die KI-Entwicklung aus wirtschaftlicher, nationaler und menschlicher Perspektive. Während Marktwettbewerb Innovationen fördert, wird angesichts künftiger Superintelligenz ein gemeinsamer Rahmen für die Sicherheit gefordert.\n\nVorgeschlagen werden anpassbare Grenzen für die Leistungsfähigkeit von Modellen im Vergleich zum Menschen sowie der Nachweis von Sicherheitsvorkehrungen vor dem Überschreiten bestimmter Schwellenwerte, wobei Metriken wie die Perplexität als Orientierung dienen können.",
+            "context": "Die rasante Entwicklung hochentwickelter KI wirft grundlegende Fragen zur globalen Regulierung und zur Balance zwischen technologischem Fortschritt und menschlicher Kontrolle auf.",
+            "key_takeaways": [
+              "Vorschlag für gemeinsame Sicherheitsstandards zur Wahrung der menschlichen Kontrolle.",
+              "Diskussion über evolutive Grenzen der KI-Leistungsfähigkeit.",
+              "Verwendung von Metriken wie Perplexität zur Messung von Fähigkeitsschwellen."
+            ],
+            "highlights": [
+              "Veröffentlichung zur Zukunft der Superintelligenz von OpenAI.",
+              "Forderung nach branchenweiten Standards zur Überwindung von Sicherheitslücken."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 65,
+        "editor_pick_reason": ""
+      }
     }
   },
   "daily": {
-    "date": "2026-12-16",
-    "count": 2,
+    "date": "2026-12-17",
+    "count": 4,
     "picks": 0
   }
 }
