@@ -18156,8 +18156,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "5883009b57abb6ad2df41c1c415b7faf623905f483ffe6fdf13ffa4fee682562",
-      "retry_after": "2026-12-18T11:56:37.574345+00:00"
+      "fingerprint": "154d76c94247d833595df516f1c7f2bc5a364ab65cd7a61bcfd0029852bb8dfd",
+      "retry_after": "2026-12-18T18:46:14.712730+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18444,7 +18444,7 @@
     },
     "8b9d0c3fb57eac55098ceaa29abe34aa2c0a0e5c435a92799bf2e0362489de2d": {
       "fingerprint": "7ff67836dd1b1c53ffa112990dc2741b3af1ce6f9c58da482b8a4b583c0470d9",
-      "retry_after": "2026-12-18T06:34:51.948905+00:00"
+      "retry_after": "2026-12-18T18:46:04.202521+00:00"
     },
     "f6aa679babd7a46ab86e2b4ffd82304ea8316bbfc99227de705e29fe05500181": {
       "fingerprint": "7d932d77e0f8c2079a81182d7f0f84087cfc3fa1ea283ba694d8d6faad59ec47",
@@ -18572,8 +18572,97 @@
       }
     },
     "f8cad1ec7781743136944037ff655a1ff3dd4a96b0b0e021f3cc4a6bf3ca3447": {
-      "fingerprint": "7c2a6565a14472dd6f18d70cb6998488dfc4375ad2c31993b8b0623e27ee6802",
-      "retry_after": "2026-12-09T06:59:32.430900+00:00"
+      "fingerprint": "f80585d30a2e1028bfcb743f33617988fa8ff1378ffea3bc64e0e170b5ba0add",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Google DeepMind presenta WeatherNext 3 per le previsioni meteo",
+            "summary": "Google DeepMind ha annunciato WeatherNext 3, il suo modello di intelligenza artificiale meteorologica globale più avanzato. Il sistema è progettato per generare previsioni ogni ora del giorno, fornendo dati locali per persone e aziende integrati nei prodotti Google.",
+            "why_it_matters": "Questo modello rappresenta un passo avanti nell'applicazione dell'intelligenza artificiale alle previsioni meteorologiche globali, offrendo aggiornamenti orari sia per i singoli utenti che per il settore aziendale.",
+            "extended_analysis": "La previsione meteorologica basata sull'intelligenza artificiale continua a evolversi grazie a iniziative come WeatherNext di Google DeepMind. Integrando la tecnologia direttamente nei prodotti Google, l'azienda punta a rendere i dati climatici e le previsioni locali più accessibili a livello globale.\n\nSebbene i dettagli completi delle prestazioni tecniche debbano ancora essere esplorati tramite la documentazione di ricerca ufficiale, l'introduzione di modelli orari segna una direzione importante per l'efficienza predittiva.",
+            "context": "Il settore della previsione meteo globale sta vedendo una forte spinta verso l'uso di modelli di apprendimento automatico avanzati per migliorare la velocità e la granularità dei dati previsionali rispetto ai metodi tradizionali.",
+            "key_takeaways": [
+              "WeatherNext 3 è il modello meteo globale più avanzato di Google DeepMind.",
+              "Genera previsioni ogni ora del giorno per utenti e aziende.",
+              "I dati previsionali sono integrati direttamente nei prodotti Google."
+            ],
+            "highlights": [
+              "Annunciato da Google DeepMind come modello globale di nuova generazione.",
+              "Fornisce dati locali e aggiornamenti orari."
+            ]
+          },
+          "en": {
+            "title": "Google DeepMind Unveils WeatherNext 3 for Global Forecasting",
+            "summary": "Google DeepMind has introduced WeatherNext 3, its most advanced global weather AI model to date. The system is designed to generate forecasts every hour of the day, delivering local data for individuals and enterprises within Google products.",
+            "why_it_matters": "The model brings frequent hourly meteorological forecasts to everyday products, potentially enhancing how local weather information is accessed by consumers and businesses alike.",
+            "extended_analysis": "AI-driven meteorology is expanding rapidly as labs develop models capable of handling complex global climate patterns with greater speed. WeatherNext 3 aims to bridge raw computational research and practical application by embedding high-frequency forecasts directly into ecosystem products.\n\nAs deployment scales, observation of operational reliability and integration depth will be critical for understanding its broader industry footprint.",
+            "context": "Machine learning approaches in meteorology seek to complement or replace legacy numerical weather prediction systems by drastically reducing computation time while maintaining accuracy.",
+            "key_takeaways": [
+              "WeatherNext 3 is Google DeepMind's most advanced global weather AI model.",
+              "It generates forecasts every hour of the day.",
+              "The system delivers local weather data integrated into Google products."
+            ],
+            "highlights": [
+              "Introduced by Google DeepMind.",
+              "Delivers local data for people and enterprises."
+            ]
+          },
+          "es": {
+            "title": "Google DeepMind presenta WeatherNext 3 para predicción meteorológica",
+            "summary": "Google DeepMind ha anunciado WeatherNext 3, su modelo de inteligencia artificial meteorológica global más avanzado. El sistema genera previsiones cada hora del día, proporcionando datos locales para particulares y empresas integrados en los productos de Google.",
+            "why_it_matters": "Este desarrollo acerca la predicción meteorológica basada en IA de alta frecuencia directamente a los usuarios y entornos corporativos a través de las herramientas de Google.",
+            "extended_analysis": "La integración de modelos meteorológicos avanzados de IA marca una evolución notable en la forma en que se procesan y distribuyen los datos climáticos globales. WeatherNext 3 busca ofrecer actualizaciones horarias detalladas para mejorar la accesibilidad de la información local.\n\nA medida que el proyecto se despliega, será relevante examinar su rendimiento operativo frente a los estándares de la industria y su impacto en la planificación empresarial.",
+            "context": "La meteorología computacional está adoptando el aprendizaje automático para procesar volúmenes masivos de datos ambientales con mayor rapidez y eficiencia que los métodos numéricos tradicionales.",
+            "key_takeaways": [
+              "WeatherNext 3 es el modelo meteorológico global más avanzado de Google DeepMind.",
+              "Genera previsiones cada hora del día.",
+              "Los datos locales se integran directamente en los productos de Google."
+            ],
+            "highlights": [
+              "Presentado por Google DeepMind.",
+              "Diseñado para personas y empresas."
+            ]
+          },
+          "zh-CN": {
+            "title": "Google DeepMind 发布 WeatherNext 3 全球天气AI模型",
+            "summary": "Google DeepMind 推出了迄今为止最先进的全球天气人工智能模型 WeatherNext 3。该系统旨在每小时生成天气预报，为个人和企业提供集成在 Google 产品中的本地数据。",
+            "why_it_matters": "该模型通过提供全天每小时的频繁预测，将先进的 AI 气象数据直接带入日常产品和企业应用中。",
+            "extended_analysis": "随着人工智能在气象领域的应用不断深入，研究实验室正致力于开发能够高效处理全球气候数据的模型。WeatherNext 3 的推出体现了将前沿科学研究转化为实际应用生态系统的努力。\n\n未来需要关注其在实际运行中的具体表现以及与现有气象基础设施的融合方式。",
+            "context": "现代气象学正在积极探索机器学习方法，以期在保持计算效率的同时提升全球天气预测的速度和精度。",
+            "key_takeaways": [
+              "WeatherNext 3 是 Google DeepMind 最先进的全球天气 AI 模型。",
+              "系统每小时生成天气预报。",
+              "为个人和企业提供集成至 Google 产品的本地数据。"
+            ],
+            "highlights": [
+              "由 Google DeepMind 开发。",
+              "提供全天每小时的本地天气数据。"
+            ]
+          },
+          "de": {
+            "title": "Google DeepMind stellt WeatherNext 3 für Wettervorhersagen vor",
+            "summary": "Google DeepMind hat WeatherNext 3 vorgestellt, sein bisher fortschrittlichstes globales Wetter-KI-Modell. Das System generiert stündliche Vorhersagen und liefert lokale Daten für Privatpersonen und Unternehmen, integriert in Google-Produkte.",
+            "why_it_matters": "Das Modell bringt hochfrequente, stündliche Wettervorhersagen direkt in alltägliche Produkte und unterstützt damit Verbraucher sowie Unternehmen bei der lokalen Datenversorgung.",
+            "extended_analysis": "Die Entwicklung von KI-gestützten Wettermodellen schreitet zügig voran, um globale Klimadaten schneller und effizienter zu verarbeiten. Mit WeatherNext 3 zielt Google DeepMind darauf ab, fortschrittliche Prognosen direkt in die bestehenden Produktlandschaften einzubinden.\n\nDie praktische Umsetzung und der operative Nutzen im Alltag werden zeigen, wie sich diese Modelle im Vergleich zu traditionellen Vorhersagemethoden etablieren.",
+            "context": "Die Meteorologie setzt zunehmend auf maschinelles Lernen, um den enormen Rechenaufwand herkömmlicher numerischer Wettervorhersagemodelle zu ergänzen oder zu optimieren.",
+            "key_takeaways": [
+              "WeatherNext 3 ist das fortschrittlichste globale Wetter-KI-Modell von Google DeepMind.",
+              "Es generiert zu jeder Stunde des Tages Wettervorhersagen.",
+              "Lokale Daten werden direkt in Google-Produkte integriert."
+            ],
+            "highlights": [
+              "Entwickelt von Google DeepMind.",
+              "Stellt lokale Daten für Menschen und Unternehmen bereit."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     },
     "50340ad7e34f45b5d4c902cc17e3888506dcf080bf174a5d30cb0e8d7d310308": {
       "fingerprint": "794f4e4ec09949c33fcd5b4efe96501521e87612cdbfa2d70ba6b29309c12298",
@@ -19329,7 +19418,7 @@
     },
     "452352ccca9c919d71e58e8d59af9d617339c294af9ed689394efa4046420ada": {
       "fingerprint": "85530c020cd9ed25beb4c39da4fe31a66ff17271893825834c8fa8d34963c565",
-      "retry_after": "2026-12-18T11:56:37.322574+00:00"
+      "retry_after": "2026-12-18T18:46:00.189922+00:00"
     },
     "db17aec4d5cc7644513940266dfc63cccb5dc9f89b30fee7d9064d56b328ffd8": {
       "fingerprint": "0bffa78252f2f04db6427d2b405d9a675dba662cbe0322cc83faadc471bb7426",
@@ -19435,7 +19524,7 @@
   },
   "daily": {
     "date": "2026-12-18",
-    "count": 0,
+    "count": 1,
     "picks": 0
   }
 }
