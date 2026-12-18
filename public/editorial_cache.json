@@ -15431,97 +15431,8 @@
       "retry_after": "2026-11-30T16:38:35.626339+00:00"
     },
     "b9d3ce69ec15443a46bca21a22eab08b6d659697d63d8ea6a1d9f0b0fdc224d1": {
-      "fingerprint": "b6e25f81bb0e4db02fe2ce525ec82014567a9305e284f87ba95585c0857755b5",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "TiDAR: un'architettura ibrida per l'efficienza dei modelli linguistici",
-            "summary": "I ricercatori presentano TiDAR, un'architettura ibrida a livello di sequenza che unisce la generazione parallela dei modelli di diffusione con la qualità dei modelli autoregressivi. Il sistema genera i token tramite diffusione e campiona l'output in modo autoregressivo in un unico passaggio.",
-            "why_it_matters": "TiDAR punta a colmare il divario di qualità con i modelli autoregressivi tradizionali, offrendo al contempo velocità di elaborazione significativamente superiori grazie a un efficiente sfruttamento delle risorse di calcolo.",
-            "extended_analysis": "I modelli linguistici a diffusione promettono una generazione parallela rapida, mentre i modelli autoregressivi eccellono per qualità grazie alla struttura causale. Tuttavia, le soluzioni esistenti non riescono a bilanciare efficacemente efficienza e qualità, introducendo compromessi nella decodifica o penalizzando le prestazioni generali.\n\nTiDAR affronta questo problema combinando il processo di 'pensiero' in diffusione e la 'conversazione' autoregressiva all'interno di un unico passaggio di elaborazione, sfruttando maschere di attenzione strutturate appositamente per ottimizzare la densità di calcolo delle GPU.\n\nValutato a scale di 1,5B e 8B parametri, il modello mostra una solida integrazione tra capacità di bozza e verifica, mantenendo un'architettura autonoma a bassa complessità operativa ideale per i contesti di servizio moderni.",
-            "context": "Nel panorama dell'intelligenza artificiale generativa, bilanciare la velocità di generazione e la qualità linguistica rimane una sfida centrale. L'adozione di architetture ibride rappresenta una delle direzioni più esplorate per superare i limiti dei singoli paradigmi di modellazione.",
-            "key_takeaways": [
-              "TiDAR combina modelli di diffusione e autoregressivi in un'unica architettura ibrida.",
-              "Utilizza maschere di attenzione strutturate per completare il processo in un solo passaggio.",
-              "Raggiunge incrementi significativi di token al secondo rispetto ai modelli standard."
-            ],
-            "highlights": [
-              "Architettura a livello di sequenza per la generazione parallela e sequenziale.",
-              "Valutato su scale di 1,5B e 8B parametri su compiti generativi e di verosimiglianza."
-            ]
-          },
-          "en": {
-            "title": "TiDAR: Think in Diffusion, Talk in Autoregression",
-            "summary": "Researchers introduce TiDAR, a sequence-level hybrid architecture that combines fast parallel diffusion generation with autoregressive quality. By using structured attention masks, the model drafts tokens in diffusion and samples outputs autoregressively in a single forward pass.",
-            "why_it_matters": "TiDAR aims to bridge the quality gap with standard autoregressive models while significantly boosting generation speed, offering a serving-friendly standalone design.",
-            "extended_analysis": "Diffusion language models offer fast parallel generation, whereas autoregressive models excel in quality due to their natural causal structure. Existing methods struggle to balance these traits, often compromising drafting efficiency or suffering from quality degradation.\n\nTiDAR solves this by integrating diffusion-based token drafting with autoregressive sampling within a single forward pass. This leverages GPU compute density without relying on separate auxiliary models, maintaining exact KV cache support.\n\nEvaluated at 1.5B and 8B scales, the architecture demonstrates strong performance against standard baselines, achieving notable improvements in token throughput while preserving high linguistic quality.",
-            "context": "Balancing high throughput and model accuracy is a persistent challenge in language model deployment. Hybrid paradigms attempt to merge the parallel nature of diffusion with the sequential precision of autoregression.",
-            "key_takeaways": [
-              "Hybrid architecture unifying diffusion drafting and autoregressive sampling.",
-              "Operates within a single forward pass using specialized attention masks.",
-              "Evaluated extensively at 1.5B and 8B parameter scales."
-            ],
-            "highlights": [
-              "Performs drafting and verification efficiently as a standalone model.",
-              "Supports exact KV cache for improved serving performance."
-            ]
-          },
-          "es": {
-            "title": "TiDAR: Arquitectura híbrida para modelos lingüísticos eficientes",
-            "summary": "Presentan TiDAR, una arquitectura híbrida que combina la generación paralela de los modelos de difusión con la calidad de los modelos autoregresivos. El sistema genera los tokens mediante difusión y los muestrea de forma autoregresiva en un solo paso.",
-            "why_it_matters": "TiDAR busca cerrar la brecha de calidad con los modelos autoregresivos tradicionales, ofreciendo al mismo tiempo velocidades de procesamiento superiores y un diseño optimizado para producción.",
-            "extended_analysis": "Los modelos de difusión ofrecen una rápida generación paralela, mientras que los autoregresivos destacan por su calidad gracias a su estructura causal. Sin embargo, los métodos actuales suelen sacrificar eficiencia en la fase de borrador o calidad final.\n\nTiDAR aborda este desafío uniendo la fase de borrador en difusión y el muestreo autoregresivo en una única pasada de inferencia, utilizando máscaras de atención estructuradas para maximizar el uso del hardware.\n\nEvaluado en escalas de 1,5B y 8B parámetros, el modelo demuestra un equilibrio sólido entre capacidad de generación y verificación, facilitando su despliegue práctico como un sistema independiente.",
-            "context": "En el desarrollo de la inteligencia artificial, optimizar la velocidad de inferencia sin comprometer la precisión lingüística sigue siendo un objetivo clave. Las arquitecturas híbridas buscan aprovechar lo mejor de múltiples enfoques.",
-            "key_takeaways": [
-              "Combina difusión y autoregresión en una sola arquitectura de secuencia.",
-              "Emplea máscaras de atención estructuradas en una única pasada hacia adelante.",
-              "Ofrece mejoras notables en la generación de tokens por segundo."
-            ],
-            "highlights": [
-              "Diseñado como un modelo independiente y fácil de desplegar.",
-              "Evaluado en tareas generativas frente a alternativas estándar."
-            ]
-          },
-          "zh-CN": {
-            "title": "TiDAR：融合扩散与自回归的 混合语言模型架构",
-            "summary": "研究人员推出了TiDAR，这是一种序列级混合架构，能够将扩散模型的快速并行生成能力与自回归模型的语言质量相结合。该系统通过定制的结构化注意力掩码，在单次前向传递中完成扩散草稿与自回归采样。",
-            "why_it_matters": "TiDAR旨在消除传统自回归模型的质量差距，同时大幅提升生成吞吐量，为实际部署提供了一种低开销的独立模型方案。",
-            "extended_analysis": "扩散语言模型具备快速并行生成的潜力，而自回归模型则因因果结构在语言建模上表现出众。现有的折中方法往往在草稿效率或生成质量上面临取舍。\n\nTiDAR通过在单次前向传递中整合扩散生成与自回归采样解决了这一问题，充分利用了GPU的计算密度，并保持了对KV缓存的支持。\n\n在1.5B和8B规模下进行的评估表明，该模型在保持高生成质量的同时，显著提高了吞吐性能，为大语言模型的高效服务开辟了新途径。",
-            "context": "在当前人工智能领域，如何在保证文本生成质量的同时实现高吞吐量，一直是架构设计的重要研究方向。混合模型的探索旨在克服单一范式的局限性。",
-            "key_takeaways": [
-              "结合扩散草稿与自回归采样的序列级混合架构。",
-              "利用结构化注意力掩码在单次前向传递中运行。",
-              "在多个参数规模下进行了广泛的性能评估。"
-            ],
-            "highlights": [
-              "作为独立模型具备低开销和易部署的特点。",
-              "支持精确的KV缓存以优化服务效率。"
-            ]
-          },
-          "de": {
-            "title": "TiDAR: Hybridarchitektur für effiziente Sprachmodelle",
-            "summary": "Forscher stellen TiDAR vor, eine sequenzbasierte Hybridarchitektur, die schnelle parallele Diffusionsgenerierung mit autoregressiver Qualität verbindet. Das System erstellt Tokens durch Diffusion und sampelt die Ausgabe autoregressiv in einem einzigen Durchlauf.",
-            "why_it_matters": "TiDAR zielt darauf ab, die Qualitätslücke zu autoregressiven Standardmodellen zu schließen und gleichzeitig den Durchsatz durch eine effiziente Auslastung der Rechenressourcen deutlich zu erhöhen.",
-            "extended_analysis": "Diffusionssprachmodelle bieten eine schnelle parallele Generierung, während autoregressive Modelle aufgrund ihrer kausalen Struktur für ihre Qualität bekannt sind. Bisherige Methoden hatten Schwierigkeiten, beide Aspekte optimal auszubalancieren.\n\nTiDAR löst dies, indem es den Diffusions-Entwurf und die autoregressive Abtastung in einem einzigen Vorwärtsdurchlauf vereint. Dabei werden speziell strukturierte Aufmerksamkeitsmasken genutzt, um die Rechenleistung optimal zu verwenden.\n\nEvaluierungen in den Größenordnungen von 1,5B und 8B Parametern zeigen, dass die Architektur als eigenständiges Modell mit geringem Overhead betrieben werden kann und im Vergleich zu herkömmlichen Ansätzen vorteilhafte Leistungswerte liefert.",
-            "context": "Die Optimierung von Inferenzgeschwindigkeit und Sprachqualität ist eine zentrale Herausforderung in der Entwicklung moderner KI-Modelle. Hybridansätze versuchen, die Stärken verschiedener Generierungslogiken zu vereinen.",
-            "key_takeaways": [
-              "Kombiniert Diffusionsgenerierung und autoregressive Abtastung in einem System.",
-              "Nutzt strukturierte Aufmerksamkeitsmasken in einem einzigen Vorwärtsdurchlauf.",
-              "Getestet in verschiedenen Modellgrößen mit Fokus auf Effizienz."
-            ],
-            "highlights": [
-              "Entwickelt als eigenständiges Modell mit geringem Betriebsaufwand.",
-              "Unterstützt exakten KV-Cache für verbesserte Leistung beim Serving."
-            ]
-          }
-        },
-        "editorial_level": "editors_pick",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 85,
-        "editor_pick_reason": "TiDAR propone un'architettura ibrida innovativa tra diffusione e autoregressione, affrontando un collo di bottiglia cruciale per l'efficienza dei modelli linguistici su larga scala."
-      }
+      "fingerprint": "5db28cb1e4bc01a41ebd60bd9390f23d0e6dcbaaf59720a80aa3f8455740a7c8",
+      "retry_after": "2026-12-18T11:56:37.497452+00:00"
     },
     "d68f2d3cf9bdfb4a0b273e4ee25da9229096d37e0b570e12ec2ef020bcb2e573": {
       "fingerprint": "7cc0ee29f1a2737b75144a292bf6c61444ffa1ad28068178bc316192547dcf66",
@@ -18245,8 +18156,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "da1b6ff2f8b12a5d0145aeb170cffeb589af67cf1788408ff3363f43f0b16bdf",
-      "retry_after": "2026-12-18T06:34:52.120148+00:00"
+      "fingerprint": "5883009b57abb6ad2df41c1c415b7faf623905f483ffe6fdf13ffa4fee682562",
+      "retry_after": "2026-12-18T11:56:37.574345+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -19418,7 +19329,7 @@
     },
     "452352ccca9c919d71e58e8d59af9d617339c294af9ed689394efa4046420ada": {
       "fingerprint": "85530c020cd9ed25beb4c39da4fe31a66ff17271893825834c8fa8d34963c565",
-      "retry_after": "2026-12-18T02:50:42.300524+00:00"
+      "retry_after": "2026-12-18T11:56:37.322574+00:00"
     },
     "db17aec4d5cc7644513940266dfc63cccb5dc9f89b30fee7d9064d56b328ffd8": {
       "fingerprint": "0bffa78252f2f04db6427d2b405d9a675dba662cbe0322cc83faadc471bb7426",
@@ -19516,6 +19427,10 @@
     "1fad00c95fe3e1943995af265c77de3a16cd31769bc96462884c27064497070c": {
       "fingerprint": "e43801c3a709d6755bc675971fdf23ddeb4acd2acde97d52a7c28fb72ab5d70d",
       "retry_after": "2026-12-18T06:34:52.028272+00:00"
+    },
+    "2bd16db4d55b08098bf1b0f7dddf861f53bdf2b9e325c0167a054cb2d6dd1868": {
+      "fingerprint": "a6ab03bb449e2f3cc3f2ff1e979bffd52995cae19ba9e73f35a3e309fed9f7ed",
+      "retry_after": "2026-12-18T11:56:37.419936+00:00"
     }
   },
   "daily": {
