@@ -18156,8 +18156,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "2e29e5a67c45deb6fae921e041fdd67304f44bd0bb332328e961a5b5531a9305",
-      "retry_after": "2026-12-18T23:59:28.012753+00:00"
+      "fingerprint": "4c42b56b4212f84ba30818472f52b2b87d81c13b4cd6f49de36006cbd97c5580",
+      "retry_after": "2026-12-19T04:05:18.380357+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -19524,11 +19524,201 @@
     "cc41896e390f7538be73fb875d06feacdefa868ab6af54b0287247282fd52a0d": {
       "fingerprint": "7c1e772000c0d6900410cebf41179f57f9d02deef8182bec1af8e5f850dc07d9",
       "retry_after": "2026-12-18T23:59:17.480358+00:00"
+    },
+    "0423e5f755ec7a10d7bfad8be5a0c6c96f195f7272636f3227fab0c5eab04ebe": {
+      "fingerprint": "fe15ea857a5f815b7057f887d18d02b654dc49e440c941329f5ac042e026d85a",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "La rete vi conoscerà: frontiere degli agenti IA e governance",
+            "summary": "Nathan Labenz e Prakash Narayanan esplorano l'espansione degli agenti IA e il loro impatto sui flussi di lavoro. Ospiti del settore discutono di architetture, modelli vocali e proposte di governance come il quadro Glass-Steagall.",
+            "why_it_matters": "Comprendere l'evoluzione degli agenti IA e le proposte normative emergenti è cruciale per anticipare i futuri cambiamenti tecnologici e istituzionali nel settore.",
+            "extended_analysis": "Il podcast affronta l'evoluzione delle frontiere degli agenti IA, analizzando come questi sistemi stiano trasformando il software, la scienza e la produttività personale.\n\nVengono esaminate l'architettura degli agenti e l'efficacia dei modelli vocali a bassa latenza, offrendo spunti tecnici diretti dalle voci del settore.\n\nInfine, il dibattito si sposta sui temi normativi, discutendo proposte come l'applicazione di un quadro in stile Glass-Steagall per regolare l'intelligenza artificiale.",
+            "context": "Il panorama dell'intelligenza artificiale vede una convergenza tra lo sviluppo di agenti autonomi avanzati e il crescente dibattito sulla regolamentazione del mercato e della tecnologia.",
+            "key_takeaways": [
+              "Esplorazione dell'impatto degli agenti IA su software e scienza.",
+              "Analisi dell'architettura degli agenti e dei modelli vocali a bassa latenza.",
+              "Discussione su proposte di governance come il quadro Glass-Steagall per l'IA."
+            ],
+            "highlights": [
+              "Conducono Nathan Labenz e Prakash Narayanan.",
+              "Interventi di ospiti del settore su architetture e governance."
+            ]
+          },
+          "en": {
+            "title": "The Network Will Know You: Agent Frontiers and AI Governance",
+            "summary": "Nathan Labenz and Prakash Narayanan explore the expanding frontier of AI agents and their impact on workflows. Industry guests discuss agent architecture, low-latency voice models, and governance frameworks.",
+            "why_it_matters": "Examining the trajectory of AI agents and regulatory proposals helps contextualize the shifting boundaries between technology capabilities and institutional oversight.",
+            "extended_analysis": "This episode delves into the expanding frontier of autonomous agents, analyzing how agentic systems influence software development, scientific research, and everyday workflows.\n\nIndustry guests contribute insights on underlying agent architectures and the technical details of low-latency voice models.\n\nThe discussion also tackles emerging policy debates, including the potential application of a Glass-Steagall framework to govern artificial intelligence.",
+            "context": "As autonomous systems become more integrated into professional and personal environments, regulators and industry stakeholders are actively debating appropriate governance models.",
+            "key_takeaways": [
+              "Overview of AI agents and their influence on software and science.",
+              "Technical discussion on agent architectures and low-latency voice models.",
+              "Exploration of regulatory concepts like a Glass-Steagall framework for AI."
+            ],
+            "highlights": [
+              "Hosted by Nathan Labenz and Prakash Narayanan.",
+              "Features industry guests discussing architecture and governance."
+            ]
+          },
+          "es": {
+            "title": "La red te conocerá: fronteras de los agentes de IA y gobernanza",
+            "summary": "Nathan Labenz y Prakash Narayanan exploran la expansión de los agentes de IA y su impacto en los flujos de trabajo. Invitados del sector discuten arquitecturas, modelos de voz y propuestas de gobernanza.",
+            "why_it_matters": "Analizar la evolución de los agentes de IA y el debate normativo permite comprender los próximos desafíos en el desarrollo tecnológico y su regulación.",
+            "extended_analysis": "El episodio aborda el avance de las fronteras de los agentes de IA, examinando su impacto práctico en el software, la ciencia y la productividad personal.\n\nA través de la participación de invitados de la industria, se profundiza en las arquitecturas de agentes y en los modelos de voz de baja latencia.\n\nAsimismo, se evalúan las propuestas de gobernanza emergentes, centrándose en marcos regulatorios comparables al modelo Glass-Steagall.",
+            "context": "El rápido desarrollo de agentes de IA autónomos plantea nuevos retos económicos y sociales, acelerando la discusión sobre posibles marcos regulatorios.",
+            "key_takeaways": [
+              "Impacto de los agentes de IA en el software y la ciencia.",
+              "Enfoque en arquitectura de agentes y modelos de voz de baja latencia.",
+              "Debate sobre propuestas regulatorias inspiradas en Glass-Steagall."
+            ],
+            "highlights": [
+              "Con la conducción de Nathan Labenz y Prakash Narayanan.",
+              "Participación de expertos de la industria sobre arquitectura y gobernanza."
+            ]
+          },
+          "zh-CN": {
+            "title": "网络将了解你：AI代理前沿与治理框架",
+            "summary": "Nathan Labenz与Prakash Narayanan探讨了AI代理的扩展前沿及其对软件、科学和个人工作流的影响。行业嘉宾讨论了代理架构、低延迟语音模型及治理提议。",
+            "why_it_matters": "理解AI代理的技术演进与监管辩论，有助于洞察未来技术能力与机构监督之间的平衡。",
+            "extended_analysis": "本期播客深入探讨了AI代理的发展前沿，分析了这些系统如何改变软件开发、科学研究以及日常工作流。\n\n行业嘉宾分享了关于底层代理架构以及低延迟语音模型的专业见解。\n\n讨论最后转向政策辩论，探讨了将类似格拉斯-斯蒂格尔法案（Glass-Steagall）的框架引入人工智能治理的潜在提案。",
+            "context": "随着自主智能系统更深入地融入专业与个人环境，监管机构与行业利益相关者正积极探讨适当的治理模式。",
+            "key_takeaways": [
+              "探讨AI代理对软件与科学的影响。",
+              "分析代理架构与低延迟语音模型。",
+              "评估针对AI的Glass-Steagall式治理框架提案。"
+            ],
+            "highlights": [
+              "由Nathan Labenz和Prakash Narayanan主持。",
+              "特邀行业嘉宾讨论架构与治理。"
+            ]
+          },
+          "de": {
+            "title": "Das Netzwerk wird Sie kennen: KI-Agenten und Governance",
+            "summary": "Nathan Labenz und Prakash Narayanan beleuchten die Expansion von KI-Agenten und deren Einfluss auf Arbeitsabläufe. Br Gäste diskutieren Architekturen, Sprachmodelle und Governance-Vorschläge.",
+            "why_it_matters": "Die Analyse neuer KI-Agenten und regulatorischer Debatten hilft, die künftige Entwicklung von Technologie und institutioneller Aufsicht einzuordnen.",
+            "extended_analysis": "Die Episode widmet sich den wachsenden Grenzen autonomer KI-Agenten und deren Auswirkungen auf Software, Wissenschaft und persönliche Workflows.\n\nBranchengäste steuern Einblicke zu Agentenarchitekturen und technischen Details von Sprachmodellen mit niedriger Latenz bei.\n\nZudem werden aufkommende politische Debatten beleuchtet, darunter Vorschläge für einen Glass-Steagall-ähnlichen Rahmen zur Regulierung von Künstlicher Intelligenz.",
+            "context": "Die zunehmende Verbreitung autonomer Systeme in professionellen Bereichen treibt die Diskussion über passende regulatorische und ökonomische Rahmenbedingungen voran.",
+            "key_takeaways": [
+              "Überblick über KI-Agenten und deren Einfluss auf Software und Wissenschaft.",
+              "Technische Einblicke in Agentenarchitekturen und Sprachmodelle.",
+              "Diskussion regulatorischer Konzepte wie eines Glass-Steagall-Rahmens für KI."
+            ],
+            "highlights": [
+              "Moderiert von Nathan Labenz und Prakash Narayanan.",
+              "Mit Branchengästen zu Architektur und Governance."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 50,
+        "editor_pick_reason": ""
+      }
+    },
+    "3f081abd4fe9ba61d27e0eec30211ace6c01dfe9a2d540f4cc08504b198cbf53": {
+      "fingerprint": "eaacbd84631e2540be34283ccb2e697f7a2a03a1f7ec7a7597b221a8b4c1556f",
+      "retry_after": "2026-12-19T04:05:10.746891+00:00"
+    },
+    "bf2ba4383ffb375e21ac806cae47a74abf6853b7212a93b9bcce6eda2107f28e": {
+      "fingerprint": "3435246caf1d7693441213c1d7f13d298190aca1d7fd52f6102d37946f13f820",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "OpenAI lancia Skydive: ChatGPT vede e usa il Mac in tempo reale",
+            "summary": "OpenAI ha presentato Skydive, una nuova interfaccia desktop per macOS che consente a ChatGPT di interagire direttamente con il computer tramite istruzioni scritte o vocali, operando a una velocità superiore rispetto alle precedenti funzioni.",
+            "why_it_matters": "Skydive trasforma la collaborazione uomo-computer permettendo a ChatGPT di vedere lo schermo, cliccare e digitare in tempo reale, consentendo agli utenti di guidare le attività semplicemente parlando.",
+            "extended_analysis": "Annunciato da OpenAI, Skydive sfrutta i progressi della famiglia di modelli GPT-6 per offrire maggiore velocità e precisione nell'uso del computer. Gli utenti possono interagire tramite voce o testo, mentre lo strumento sovrappone elementi grafici e annotazioni per mostrare le azioni compiute sullo schermo.\n\nAl momento del lancio, la funzione è disponibile tramite l'app desktop di ChatGPT per macOS per gli utenti Pro al di fuori di SEE, Regno Unito e Svizzera, e per gli utenti Business Premium globali, con piani di espansione futura per altre aree geografiche e sistemi operativi.",
+            "context": "Il rilascio si inserisce nello sviluppo continuo delle interfacce basate sull'intelligenza artificiale per l'automazione dei flussi di lavoro desktop, sfruttando i recenti progressi nei modelli di linguaggio e multimodalità.",
+            "key_takeaways": [
+              "Skydive permette a ChatGPT di vedere lo schermo e utilizzare il Mac in tempo reale.",
+              "Supporta interazioni vocali e testuali con risposte visive e annotazioni sullo schermo.",
+              "È disponibile per utenti macOS Pro (in alcune regioni) e Business Premium."
+            ],
+            "highlights": [
+              "Operativo tramite l'app desktop di ChatGPT per macOS.",
+              "Basato sui progressi della famiglia di modelli GPT-6."
+            ]
+          },
+          "en": {
+            "title": "Introducing Skydive: ChatGPT Can Now See and Use Your Mac",
+            "summary": "OpenAI has introduced Skydive, a new desktop interface for macOS that allows ChatGPT to view and interact with your Mac in real time through text or voice instructions.",
+            "why_it_matters": "Skydive changes how we interact with software by enabling ChatGPT to execute computer tasks rapidly, letting users guide workflows dynamically with natural voice and text commands.",
+            "extended_analysis": "Powered by advances in the GPT-6 model family regarding speed and computer-use precision, Skydive can click, type, and navigate desktop applications. It also provides visual feedback through on-screen overlays, drawings, and text annotations to assist the user.\n\nAt launch, Skydive is available in the ChatGPT macOS desktop app for Pro users outside the EEA, UK, and Switzerland, as well as worldwide Business Premium users, with expansions planned for other regions and Windows.",
+            "context": "This release reflects the broader industry trend of integrating AI directly into operating system interfaces to automate complex desktop workflows safely and efficiently.",
+            "key_takeaways": [
+              "Skydive lets ChatGPT view and operate your Mac in real time.",
+              "Users can collaborate using both voice and text interchangeably.",
+              "Available for macOS Pro users in select regions and global Business Premium users."
+            ],
+            "highlights": [
+              "Integrated directly into the ChatGPT desktop app for macOS.",
+              "Leverages GPT-6 model capabilities for enhanced speed and computer use."
+            ]
+          },
+          "es": {
+            "title": "Presentación de Skydive: ChatGPT ve y usa tu Mac en tiempo real",
+            "summary": "OpenAI ha presentado Skydive, una nueva interfaz de escritorio para macOS que permite a ChatGPT ver y usar tu ordenador en tiempo real mediante instrucciones escritas o de voz.",
+            "why_it_matters": "Skydive redefine la interacción con el software permitiendo que ChatGPT complete tareas complejas en pantalla mientras el usuario supervisa y guía el proceso de forma natural.",
+            "extended_analysis": "Basado en los avances de la familia de modelos GPT-6 en velocidad y precisión, Skydive puede hacer clic, escribir y navegar entre aplicaciones de escritorio. Además, utiliza elementos gráficos y anotaciones superpuestas para explicar sus acciones.\n\nEn su lanzamiento, está disponible en la app de escritorio de ChatGPT para macOS para usuarios Pro fuera del EEE, Reino Unido y Suiza, y para usuarios Business Premium de todo el mundo, con planes de expansión futura.",
+            "context": "El lanzamiento responde al desarrollo de herramientas de inteligencia artificial capaces de operar interfaces gráficas de usuario a alta velocidad para asistir en tareas cotidianas y profesionales.",
+            "key_takeaways": [
+              "Permite a ChatGPT interactuar visualmente y controlar el Mac.",
+              "Admite comandos de voz y texto con superposiciones gráficas en pantalla.",
+              "Disponible inicialmente para usuarios macOS Pro seleccionados y Business Premium."
+            ],
+            "highlights": [
+              "Accesible a través de la aplicación de escritorio de ChatGPT para macOS.",
+              "Diseñado con los avances de velocidad y precisión de GPT-6."
+            ]
+          },
+          "zh-CN": {
+            "title": "OpenAI发布Skydive：让ChatGPT实时查看并操作Mac",
+            "summary": "OpenAI推出了全新的桌面界面Skydive，支持macOS系统。通过文字或语音指令，ChatGPT可以实时查看并操作你的Mac电脑。",
+            "why_it_matters": "Skydive改变了人机交互方式，使ChatGPT能够快速执行电脑端任务，用户只需通过自然对话即可指导工作流程。",
+            "extended_analysis": "Skydive依托GPT-6模型家族在计算机使用方面的速度与准确性优势，能够点击、输入并浏览桌面应用程序。它还可以在屏幕上叠加图形和注释，协助用户完成各项操作。\n\n目前，该功能已在macOS版ChatGPT桌面端推出，面向欧洲经济区、英国和瑞士以外的Pro用户以及全球Business Premium用户开放，未来还将逐步扩展至其他地区和Windows平台。",
+            "context": "此项发布体现了人工智能在直接操控操作系统图形界面以实现桌面工作流自动化方面的最新进展。",
+            "key_takeaways": [
+              "Skydive让ChatGPT能够实时查看并操作Mac。",
+              "支持通过语音和文本进行无缝协作与交互。",
+              "面向特定地区的macOS Pro用户及全球Business Premium用户推出。"
+            ],
+            "highlights": [
+              "集成在ChatGPT的macOS桌面应用程序中。",
+              "基于GPT-6模型在计算机操作上的速度与准确性改进。"
+            ]
+          },
+          "de": {
+            "title": "Skydive vorgestellt: ChatGPT sieht und bedient deinen Mac",
+            "summary": "OpenAI hat Skydive vorgestellt, eine neue Desktop-Schnittstelle für macOS, mit der ChatGPT deinen Mac in Echtzeit über Sprach- oder Texteingaben sehen und steuern kann.",
+            "why_it_matters": "Skydive verändert die Software-Interaktion, indem es ChatGPT ermöglicht, Computeraufgaben rasch auszuführen und Anwender den Prozess durch natürliche Sprachbefehle steuern.",
+            "extended_analysis": "Möglich wird dies durch Fortschritte der GPT-6-Modellfamilie hinsichtlich Geschwindigkeit und Präzision bei der Computernutzung. Skydive kann klicken, tippen und durch Apps navigieren, während visuelle Overlays und Annotationen zusätzliche Orientierung bieten.\n\nZum Start ist Skydive in der ChatGPT-Desktop-App für macOS für Pro-Nutzer außerhalb des EWR, des UK und der Schweiz sowie für weltweite Business Premium-Nutzer verfügbar. Eine Ausweitung auf weitere Regionen und Windows ist geplant.",
+            "context": "Die Veröffentlichung reiht sich in den Trend ein, KI-Modelle direkt in Betriebssystemoberflächen zu integrieren, um die Produktivität und Automatisierung am Desktop zu steigern.",
+            "key_takeaways": [
+              "Skydive erlaubt ChatGPT die visuelle Erfassung und Steuerung des Macs.",
+              "Unterstützt nahtlose Übergänge zwischen Sprach- und Texteingaben.",
+              "Verfügbar für macOS Pro-Nutzer in ausgewählten Regionen und globale Business Premium-Nutzer."
+            ],
+            "highlights": [
+              "Direkt in die ChatGPT-Desktop-App für macOS integriert.",
+              "Nutzt die Geschwindigkeits- und Genauigkeitsvorteile von GPT-6."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 92,
+        "editor_pick_reason": ""
+      }
     }
   },
   "daily": {
     "date": "2026-12-18",
-    "count": 2,
+    "count": 4,
     "picks": 0
   }
 }
