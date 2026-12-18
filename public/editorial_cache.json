@@ -16701,7 +16701,7 @@
     },
     "e19fbb75eb44457e4dbe61ac0c57dd698fc70ccefdd1c171e2f4db8584de6c3d": {
       "fingerprint": "1611fe0fa53e4d0fc8d47eb056ea79ccd5fdb5fcec2f26c2c6c7067f149353b2",
-      "retry_after": "2026-12-17T22:37:14.912686+00:00"
+      "retry_after": "2026-12-18T23:59:22.051077+00:00"
     },
     "5341874158d4456a5c960451fe677bd04da960fbc11de657a14f586322700cd6": {
       "fingerprint": "648fb503b3d462655438c375b1ebe9016f9ec400db25230ea8ae7a5c80b0a6b8",
@@ -18156,95 +18156,95 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "154d76c94247d833595df516f1c7f2bc5a364ab65cd7a61bcfd0029852bb8dfd",
-      "retry_after": "2026-12-18T18:46:14.712730+00:00"
+      "fingerprint": "2e29e5a67c45deb6fae921e041fdd67304f44bd0bb332328e961a5b5531a9305",
+      "retry_after": "2026-12-18T23:59:28.012753+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
       "retry_after": "2026-12-04T14:25:15.899505+00:00"
     },
     "c8ea142429c6854d5e4dd4c65f867e8b68cdfe97677c26180fe94b72dbbdb498": {
-      "fingerprint": "d25807ef1c6b81b33202fc30f943ad61656645d05bf7484f68c66fb58873812a",
+      "fingerprint": "cdc014b93119a3f7bac6ca9eef40be367199d73e9a9baf4d3eda872f328073ac",
       "editorial": {
         "editorial": {
           "it": {
             "title": "Dentro Ode e la scommessa da 1,5 miliardi di Anthropic",
-            "summary": "In questo episodio di Latent Space, Eddie Siegel e Hugh Wimberly discutono di Ode e della sua visione di costruire un'azienda di servizi da mille miliardi di dollari. L'analisi approfondisce i dettagli di questo importante investimento sostenuto da Anthropic, Blackstone e Hellman & Friedman.",
-            "why_it_matters": "L'ingresso di capitali massicci da parte di attori chiave del settore evidenza la crescente convergenza tra intelligenza artificiale avanzata e modelli di business basati sui servizi su scala globale.",
-            "extended_analysis": "Il panorama dell'intelligenza artificiale continua ad attrarre investimenti miliardari, spostando l'attenzione verso applicazioni commerciali concrete e strutturate. La discussione esplora le ambizioni di Ode e il ruolo di investitori di primo piano come Anthropic, Blackstone e Hellman & Friedman in questa operazione da 1,5 miliardi di dollari.\n\nSebbene la descrizione disponibile sia limitata, l'episodio offre uno sguardo ravvicinato sulle dinamiche economiche che guidano la crescita delle nuove imprese tecnologiche nel settore dei servizi guidati dall'IA.",
-            "context": "Il finanziamento riflette l'interesse crescente dei fondi di investimento e dei laboratori di IA nello sviluppo di infrastrutture di servizi su larga scala, capaci di ridefinire i mercati tradizionali attraverso l'automazione avanzata.",
+            "summary": "Analizziamo la nascita di Ode, sostenuta da un finanziamento di 1,5 miliardi di dollari da parte di Anthropic, Blackstone e Hellman & Friedman. Gli ospiti Eddie Siegel e Hugh Wimberly discutono di come i servizi stiano cambiando grazie a intelligenza e codice economico.",
+            "why_it_matters": "L'iniziativa esplora il futuro dei servizi professionali e dello sviluppo software quando intelligenza artificiale e codice a basso costo ridefiniscono i modelli economici tradizionali, sfidando la fatturazione oraria.",
+            "extended_analysis": "Ode nasce dall'evoluzione di Fractional AI, un team che ha lavorato in segreto per due anni e mezzo prima di essere scelto da Anthropic per dar vita a questa nuova impresa di servizi. Nel luglio scorso, la società ha debuttato con un finanziamento imponente, puntando a dimostrare la fattibilità di business miliardari basati sull'AI.\n\nNel corso della conversazione, vengono affrontati temi concreti come i limiti dei progetti tradizionali di modernizzazione del codice, le sfide dell'adozione di un modello di prezzo basato sui risultati e il ruolo degli ingegneri nei lavori di sviluppo avanzati. Viene inoltre evidenziato come l'opportunità maggiore per l'AI risieda spesso all'interno delle aziende storiche.",
+            "context": "Il mercato dei servizi professionali e della consulenza tecnologica sta affrontando una trasformazione radicale guidata dai progressi dell'intelligenza artificiale generativa e dei modelli linguistici avanzati.",
             "key_takeaways": [
-              "Ode punta a costruire un'azienda di servizi da mille miliardi di dollari.",
-              "Il round di finanziamento vede la partecipazione di Anthropic, Blackstone e Hellman & Friedman.",
-              "L'investimento complessivo ammonta a 1,5 miliardi di dollari."
+              "Ode ha debuttato con 1,5 miliardi di dollari da investitori tra cui Anthropic e Blackstone.",
+              "Il progetto nasce dal team originario di Fractional AI guidato da Eddie Siegel e Chris Taylor.",
+              "Si discute del superamento del modello di fatturazione oraria e dell'impatto del codice economico."
             ],
             "highlights": [
-              "Ospiti dell'episodio: Eddie Siegel e Hugh Wimberly.",
-              "Pubblicato da Latent Space."
+              "Eddie Siegel e Hugh Wimberly sono gli ospiti dell'episodio di Latent Space.",
+              "Ode non prevede la costruzione di una piattaforma, considerando il modello stesso come piattaforma."
             ]
           },
           "en": {
             "title": "Inside Ode with Anthropic's $1.5B AI Services Bet",
-            "summary": "Eddie Siegel and Hugh Wimberly join Latent Space to discuss Ode and its ambition to build a trillion-dollar services business. The episode covers the details behind a massive $1.5 billion investment backed by Anthropic, Blackstone, and Hellman & Friedman.",
-            "why_it_matters": "This significant capital injection highlights how major tech players and private equity are aggressively funding AI-driven service models with unprecedented valuations in mind.",
-            "extended_analysis": "As artificial intelligence matures, the focus increasingly shifts toward scalable business models and high-value commercial services. This conversation unpacks the strategy of Ode alongside the backing of prominent financial and technological giants.\n\nWhile the provided metadata is concise, listeners gain insight into the convergence of venture capital, private equity, and foundational AI labs shaping the next wave of enterprise solutions.",
-            "context": "The involvement of firms like Blackstone and Hellman & Friedman alongside Anthropic demonstrates the growing financial convergence between traditional private equity and cutting-edge artificial intelligence ventures.",
+            "summary": "Explore how Ode launched with $1.5 billion in funding from Anthropic, Blackstone, and Hellman & Friedman. Guests Eddie Siegel and Hugh Wimberly discuss the impact of cheap code and intelligence on the services industry.",
+            "why_it_matters": "This episode examines how substantial investments and advanced AI models are poised to disrupt traditional service businesses and challenge standard hourly billing practices.",
+            "extended_analysis": "Ode evolved from Fractional AI, a company quietly built over two and a half years before Anthropic selected the team to anchor its new services venture. Launched in July, Ode targets massive modernization projects and outcome-based pricing models.\n\nThe discussion covers practical challenges in software modernization, the friction of outcome-based billing, and the engineering mindset required for forward-deployed work. Founders note that the biggest AI opportunities remain locked within legacy enterprise incumbents.",
+            "context": "The technology services sector is navigating rapid shifts as generative AI tools alter software development workflows and traditional business consulting models.",
             "key_takeaways": [
-              "Ode aims to establish a trillion-dollar services business.",
-              "Investors include Anthropic, Blackstone, and Hellman & Friedman.",
-              "The total investment announced reaches $1.5 billion."
+              "Ode launched with $1.5 billion in total funding from backers like Anthropic and Blackstone.",
+              "The startup builds upon the foundational work of Fractional AI, founded by Eddie Siegel and Chris Taylor.",
+              "The conversation addresses the transition away from traditional hourly billing toward results-oriented models."
             ],
             "highlights": [
-              "Featuring guests Eddie Siegel and Hugh Wimberly.",
-              "Hosted on the Latent Space podcast."
+              "Eddie Siegel (CTO and cofounder) and Hugh Wimberly (staff software engineer) join as guests.",
+              "Ode views the underlying AI model itself as the platform rather than building a separate software layer."
             ]
           },
           "es": {
-            "title": "Dentro de Ode y la apuesta de 1.500M$ en servicios de IA",
-            "summary": "Eddie Siegel y Hugh Wimberly analizan en Latent Space a Ode y su visión de construir un negocio de servicios de un billón de dólares. El episodio examina los detalles de una inversión de 1.500 millones respaldada por Anthropic, Blackstone y Hellman & Friedman.",
-            "why_it_matters": "La incursión de fondos masivos por parte de inversores clave subraya la ambición de escalar modelos de negocio impulsados por inteligencia artificial hacia los mercados globales.",
-            "extended_analysis": "El ecosistema tecnológico sigue atrayendo rondas de financiación colosales que buscan transformar la prestación de servicios a través de la IA. La discusión profundiza en las metas de Ode y en la relevancia de contar con socios financieros e industriales de gran calibre.\n\nA pesar de la brevedad de los datos disponibles, la conversación ofrece una perspectiva clara sobre las expectativas económicas que rodean a las nuevas empresas del sector.",
-            "context": "Este movimiento financiero refleja cómo los gigantes de la tecnología y el capital privado unen fuerzas para acelerar la adopción comercial de soluciones avanzadas a gran escala.",
+            "title": "Dentro de Ode y la apuesta de 1.500M$ de Anthropic",
+            "summary": "Analizamos el lanzamiento de Ode con 1.500 millones de dólares de inversores como Anthropic, Blackstone y Hellman & Friedman. Los invitados Eddie Siegel y Hugh Wimberly discuten el futuro del sector servicios con código e inteligencia económicos.",
+            "why_it_matters": "El episodio aborda cómo la inteligencia artificial avanzada y la financiación a gran escala pretenden transformar los modelos tradicionales de servicios y superar la facturación por horas.",
+            "extended_analysis": "Ode surge tras el trabajo inicial de Fractional AI, un proyecto mantenido en secreto durante dos años y medio antes de que Anthropic lo eligiera para liderar su nueva apuesta en servicios. La empresa debutó en julio con un respaldo financiero masivo.\n\nDurante la charla se analizan los retos de la modernización de código, las dificultades de los precios basados en resultados y el perfil de ingeniero necesario para este tipo de despliegues avanzados. Los fundadores señalan que las mayores oportunidades de la IA siguen atrapadas en las grandes empresas tradicionales.",
+            "context": "La industria de los servicios tecnológicos experimenta cambios profundos a medida que las capacidades de la IA generativa redefinen el desarrollo de software y la consultoría.",
             "key_takeaways": [
-              "Ode aspira a construir un negocio de servicios valorado en un billón de dólares.",
-              "El respaldo financiero incluye a Anthropic, Blackstone y Hellman & Friedman.",
-              "La inversión total asciende a 1.500 millones de dólares."
+              "Ode cuenta con 1.500 millones de dólares en financiación de Anthropic, Blackstone y Hellman & Friedman.",
+              "El proyecto se originó a partir del equipo de Fractional AI liderado por Eddie Siegel y Chris Taylor.",
+              "Se debate el impacto del código económico en los negocios de servicios y la facturación por horas."
             ],
             "highlights": [
-              "Con la participación de los invitados Eddie Siegel y Hugh Wimberly.",
-              "Producido por Latent Space."
+              "Participan Eddie Siegel (cofundador y CTO) y Hugh Wimberly (ingeniero de software).",
+              "Ode no planea construir una plataforma propia, considerando que el modelo de IA actúa como tal."
             ]
           },
           "zh-CN": {
-            "title": "走近Ode：解析Anthropic领衔的15亿美元AI服务布局",
-            "summary": "在本期Latent Space播客中，Eddie Siegel与Hugh Wimberly探讨了Ode及其打造万亿美元服务业务的愿景。节目详细剖析了由Anthropic、黑石（Blackstone）及Hellman & Friedman支持的15亿美元巨额投资。",
-            "why_it_matters": "如此规模的资金注入表明，顶尖AI实验室与私募股权巨头正联手押注由人工智能驱动的新一代大规模商业服务模式。",
-            "extended_analysis": "随着人工智能技术的演进，市场对高价值商业应用和规模化服务的关注度持续攀升。本次对话探讨了Ode的发展雄心，以及Anthropic等重量级投资者在其中的关键角色。\n\n尽管元数据信息有限，但本期节目为理解当前资本市场如何赋能前沿AI企业提供了重要视角。",
-            "context": "此类跨界投资反映了传统金融资本与前沿AI技术之间的深度融合，预示着企业级服务市场正迎来新一轮变革。",
+            "title": "走进Ode：Anthropic 15亿美元AI服务豪赌",
+            "summary": "深入探讨Ode的诞生，该企业获得了来自Anthropic、Blackstone和Hellman & Friedman等投资者的15亿美元资金支持。嘉宾Eddie Siegel和Hugh Wimberly探讨了低成本代码与智能对服务行业的深远影响。",
+            "why_it_matters": "本期节目审视了巨额投资与先进人工智能如何重塑传统专业服务行业，并对按小时计费的商业模式提出挑战。",
+            "extended_analysis": "Ode脱胎于Fractional AI。在秘密构建两年半之后，Anthropic选择该团队作为其全新服务业务的核心。Ode于7月正式亮相，旨在承接价值巨大的现代化改造项目，并探索基于成果的定价模式。\n\n对话中涉及软件现代化项目的实际挑战、按成果计费的复杂性，以及前沿部署工作中需要什么样的工程思维。创办团队认为，最大的AI机遇仍然深藏于传统龙头企业之中。",
+            "context": "随着生成式人工智能工具改变软件开发工作流和商业咨询模式，技术服务行业正经历快速转型。",
             "key_takeaways": [
-              "Ode的目标是构建一个万亿美元级别的服务业务。",
-              "投资方包括Anthropic、黑石和Hellman & Friedman。",
-              "本次公布的投资总额达到15亿美元。"
+              "Ode获得了来自Anthropic、Blackstone等机构总计15亿美元的资金支持。",
+              "该企业由Fractional AI团队发展而来，创始人包括Eddie Siegel和Chris Taylor。",
+              "节目探讨了摆脱传统按小时计费模式以及低成本代码带来的机遇。"
             ],
             "highlights": [
-              "特邀嘉宾：Eddie Siegel与Hugh Wimberly。",
-              "由 Latent Space 播出。"
+              "播客嘉宾包括Ode联合创始人兼CTO Eddie Siegel及软件工程师Hugh Wimberly。",
+              "Ode没有构建独立平台的计划，而是将底层AI模型视为平台本身。"
             ]
           },
           "de": {
-            "title": "Hinter den Kulissen von Ode und Antropics 1,5-Mrd-KI-Wette",
-            "summary": "Eddie Siegel und Hugh Wimberly sprechen bei Latent Space über Ode und die Vision, ein Billionen-Dollar-Dienstleistungsunternehmen aufzubauen. Die Episode beleuchtet die Details einer 1,5-Milliarden-Dollar-Investition von Anthropic, Blackstone und Hellman & Friedman.",
-            "why_it_matters": "Der massive Kapitaleinsatz zeigt, wie stark führende KI-Labore und Finanzinvestoren darauf setzen, KI-gestützte Geschäftsmodelle in kommerziellen Märkten im großen Stil zu skalieren.",
-            "extended_analysis": "Die Verlagerung hin zu skalierbaren und wertschöpfenden Dienstleistungen prägt die aktuelle Entwicklung im Technologiesektor. Die Diskussion widmet sich den Ambitionen von Ode und der Bedeutung prominenter Partner im Rahmen dieser Finanzierungsrunde.\n\nAuch wenn die verfügbaren Metadaten knapp sind, bietet das Gespräch Einblicke in die wirtschaftlichen Dynamiken, die den Weg neuer kommerzieller KI-Anwendungen bestimmen.",
-            "context": "Die Beteiligung von Finanzriesen wie Blackstone und Hellman & Friedman neben Anthropic unterstreicht das zunehmende Zusammenspiel von klassischem Beteiligungskapital und technologischer Innovation.",
+            "title": "Hinter den Kulissen von Ode: Anthropic und die 1,5-Mrd.-Wette",
+            "summary": "Wir beleuchten den Start von Ode mit 1,5 Milliarden Dollar an Finanzierung von Anthropic, Blackstone und Hellman & Friedman. Die Gäste Eddie Siegel und Hugh Wimberly diskutieren den Wandel der Dienstleistungsbranche durch günstige Softwareentwicklung und Künstliche Intelligenz.",
+            "why_it_matters": "Die Episode untersucht, wie erhebliche Investitionen und KI-Modelle traditionelle Dienstleistungsmodelle herausfordern und klassische Stundensatzabrechnungen infrage stellen.",
+            "extended_analysis": "Ode ging aus Fractional AI hervor, einem Team, das über zweieinhalb Jahre im Verborgenen arbeitete, bevor Anthropic es als Basis für sein neues Dienstleistungsunternehmen auswählte. Im Juli startete Ode mit massiver finanzieller Unterstützung.\n\nIm Gespräch geht es um praktische Hürden bei Code-Modernisierungsprojekten, die Tücken ergebnisbasierter Preismodelle und die Anforderungen an Ingenieure in fortgeschrittenen Einsatzszenarien. Die Gründer betonen, dass die größten KI-Potenziale weiterhin in etablierten Unternehmen schlummern.",
+            "context": "Der IT-Dienstleistungssektor durchläuft rasante Veränderungen, da generative KI-Werkzeuge die Softwareentwicklung und traditionelle Beratungsansätze umkrempeln.",
             "key_takeaways": [
-              "Ode zielt darauf ab, ein Billionen-Dollar-Dienstleistungsgeschäft aufzubauen.",
-              "Zu den Investoren gehören Anthropic, Blackstone und Hellman & Friedman.",
-              "Das Gesamtinvestment beläuft sich auf 1,5 Milliarden US-Dollar."
+              "Ode startete mit 1,5 Milliarden US-Dollar an Finanzierung von Investoren wie Anthropic und Blackstone.",
+              "Das Unternehmen baut auf den Grundlagen von Fractional AI auf, mitbegründet von Eddie Siegel und Chris Taylor.",
+              "Thematisiert werden der Wandel von der Stundensatzabrechnung und die Auswirkungen günstigen Codes."
             ],
             "highlights": [
-              "Mit den Gästen Eddie Siegel und Hugh Wimberly.",
-              "Veröffentlicht auf Latent Space."
+              "Zu Gast sind Eddie Siegel (CTO und Mitgründer) sowie Hugh Wimberly (Software Engineer bei Ode).",
+              "Ode plant keine eigene Plattform, da das zugrundeliegende Modell als Plattform fungiert."
             ]
           }
         },
@@ -18252,7 +18252,7 @@
         "editorial_status": "verified",
         "editorial_model": "gemini-3.5-flash-lite",
         "editorial_version": 4,
-        "relevance_score": 55,
+        "relevance_score": 45,
         "editor_pick_reason": ""
       }
     },
@@ -19520,11 +19520,15 @@
     "2bd16db4d55b08098bf1b0f7dddf861f53bdf2b9e325c0167a054cb2d6dd1868": {
       "fingerprint": "a6ab03bb449e2f3cc3f2ff1e979bffd52995cae19ba9e73f35a3e309fed9f7ed",
       "retry_after": "2026-12-18T11:56:37.419936+00:00"
+    },
+    "cc41896e390f7538be73fb875d06feacdefa868ab6af54b0287247282fd52a0d": {
+      "fingerprint": "7c1e772000c0d6900410cebf41179f57f9d02deef8182bec1af8e5f850dc07d9",
+      "retry_after": "2026-12-18T23:59:17.480358+00:00"
     }
   },
   "daily": {
     "date": "2026-12-18",
-    "count": 1,
+    "count": 2,
     "picks": 0
   }
 }
