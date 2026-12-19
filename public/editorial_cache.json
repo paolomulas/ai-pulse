@@ -18156,8 +18156,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "4c42b56b4212f84ba30818472f52b2b87d81c13b4cd6f49de36006cbd97c5580",
-      "retry_after": "2026-12-19T04:05:18.380357+00:00"
+      "fingerprint": "27a61f87010776bcc1c8753da2bee83ce66e86e553d015b2e0b738f7b659fa1b",
+      "retry_after": "2026-12-19T07:17:27.850904+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18479,97 +18479,8 @@
       "retry_after": "2026-12-08T20:26:13.328082+00:00"
     },
     "b79e12ae96f93647a6cf1142254dee2dde0bb44005c708b7f63c272e540a2c6f": {
-      "fingerprint": "deb6c3c162912529507f563de60f3cf9c4d7eff524278bd729aceb7c3f1afe29",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "Lo stato del commercio agentico con Jan Čurn di Apify",
-            "summary": "In questo episodio di Latent Space, il CEO di Apify Jan Čurn analizza l'ascesa del commercio agentico. Si esplora lo scenario in cui un agente AI spende denaro autonomamente, come nel caso del pagamento per una chiamata API o un servizio di scraping.",
-            "why_it_matters": "Comprendere come gli agenti autonomi gestiranno le transazioni economiche è fondamentale per anticipare le prossime sfide dell'infrastruttura digitale e dei pagamenti.",
-            "extended_analysis": "L'episodio affronta il panorama emergente in cui i sistemi di intelligenza artificiale non si limitano a elaborare dati, ma compiono scelte economiche. Quando un agente deve trovare eventi su Luma e decide di pagare uno scraper basato sui risultati, emergono interrogativi chiave sulla gestione del budget autonomo.\n\nLa discussione offre spunti preziosi sulle implicazioni pratiche ed economiche di questa transizione, evidenziando le dinamiche operative tra agenti autonomi e servizi digitali a pagamento.",
-            "context": "Il podcast Latent Space esplora le frontiere dell'intelligenza artificiale e dello sviluppo software, esaminando in questo episodio l'intersezione tra automazione avanzata e transazioni monetarie.",
-            "key_takeaways": [
-              "Analisi del funzionamento del commercio agentico e delle transazioni autonome.",
-              "Discussione sui micro-pagamenti e sui servizi di scraping attivati da agenti AI.",
-              "Prospettive sull'allocazione del budget per i sistemi di intelligenza artificiale."
-            ],
-            "highlights": [
-              "Ospite dell'episodio: Jan Čurn, CEO di Apify.",
-              "Discussione incentrata sui casi d'uso pratici degli agenti che effettuano acquisti di API."
-            ]
-          },
-          "en": {
-            "title": "The State of Agentic Commerce with Apify CEO Jan Čurn",
-            "summary": "In this episode of Latent Space, Apify CEO Jan Čurn explores the state of agentic commerce. The discussion examines scenarios where AI agents autonomously buy API calls or scraper results to complete tasks.",
-            "why_it_matters": "Understanding how autonomous agents handle financial transactions is crucial for foreseeing the next evolution in digital infrastructure and software workflows.",
-            "extended_analysis": "The episode dives into the emerging landscape where artificial intelligence systems execute economic decisions. When an agent needs to gather event data and decides to pay a result-based scraper, fundamental questions arise regarding autonomous budget management.\n\nThe conversation highlights the practical and economic implications of this shift, offering a clear look at the operational dynamics between autonomous agents and paid digital services.",
-            "context": "Latent Space investigates the cutting edge of artificial intelligence and software engineering, focusing here on the intersection of advanced automation and monetary transactions.",
-            "key_takeaways": [
-              "Exploration of agentic commerce and autonomous financial transactions.",
-              "Examination of micro-payments and scraper services triggered by AI agents.",
-              "Insights into budget allocation strategies for autonomous AI systems."
-            ],
-            "highlights": [
-              "Featured guest: Jan Čurn, CEO of Apify.",
-              "Focus on practical scenarios involving agents purchasing API calls."
-            ]
-          },
-          "es": {
-            "title": "El estado del comercio agéntico con Jan Čurn, CEO de Apify",
-            "summary": "En este episodio de Latent Space, el CEO de Apify, Jan Čurn, analiza el auge del comercio agéntico. Se examina qué sucede cuando un agente de IA compra de forma autónoma llamadas a API o servicios de scraping.",
-            "why_it_matters": "Comprender cómo los agentes autónomos gestionan las transacciones financieras es clave para anticipar los cambios en la infraestructura digital.",
-            "extended_analysis": "El episodio aborda el panorama en el que los sistemas de inteligencia artificial toman decisiones económicas. Cuando un agente necesita recopilar datos de eventos y paga por un servicio de extracción basado en resultados, surgen retos sobre la gestión autónoma del presupuesto.\n\nLa conversación ofrece perspectivas sobre las implicaciones operativas de esta transición entre agentes y servicios de pago.",
-            "context": "El podcast Latent Space explora las fronteras de la inteligencia artificial, analizando en esta entrega la intersección entre la automatización avanzada y las transacciones monetarias.",
-            "key_takeaways": [
-              "Análisis del comercio agéntico y las transacciones autónomas.",
-              "Discusión sobre micro-pagos y servicios de scraping activados por IA.",
-              "Perspectivas sobre la asignación de presupuestos para agentes."
-            ],
-            "highlights": [
-              "Invitado: Jan Čurn, CEO de Apify.",
-              "Enfoque en casos prácticos de agentes que adquieren llamadas a API."
-            ]
-          },
-          "zh-CN": {
-            "title": "Apify CEO Jan Čurn谈智能体商业的现状",
-            "summary": "在本期Latent Space播客中，Apify首席执行官Jan Čurn探讨了智能体商业（Agentic Commerce）的发展现状。节目分析了AI智能体自主购买API调用或抓取服务的具体场景。",
-            "why_it_matters": "理解自主智能体如何处理经济交易，对于预见数字基础设施和工作流的未来演变至关重要。",
-            "extended_analysis": "本期节目深入探讨了人工智能系统执行经济决策的新兴格局。当智能体需要收集活动数据并决定为按结果计费的抓取工具付费时，关于自主预算管理的实质性问题随之浮现。\n\n对话展示了这一转变的实际与经济影响，清晰呈现了自主智能体与付费数字服务之间的运行动态。",
-            "context": "Latent Space播客专注于探索人工智能与软件工程的前沿，本期聚焦于高级自动化与货币交易的交汇点。",
-            "key_takeaways": [
-              "探讨智能体商业及自主金融交易的发展。",
-              "审视由AI智能体触发的小额支付与数据抓取服务。",
-              "了解自主AI系统的预算分配策略。"
-            ],
-            "highlights": [
-              "特邀嘉宾：Apify CEO Jan Čurn。",
-              "聚焦智能体购买API调用的实际场景。"
-            ]
-          },
-          "de": {
-            "title": "Der Stand des Agentic Commerce mit Apify-CEO Jan Čurn",
-            "summary": "In dieser Episode von Latent Space beleuchtet Apify-CEO Jan Čurn den Zustand des Agentic Commerce. Diskutiert wird, wie KI-Agenten eigenständig API-Aufrufe oder Scraping-Dienste erwerben, um Aufgaben zu lösen.",
-            "why_it_matters": "Zu verstehen, wie autonome Agenten finanzielle Transaktionen abwickeln, ist entscheidend, um die nächste Entwicklung der digitalen Infrastruktur zu antizipieren.",
-            "extended_analysis": "Die Episode widmet sich der aufkommenden Landschaft, in der Künstliche Intelligenz wirtschaftliche Entscheidungen trifft. Wenn ein Agent Veranstaltungsdaten sucht und beschließt, für einen ergebnisbasierten Scraper zu bezahlen, wirft dies Fragen zur autonomen Budgetverwaltung auf.\n\nDas Gespräch bietet Einblicke in die praktischen und wirtschaftlichen Implikationen dieses Wandels und beleuchtet die operative Dynamik zwischen autonomen Agenten und kostenpflichtigen digitalen Diensten.",
-            "context": "Der Podcast Latent Space untersucht die Grenzen von Künstlicher Intelligenz und Softwareentwicklung und widmet sich hier der Schnittstelle zwischen fortgeschrittener Automatisierung und Geldtransaktionen.",
-            "key_takeaways": [
-              "Analyse von Agentic Commerce und autonomen Finanztransaktionen.",
-              "Betrachtung von Mikrozahlungen und Scraping-Diensten durch KI-Agenten.",
-              "Einblicke in Budgetierungsstrategien für autonome KI-Systeme."
-            ],
-            "highlights": [
-              "Zu Gast: Jan Čurn, CEO von Apify.",
-              "Schwerpunkt auf praktischen Szenarien des API-Kaufs durch Agenten."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 40,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "566c88718bc204f98928452005812effd2e95610fc86a1dd87c246d15dd9b1d2",
+      "retry_after": "2026-12-19T07:17:27.773951+00:00"
     },
     "f8cad1ec7781743136944037ff655a1ff3dd4a96b0b0e021f3cc4a6bf3ca3447": {
       "fingerprint": "f80585d30a2e1028bfcb743f33617988fa8ff1378ffea3bc64e0e170b5ba0add",
@@ -18851,97 +18762,8 @@
       }
     },
     "8a70d410b1973fe64b96223828494f7c74e3b0857525f3f54fcfd3952a84b21b": {
-      "fingerprint": "98cc75ec797e8f323332f97f3aa1b07c57b0cff7d431772182a09ad35e7c0657",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "Colibri: motore di inferenza gerarchico per modelli MoE",
-            "summary": "È stato rilasciato Colibri, un motore di inferenza gerarchico scritto in C per modelli Mixture of Experts di frontiera. Gestisce gli esperti caldi sulla GPU tramite CUDA o Vulkan, quelli tiepidi nella RAM e quelli freddi direttamente tramite streaming da NVMe.",
-            "why_it_matters": "Questo approccio permette di eseguire modelli avanzati sull'hardware già posseduto, distribuendo i carichi di lavoro su memoria e storage differenti in base alla necessità.",
-            "extended_analysis": "Il progetto si propone di ottimizzare l'esecuzione locale di modelli complessi sfruttando una gerarchia di memoria stratificata. Mantenendo i componenti più attivi su acceleratori grafici e quelli meno frequenti su RAM o memorie di massa veloci come gli NVMe, si riducono le barriere hardware tradizionali.\n\nScritto interamente in C, il software punta all'efficienza e alla compatibilità su diverse configurazioni di sistema esistenti, offrendo un'alternativa interessante per sviluppatori e ricercatori che lavorano con architetture Mixture of Experts su macchine consumer o workstation.",
-            "context": "L'esecuzione locale di modelli di intelligenza artificiale di grandi dimensioni richiede solitamente ingenti risorse hardware dedicate. Soluzioni come Colibri esplorano nuove strade per sfruttare le risorse di sistema già disponibili.",
-            "key_takeaways": [
-              "Motore di inferenza gerarchico per modelli Mixture of Experts (MoE).",
-              "Gestione stratificata: GPU (CUDA/Vulkan), RAM e streaming da NVMe.",
-              "Scritto in C per funzionare sull'hardware già esistente."
-            ],
-            "highlights": [
-              "Disponibile su GitHub sotto licenza Apache-2.0.",
-              "Supporta back-end grafici multipli e streaming da memoria NVMe."
-            ]
-          },
-          "en": {
-            "title": "Colibri: Hierarchical Inference Engine for Frontier MoE Models",
-            "summary": "Colibri is a hierarchical inference engine written in C designed for frontier Mixture of Experts models. It keeps active experts on the GPU via CUDA or Vulkan, warm ones in RAM, and streams cold experts from NVMe storage.",
-            "why_it_matters": "It enables running advanced large language models on hardware users already own by intelligently distributing model parameters across different memory tiers.",
-            "extended_analysis": "The project tackles the hardware constraints of running massive Mixture of Experts models locally by creating a tiered execution pipeline. By mapping hot parameters to high-performance GPU memory, warm parameters to system RAM, and cold parameters to fast NVMe storage, it opens up possibilities for consumer-grade setups.\n\nWritten in C for maximum efficiency, Colibri offers a practical framework for developers seeking to deploy frontier model architectures without requiring enterprise-grade cluster infrastructure.",
-            "context": "Running modern frontier AI models locally remains challenging due to massive memory footprints. Hierarchical memory management represents a growing area of interest for efficient hardware utilization.",
-            "key_takeaways": [
-              "Hierarchical inference engine tailored for Mixture of Experts (MoE) models.",
-              "Multi-tier storage allocation across GPU, RAM, and NVMe drives.",
-              "Written in C to run efficiently on standard user hardware."
-            ],
-            "highlights": [
-              "Open-source repository hosted on GitHub under Apache-2.0 license.",
-              "Supports CUDA and Vulkan backends for GPU acceleration."
-            ]
-          },
-          "es": {
-            "title": "Colibri: Motor de inferencia jerárquico para modelos MoE",
-            "summary": "Se ha presentado Colibri, un motor de inferencia jerárquico escrito en C para modelos Mixture of Experts avanzados. Gestiona expertos calientes en la GPU mediante CUDA o Vulkan, templados en la RAM y fríos mediante streaming desde NVMe.",
-            "why_it_matters": "Permite ejecutar modelos complejos en el hardware disponible de los usuarios mediante una distribución inteligente de la memoria y el almacenamiento.",
-            "extended_analysis": "El proyecto aborda las limitaciones de hardware al ejecutar modelos grandes dividiendo los datos según su frecuencia de uso. Los parámetros más activos se quedan en la GPU, mientras que el resto se reparte entre la memoria RAM y unidades NVMe rápidas.\n\nDesarrollado en C, busca ofrecer una alta compatibilidad y rendimiento en sistemas estándar, facilitando la experimentación y el despliegue local de arquitecturas avanzadas sin necesidad de infraestructura de servidores dedicada.",
-            "context": "La ejecución local de modelos de inteligencia artificial avanzados choca habitualmente con los límites de la VRAM. Las arquitecturas jerárquicas buscan mitigar este cuello de botella.",
-            "key_takeaways": [
-              "Motor de inferencia jerárquico para modelos Mixture of Experts.",
-              "Asignación en GPU (CUDA/Vulkan), RAM y almacenamiento NVMe.",
-              "Programado en C para aprovechar el hardware ya existente."
-            ],
-            "highlights": [
-              "Proyecto de código abierto disponible en GitHub.",
-              "Licencia Apache-2.0 y compatibilidad con múltiples backends."
-            ]
-          },
-          "zh-CN": {
-            "title": "Colibri：面向前沿混合专家模型的层次化推理引擎",
-            "summary": "Colibri 是一款用 C 语言编写的面向前沿混合专家（MoE）模型的层次化推理引擎。它将活跃的专家保留在通过 CUDA 或 Vulkan 驱动的 GPU 上，温数据放在内存中，冷数据则通过 NVMe 存储进行流式传输。",
-            "why_it_matters": "该项目让用户能够在现有的硬件设备上运行复杂的大型模型，通过分层存储策略突破硬件内存限制。",
-            "extended_analysis": "通过构建分层执行管道，Colibri 旨在缓解运行超大规模 MoE 模型时的硬件瓶颈。它把高频访问的参数保留在高性能显存中，温热参数存于系统内存，而不常用的冷参数则直接从 NVMe 固态硬盘流式加载。\n\n该引擎使用 C 语言编写，注重运行效率与系统兼容性，为开发者在消费级或常规工作站上部署前沿模型架构提供了切实可行的技术路径。",
-            "context": "在本地运行现代前沿人工智能模型往往需要庞大的显存资源。探索分层内存管理已成为提高硬件利用率的重要方向。",
-            "key_takeaways": [
-              "专为混合专家（MoE）模型设计的层次化推理引擎。",
-              "实现 GPU、内存与 NVMe 存储之间的多级资源分配。",
-              "采用 C 语言编写，适配用户现有的硬件环境。"
-            ],
-            "highlights": [
-              "托管于 GitHub 的开源项目，采用 Apache-2.0 许可证。",
-              "支持 CUDA 与 Vulkan 图形后端加速。"
-            ]
-          },
-          "de": {
-            "title": "Colibri: Hierarchische Inferenz-Engine für MoE-Modelle",
-            "summary": "Colibri ist eine in C geschriebene, hierarchische Inferenz-Engine für fortgeschrittene Mixture of Experts-Modelle. Sie hält aktive Experten über CUDA oder Vulkan auf der GPU, wärmere im RAM und streamt kalte direkt von NVMe-Speichern.",
-            "why_it_matters": "Dies ermöglicht die Ausführung komplexer Sprachmodelle auf bereits vorhandener Hardware durch intelligente Aufteilung der Modellparameter auf verschiedene Speicherebenen.",
-            "extended_analysis": "Das Projekt adressiert die typischen Hardware-Hürden beim lokalen Betrieb großer Mixture of Experts-Modelle. Durch eine abgestufte Speicherarchitektur werden rechenintensive Parameter auf der GPU gehalten, während weniger aktive Teile in den Arbeitsspeicher oder auf schnelle NVMe-Laufwerke ausgelagert werden.\n\nDa die Software in C verfasst ist, zielt sie auf hohe Effizienz und Kompatibilität mit bestehenden Computersystemen ab. Damit bietet sie Entwicklern eine praktische Möglichkeit, moderne Modellarchitekturen ohne dedizierte Server-Cluster zu nutzen.",
-            "context": "Der lokale Betrieb von KI-Modellen stößt oft schnell an Grenzen des verfügbaren VRAMs. Hierarchisches Speichermanagement ist ein aktueller Ansatz, um diese Hardware-Grenzen besser zu bewältigen.",
-            "key_takeaways": [
-              "Hierarchische Inferenz-Engine speziell für Mixture of Experts-Modelle.",
-              "Mehrstufige Speicherverwaltung über GPU (CUDA/Vulkan), RAM und NVMe.",
-              "In C geschrieben für den Einsatz auf bereits vorhandener Hardware."
-            ],
-            "highlights": [
-              "Open-Source-Repository auf GitHub unter Apache-2.0-Lizenz.",
-              "Unterstützt verschiedene GPU-Backends und NVMe-Streaming."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 75,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "ad9906fbd3a94ed86fbd1e34920d1818f3640b975f58bcadca795ce907d0e1fd",
+      "retry_after": "2026-12-19T07:17:27.811532+00:00"
     },
     "1b6229ca02e0650deb28e3cc1e5370d41312970991d2373cafce9f5ef7c6d809": {
       "fingerprint": "cf1a3fff537ca2b28b752a47d0548f07726aa860193ef2b06e39def3eb6d4d1d",
@@ -19523,7 +19345,7 @@
     },
     "cc41896e390f7538be73fb875d06feacdefa868ab6af54b0287247282fd52a0d": {
       "fingerprint": "7c1e772000c0d6900410cebf41179f57f9d02deef8182bec1af8e5f850dc07d9",
-      "retry_after": "2026-12-18T23:59:17.480358+00:00"
+      "retry_after": "2026-12-19T07:17:27.736197+00:00"
     },
     "0423e5f755ec7a10d7bfad8be5a0c6c96f195f7272636f3227fab0c5eab04ebe": {
       "fingerprint": "fe15ea857a5f815b7057f887d18d02b654dc49e440c941329f5ac042e026d85a",
@@ -19717,8 +19539,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-18",
-    "count": 4,
+    "date": "2026-12-19",
+    "count": 0,
     "picks": 0
   }
 }
