@@ -18156,8 +18156,97 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "27a61f87010776bcc1c8753da2bee83ce66e86e553d015b2e0b738f7b659fa1b",
-      "retry_after": "2026-12-19T07:17:27.850904+00:00"
+      "fingerprint": "7ff85579b4e00fb436cf5f0af15469dbbf40edefb5834731989469a513e1df3e",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "LibreChat: la piattaforma AI open source e self-hosted",
+            "summary": "LibreChat offre un accesso unificato a molteplici modelli di intelligenza artificiale, inclusi OpenAI, Claude, Gemini, DeepSeek e modelli locali, in una piattaforma open source e self-hosted. Il progetto integra funzionalità avanzate come agenti, subagenti, MCP, skill e artefatti.",
+            "why_it_matters": "La piattaforma garantisce un accesso multimodale flessibile e sicuro per più utenti, combinando strumenti di ricerca web, memoria, interprete di codice e generazione di contenuti multimediali in un unico sistema.",
+            "extended_analysis": "Sviluppato in TypeScript e ospitato su GitHub, LibreChat risponde alla crescente esigenza di soluzioni self-hosted per la gestione centralizzata di diversi provider di IA. La disponibilità di funzioni avanzate come scheduled chats e agent channels amplia le possibilità di automazione per sviluppatori e organizzazioni.\n\nNel contesto attuale, in cui la diversificazione dei modelli e la privacy dei dati sono prioritarie, piattaforme open source come questa offrono un'alternativa concreta per mantenere il controllo totale sull'infrastruttura di intelligenza artificiale.",
+            "context": "Il panorama dei progetti open source su GitHub vede una forte domanda di interfacce unificate capaci di connettere API commerciali e modelli locali tramite un'unica interfaccia sicura.",
+            "key_takeaways": [
+              "Accesso unificato a OpenAI, Claude, Gemini, DeepSeek e modelli locali.",
+              "Supporto per agenti, subagenti, MCP, skill e interprete di codice.",
+              "Architettura self-hosted orientata alla sicurezza e all'accesso multiutente."
+            ],
+            "highlights": [
+              "Oltre 48.000 stelle su GitHub.",
+              "Progetto sviluppato principalmente in TypeScript."
+            ]
+          },
+          "en": {
+            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
+            "summary": "LibreChat delivers a unified, self-hosted open-source platform providing access to OpenAI, Claude, Gemini, DeepSeek, local models, and more. It includes advanced features such as agents, subagents, MCP, skills, artifacts, and a code interpreter.",
+            "why_it_matters": "It enables flexible, secure multi-user access and multimodal interactions, bringing web search, memory, code execution, and content generation together in a single customizable environment.",
+            "extended_analysis": "Built with TypeScript and hosted on GitHub, LibreChat addresses the demand for flexible orchestration tools that bridge proprietary LLMs and local open-weight models. Its rich feature set supports complex workflows through scheduled chats, agent channels, and robust memory management.\n\nAs organizations and developers seek greater control over their AI tooling and data flows, self-hosted aggregation layers provide a practical path toward operational independence without sacrificing access to leading frontier models.",
+            "context": "The open-source ecosystem increasingly focuses on unified interfaces that bridge multiple commercial APIs and local runtimes securely.",
+            "key_takeaways": [
+              "Unified integration across major frontier models and local alternatives.",
+              "Advanced orchestration features including agents, subagents, and MCP support.",
+              "Secure, self-hosted architecture designed for multi-user environments."
+            ],
+            "highlights": [
+              "Over 48,000 stars on GitHub.",
+              "Core implementation written in TypeScript."
+            ]
+          },
+          "es": {
+            "title": "LibreChat: La plataforma de IA abierta y autohospedada",
+            "summary": "LibreChat ofrece una plataforma de IA de código abierto y autohospedada con acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales. Integra características avanzadas como agentes, subagentes, MCP, habilidades, artefactos y un intérprete de código.",
+            "why_it_matters": "Proporciona acceso multiusuario seguro y funciones multimodales que combinan búsqueda web, memoria, ejecución de código y generación de contenidos en un entorno centralizado.",
+            "extended_analysis": "Desarrollado en TypeScript y alojado en GitHub, este proyecto responde a la necesidad de gestionar múltiples proveedores de IA desde una única interfaz controlada por el usuario. La inclusión de canales de agentes y chats programados amplía las opciones de automatización.\n\nEn un escenario donde la privacidad y la interoperabilidad de los modelos son cruciales, las soluciones autohospedadas ofrecen una alternativa sólida para evitar la dependencia de un único proveedor.",
+            "context": "El desarrollo de plataformas de código abierto refleja el interés por herramientas que unifiquen el acceso a diferentes servicios de IA bajo estrictas normas de control local.",
+            "key_takeaways": [
+              "Acceso unificado a diversos modelos comerciales y locales.",
+              "Soporte para agentes, subagentes, MCP y herramientas de desarrollo.",
+              "Entorno autohospedado con gestión segura de múltiples usuarios."
+            ],
+            "highlights": [
+              "Más de 48.000 estrellas en GitHub.",
+              "Desarrollado con TypeScript."
+            ]
+          },
+          "zh-CN": {
+            "title": "LibreChat：开源且可自托管的AI平台",
+            "summary": "LibreChat是一个开源且可自托管的AI平台，提供对OpenAI、Claude、Gemini、DeepSeek及本地模型的统一访问。它集成了智能体、子智能体、MCP、技能、代码解释器和网页搜索等丰富功能。",
+            "why_it_matters": "该平台支持安全的多用户访问和多模态交互，将记忆、项目管理以及语音和图像生成功能整合在一个统一的系统中。",
+            "extended_analysis": "该项目使用TypeScript开发并托管在GitHub上，满足了开发者和组织对集中管理多种大模型接口的需求。通过计划聊天和智能体频道等功能，它为复杂的交互工作流提供了支持。\n\n在追求数据隐私和模型多样性的背景下，自托管的开源聚合平台为用户自主掌控AI基础设施提供了切实可行的路径。",
+            "context": "开源社区对能够同时接入商业API与本地运行环境的统一平台有着持续的需求。",
+            "key_takeaways": [
+              "统一集成主流前沿模型与本地AI模型。",
+              "支持智能体、子智能体及MCP等高级编排功能。",
+              "专为多用户环境设计的安全自托管架构。"
+            ],
+            "highlights": [
+              "在GitHub上获得超过48,000枚星标。",
+              "主要使用TypeScript语言编写。"
+            ]
+          },
+          "de": {
+            "title": "LibreChat: Die Open-Source- und Self-Hosted-AI-Plattform",
+            "summary": "LibreChat bietet eine einheitliche, selbst gehostete Open-Source-Plattform mit Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle. Das System integriert Agenten, Subagenten, MCP, Skills, Artefakte und einen Code-Interpreter.",
+            "why_it_matters": "Die Plattform ermöglicht eine sichere, multimodale Mehrbenutzerumgebung, die Websuche, Speicher, Code-Ausführung und Mediengenerierung in einer einzigen Anwendung bündelt.",
+            "extended_analysis": "Das in TypeScript entwickelte und auf GitHub gehostete Projekt reagiert auf den Bedarf an flexiblen Orchestrierungswerkzeugen für verschiedene KI-Anbieter. Durch Funktionen wie geplante Chats und Agenten-Kanäle werden erweiterte Workflows unterstützt.\n\nIn Anbetracht der wachsenden Bedeutung von Datenschutz und Modellunabhängigkeit bieten selbst gehostete Open-Source-Lösungen die Möglichkeit, die vollständige Kontrolle über die eigene KI-Infrastruktur zu behalten.",
+            "context": "Das Open-Source-Ökosystem verzeichnet eine hohe Nachfrage nach einheitlichen Schnittstellen, die kommerzielle APIs und lokale Laufzeiten sicher verbinden.",
+            "key_takeaways": [
+              "Einheitlicher Zugriff auf führende kommerzielle und lokale Modelle.",
+              "Umfangreiche Unterstützung für Agenten, Subagenten und MCP.",
+              "Sichere Self-Hosted-Architektur für Mehrbenutzersysteme."
+            ],
+            "highlights": [
+              "Über 48.000 Sterne auf GitHub.",
+              "Implementiert in TypeScript."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18467,8 +18556,97 @@
       "retry_after": "2026-12-06T09:56:53.249756+00:00"
     },
     "93653692b1875b0ebd684ac0ff9c4b9064f6b4916c23b9ee143047867b85c341": {
-      "fingerprint": "6da39e64108928f84798f542b872649c21065d402762268fbb3edf7742e03325",
-      "retry_after": "2026-12-07T08:54:19.401304+00:00"
+      "fingerprint": "47003f472abbf1251a4bcc38ca5c94f4c5447753c51df8ca7b8301bfdf48c2e2",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Anteprima NeurIPS 2026: i 100 migliori paper secondo alphaXiv",
+            "summary": "Esploriamo le letture chiave del 2026 tra agenti ricorsivi, auto-distillazione e inferenza rapida. In questo episodio, il team di alphaXiv discute con i ricercatori le tendenze emerse dai dati di lettura e dalle segnalazioni della community.",
+            "why_it_matters": "Comprendere quali ricerche abbiano catturato l'attenzione della community offre una prospettiva concreta sulle direzioni tecniche prioritarie per lo sviluppo dell'intelligenza artificiale.",
+            "extended_analysis": "L'episodio esamina la selezione dei 100 migliori paper presentati in vista di NeurIPS 2026 a Sydney. Partendo dai dati di lettura su alphaXiv e integrando i pareri dei ricercatori, la discussione attraversa diverse categorie tecniche, offrendo una panoramica delle metodologie emergenti e delle innovazioni algoritmiche.\n\nVengono approfonditi temi chiave come i modelli di linguaggio ricorsivi, le tecniche di fine-tuning avanzate, l'efficienza nell'inferenza e i metodi di interpretabilità. L'analisi si concentra su ciò che ha realmente distinto la produzione scientifica dell'anno trascorso.",
+            "context": "Il panorama della ricerca sull'intelligenza artificiale richiede strumenti dedicati per orientarsi tra i volumi crescenti di pubblicazioni. Piattaforme come alphaXiv cercano di facilitare l'accesso e la sperimentazione pratica dei lavori presentati nei principali contesti accademici.",
+            "key_takeaways": [
+              "Analisi dei 100 migliori paper del 2026 basata sui dati di lettura di alphaXiv e sui pareri dei ricercatori.",
+              "Discussione di temi centrali tra cui agenti ricorsivi, auto-distillazione ed efficienza dell'inferenza.",
+              "Esame dettagliato di specifiche ricerche, dai modelli linguistici ricorsivi al fine-tuning con campionamento."
+            ],
+            "highlights": [
+              "Scelte editoriali dei singoli curatori tra cui Rehaan Ahmad, Daniel Kim e Lino Le Van.",
+              "Approfondimento su categorie specifiche come gli agenti e le tecniche di post-training."
+            ]
+          },
+          "en": {
+            "title": "NeurIPS 2026 Preview: alphaXiv's Top 100 Papers of 2026",
+            "summary": "We examine the standout research from a year defined by recursive agents, self-distillation, and faster inference. Featuring conversations with the alphaXiv team on their top paper selections for NeurIPS 2026 in Sydney.",
+            "why_it_matters": "Reviewing the community's most-read and discussed papers highlights the primary technical directions and methodologies driving current AI research forward.",
+            "extended_analysis": "This episode covers alphaXiv's curated list of the top 100 papers for NeurIPS 2026, combining platform readership data with qualitative insights from researchers. The conversation navigates category by category through significant developments in the field.\n\nKey topics discussed include recursive language models for handling long inputs, advancements in supervised fine-tuning, diffusion drafting, and interpretability tests. The discussion offers a structured look at the technical papers that captured the community's attention over the past year.",
+            "context": "Navigating the vast output of modern AI research requires dedicated curation and community-driven platforms. Initiatives like alphaXiv aim to bridge the gap between reading academic literature and executing the underlying code.",
+            "key_takeaways": [
+              "An overview of alphaXiv's top 100 paper selections for NeurIPS 2026.",
+              "Insights from researchers Rehaan Ahmad, Daniel Kim, and Lino Le Van on their standout picks.",
+              "Discussion spanning recursive agents, multi-teacher distillation, and training efficiency."
+            ],
+            "highlights": [
+              "Focus on Rehaan Ahmad's pick on finetuning with sampling and Daniel Kim's recursive language models.",
+              "Categorical breakdown covering agents, post-training, and evaluation methods."
+            ]
+          },
+          "es": {
+            "title": "Avance NeurIPS 2026: Los 100 mejores artículos de alphaXiv",
+            "summary": "Analizamos las lecturas destacadas de un año marcado por agentes recursivos, auto-distilación y una inferencia más rápida. Hablamos con el equipo de alphaXiv sobre su selección de artículos para NeurIPS 2026.",
+            "why_it_matters": "Repasar los trabajos más leídos y comentados de la comunidad permite identificar las prioridades técnicas y metodológicas que configuran el desarrollo actual de la IA.",
+            "extended_analysis": "Este episodio explora la selección de alphaXiv de los 100 mejores artículos de cara a NeurIPS 2026 en Sídney. Combinando métricas de lectura con la perspectiva directa de los investigadores, el programa recorre los avances más significativos del año.\n\nSe abordan temas clave como los modelos de lenguaje recursivos, las técnicas de ajuste fino y la eficiencia en la inferencia. La conversación detalla qué metodologías han destacado en la literatura científica reciente.",
+            "context": "La gestión del volumen de publicaciones en inteligencia artificial exige plataformas especializadas. Herramientas como alphaXiv buscan facilitar tanto la lectura de los trabajos académicos como la experimentación práctica con su código.",
+            "key_takeaways": [
+              "Revisión de los 100 mejores artículos seleccionados por alphaXiv para NeurIPS 2026.",
+              "Perspectivas de investigadores como Rehaan Ahmad, Daniel Kim y Lino Le Van.",
+              "Análisis de temas como agentes recursivos, destilación y optimización del entrenamiento."
+            ],
+            "highlights": [
+              "Selecciones destacadas que incluyen modelos de lenguaje recursivos y enfoques de representación.",
+              "Desglose por categorías que abarca agentes y metodologías de post-entrenamiento."
+            ]
+          },
+          "zh-CN": {
+            "title": "NeurIPS 2026 预览：alphaXiv 2026年度百篇精选论文",
+            "summary": "探讨递归智能体、自我蒸馏以及更快推理背景下的年度重点研究。本期节目中，alphaXiv 团队分享了他们在悉尼 NeurIPS 2026 会议上面向研究人员的论文精选过程。",
+            "why_it_matters": "通过回顾社区重点关注和阅读的论文，能够清晰洞察当前人工智能研究的核心技术方向与方法论演进。",
+            "extended_analysis": "本期节目涵盖了 alphaXiv 针对 NeurIPS 2026 整理的前 100 篇论文清单，结合平台阅读量数据与研究人员的定性访谈。讨论横跨多个技术类别，呈现了过去一年中的重要学术进展。\n\n节目深入探讨了处理长输入文本 递归语言模型、监督微调方法、扩散式生成以及可解释性测试等核心主题，为理解当前技术前沿提供了结构化的视角。",
+            "context": "面对庞大的AI学术文献产出，专门的策展平台变得不可或缺。alphaXiv 等工具致力于拉近学术阅读与底层代码实践之间的距离。",
+            "key_takeaways": [
+              "盘点 alphaXiv 发布的 NeurIPS 2026 百篇精选论文列表。",
+              "来自 Rehaan Ahmad、Daniel Kim 和 Lino Le Van 等研究者的重点推荐。",
+              "涵盖递归智能体、多教师蒸馏及训练效率等关键议题。"
+            ],
+            "highlights": [
+              "聚焦递归语言模型与基于采样的高效微调方法。",
+              "按智能体与后训练等分类进行详细讨论。"
+            ]
+          },
+          "de": {
+            "title": "NeurIPS 2026 Vorschau: alphaXivs Top-100-Papiere des Jahres",
+            "summary": "Wir beleuchten die wichtigsten Forschungsarbeiten eines Jahres, das von rekursiven Agenten, Selbstdestillation und schnellerer Inferenz geprägt war. Im Gespräch mit dem alphaXiv-Team über die Top-Papiere für NeurIPS 2026.",
+            "why_it_matters": "Die Betrachtung der meistgelesenen und diskutierten Arbeiten der Community zeigt die zentralen technischen Richtungen und Methoden auf, die die aktuelle KI-Forschung prägen.",
+            "extended_analysis": "Diese Episode widmet sich alphaXivs kuratierter Liste der 100 besten Papers für NeurIPS 2026 in Sydney. Durch die Kombination von Leserdaten der Plattform mit qualitativen Einschätzungen von Forschern beleuchtet die Diskussion die wichtigsten Entwicklungen des Jahres.\n\nZu den behandelten Themen gehören rekursive Sprachmodelle für lange Eingaben, Fortschritte beim überwachten Fine-Tuning, Diffusion-Drafting und Interpretierbarkeitsmethoden. Das Gespräch bietet einen strukturierten Blick auf die wissenschaftlichen Arbeiten, die im vergangenen Jahr Aufmerksamkeit erregt haben.",
+            "context": "Die Bewältigung der großen Menge an moderner KI-Forschung erfordert spezielle Plattformen und Kuration. Initiativen wie alphaXiv zielen darauf ab, den Zugang zu akademischer Literatur und die praktische Umsetzung zu erleichtern.",
+            "key_takeaways": [
+              "Ein Überblick über alphaXivs Top-100-Papierauswahl für NeurIPS 2026.",
+              "Einschätzungen der Forscher Rehaan Ahmad, Daniel Kim und Lino Le Van zu ihren Favoriten.",
+              "Diskussion über rekursive Agenten, Multi-Teacher-Destillation und Trainingseffizienz."
+            ],
+            "highlights": [
+              "Schwerpunkte zu Fine-Tuning mit Sampling und rekursiven Sprachmodellen.",
+              "Kategorisierung nach Agenten, Post-Training und Evaluationsmethoden."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 0,
+        "editor_pick_reason": ""
+      }
     },
     "1a0b3b89eb0d40e00004b92f693a84b73bb976191c32d371df4a39de7f500a61": {
       "fingerprint": "93b0bbc1eb30b61396ef653a40bc1981be1d57088f26789981c9db0972b5bed6",
@@ -19442,7 +19620,7 @@
     },
     "3f081abd4fe9ba61d27e0eec30211ace6c01dfe9a2d540f4cc08504b198cbf53": {
       "fingerprint": "eaacbd84631e2540be34283ccb2e697f7a2a03a1f7ec7a7597b221a8b4c1556f",
-      "retry_after": "2026-12-19T04:05:10.746891+00:00"
+      "retry_after": "2026-12-19T12:25:15.514094+00:00"
     },
     "bf2ba4383ffb375e21ac806cae47a74abf6853b7212a93b9bcce6eda2107f28e": {
       "fingerprint": "3435246caf1d7693441213c1d7f13d298190aca1d7fd52f6102d37946f13f820",
@@ -19536,11 +19714,104 @@
         "relevance_score": 92,
         "editor_pick_reason": ""
       }
+    },
+    "050531955e6e3c091bb9e2093e4002c8cec62b2c54de2c82d61a738e44a25eb0": {
+      "fingerprint": "d809ce8d31be8e4f9c01844e8cc7f54cd27d673279325cc577a0963d98d687b1",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Arriva DeepSeek-V4.1-Flash-1214: il nuovo modello multimodale",
+            "summary": "DeepSeek-ai ha pubblicato su Hugging Face il nuovo modello Image-Text-to-Text denominato DeepSeek-V4.1-Flash-1214. Questa architettura avanzata gestisce ben 763 miliardi di parametri, offrendo agli sviluppatori una soluzione potente e pronta per il download e l'esecuzione.",
+            "why_it_matters": "La disponibilità di modelli di grandissime dimensioni su piattaforme aperte come Hugging Face accelera la ricerca e l'adozione di soluzioni multimodali avanzate nella comunità globale.",
+            "extended_analysis": "La documentazione tecnica e i file di configurazione pubblicati su Hugging Face mostrano dettagli operativi avanzati, inclusi i template di chat ottimizzati per la gestione del ragionamento e delle modalità di pensiero.\n\nSebbene la descrizione si limiti ai parametri fondamentali e ai file del repository, l'arrivo di una versione Flash con oltre 700 miliardi di parametri rappresenta una tappa significativa nello sviluppo dei sistemi open weights di nuova generazione.",
+            "context": "Il rilascio su Hugging Face permette a ricercatori e sviluppatori di integrare e testare l'infrastruttura direttamente tramite i provider di inferenza e le risorse della piattaforma.",
+            "key_takeaways": [
+              "Modello Image-Text-to-Text con 763 miliardi di parametri.",
+              "Disponibile per il download e l'esecuzione su Hugging Face.",
+              "Inclusi template di chat avanzati con supporto per modalità di ragionamento."
+            ],
+            "highlights": [
+              "Identificativo del modello: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+              "Aggiornato a dicembre 2026 sulla piattaforma Hugging Face"
+            ]
+          },
+          "en": {
+            "title": "DeepSeek-V4.1-Flash-1214 Released on Hugging Face",
+            "summary": "DeepSeek-ai has released DeepSeek-V4.1-Flash-1214 on Hugging Face, an Image-Text-to-Text model featuring 763 billion parameters. Developers and researchers can now explore, download, and run the model directly from the platform.",
+            "why_it_matters": "Releasing massive multimodal models on accessible platforms drives innovation and broadens access to cutting-edge AI architectures for the global research community.",
+            "extended_analysis": "Platform metadata and configuration files reveal sophisticated chat templates and structural elements designed to handle complex reasoning modes and text-image interactions efficiently.\n\nWhile independent performance benchmarks are pending, the sheer scale of 763 billion parameters highlights the continuous expansion of high-capacity models in open-access repositories.",
+            "context": "The Hugging Face listing provides direct integration options, inference endpoints, and comprehensive configuration data for technical evaluation.",
+            "key_takeaways": [
+              "Multimodal Image-Text-to-Text architecture with 763B parameters.",
+              "Hosted and ready for deployment on Hugging Face.",
+              "Features specialized chat templates supporting flexible reasoning efforts."
+            ],
+            "highlights": [
+              "Model repository: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+              "Published by Hugging Face with updated file structures"
+            ]
+          },
+          "es": {
+            "title": "Lanzamiento de DeepSeek-V4.1-Flash-1214 en Hugging Face",
+            "summary": "DeepSeek-ai ha publicado el nuevo modelo multimodal Image-Text-to-Text DeepSeek-V4.1-Flash-1214, que cuenta con 763 mil millones de parámetros. La comunidad ya puede explorar, descargar y ejecutar los archivos directamente en la plataforma.",
+            "why_it_matters": "La llegada de modelos multimodales a gran escala en repositorios abiertos amplía las oportunidades de experimentación y desarrollo en la comunidad tecnológica global.",
+            "extended_analysis": "Los archivos de configuración disponibles muestran plantillas de chat avanzadas configuradas para gestionar distintos niveles de esfuerzo de razonamiento y bloques de texto e imagen.\n\nAunque los detalles prácticos dependen de la implementación local, este lanzamiento subraya el ritmo constante de publicación de arquitecturas de gran envergadura.",
+            "context": "La infraestructura de Hugging Face facilita la integración con proveedores de inferencia y la exploración de los componentes del modelo.",
+            "key_takeaways": [
+              "Modelo Image-Text-to-Text con 763B de parámetros.",
+              "Disponible para descarga y ejecución en Hugging Face.",
+              "Incorpora plantillas técnicas para la gestión de razonamiento."
+            ],
+            "highlights": [
+              "Identificador: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+              "Disponible en la plataforma Hugging Face"
+            ]
+          },
+          "zh-CN": {
+            "title": "DeepSeek-V4.1-Flash-1214 模型上线 Hugging Face",
+            "summary": "DeepSeek-ai 在 Hugging Face 平台上发布了全新的 Image-Text-to-Text 模型 DeepSeek-V4.1-Flash-1214，该模型拥有 7630 亿参数。开发者现可直接在平台上探索、下载并运行相关文件。",
+            "why_it_matters": "超大规模多模态模型在开源平台上的发布，为全球研究人员和开发者提供了强大的技术资源与探索空间。",
+            "extended_analysis": "平台元数据与配置文件显示了先进的聊天模板，支持灵活的推理模式与图文块解析。\n\n尽管详细的性能基准仍需独立验证，但高达 7,630 亿参数的体量彰显了开源大模型领域的持续演进。",
+            "context": "Hugging Face 平台为该模型提供了端点支持、容器以及相关配置文件，便于技术评估。",
+            "key_takeaways": [
+              "具备 7630 亿参数的图文多模态模型。",
+              "支持在 Hugging Face 上进行下载与部署。",
+              "包含支持多级推理努力程度的聊天模板。"
+            ],
+            "highlights": [
+              "模型标识：deepseek-ai/DeepSeek-V4.1-Flash-1214",
+              "托管于 Hugging Face 平台"
+            ]
+          },
+          "de": {
+            "title": "DeepSeek-V4.1-Flash-1214 auf Hugging Face veröffentlicht",
+            "summary": "DeepSeek-ai hat das Image-Text-to-Text-Modell DeepSeek-V4.1-Flash-1214 mit 763 Milliarden Parametern auf Hugging Face veröffentlicht. Entwickler können die Dateien direkt herunterladen und auf der Plattform ausführen.",
+            "why_it_matters": "Die Bereitstellung gigantischer multimodaler Modelle auf offenen Plattformen fördert die weltweite Forschung und den praktischen Einsatz modernster KI-Architekturen.",
+            "extended_analysis": "Die Konfigurationsdateien und Metadaten offenbaren fortschrittliche Chat-Templates, die speziell für die Steuerung von Denkprozessen und multimodalen Eingaben entwickelt wurden.\n\nAuch wenn unabhängige Tests und Benchmarks noch ausstehen, unterstreicht die enorme Parameteranzahl von 763 Milliarden die rasante Entwicklung hochkapazitiver Open-Weight-Systeme.",
+            "context": "Die Bereitstellung über Hugging Face ermöglicht eine direkte Anbindung an Inferenz-Endpunkte und die technische Begutachtung der Modellstruktur.",
+            "key_takeaways": [
+              "Image-Text-to-Text-Modell mit 763 Milliarden Parametern.",
+              "Verfügbar zum Download und Betrieb auf Hugging Face.",
+              "Inklusive erweiterter Chat-Templates für flexiblen Reasoning-Aufwand."
+            ],
+            "highlights": [
+              "Modellkennung: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+              "Bereitgestellt im offiziellen Hugging Face Repository"
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     }
   },
   "daily": {
     "date": "2026-12-19",
-    "count": 0,
+    "count": 3,
     "picks": 0
   }
 }
