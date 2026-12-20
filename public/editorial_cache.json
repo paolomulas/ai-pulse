@@ -18156,8 +18156,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "216e255abb1f54a15718a2d705173fbdcd754fd85c2fd30d3b85c0afd10f6e23",
-      "retry_after": "2026-12-20T05:34:21.340078+00:00"
+      "fingerprint": "99b5926093fdd0129ca843dd23bf8abf90de8fc435e084f6aac2462519aac9de",
+      "retry_after": "2026-12-20T08:24:34.101249+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18658,7 +18658,7 @@
     },
     "b79e12ae96f93647a6cf1142254dee2dde0bb44005c708b7f63c272e540a2c6f": {
       "fingerprint": "566c88718bc204f98928452005812effd2e95610fc86a1dd87c246d15dd9b1d2",
-      "retry_after": "2026-12-19T23:38:11.941332+00:00"
+      "retry_after": "2026-12-20T08:24:33.922779+00:00"
     },
     "f8cad1ec7781743136944037ff655a1ff3dd4a96b0b0e021f3cc4a6bf3ca3447": {
       "fingerprint": "f80585d30a2e1028bfcb743f33617988fa8ff1378ffea3bc64e0e170b5ba0add",
@@ -19418,7 +19418,7 @@
     },
     "452352ccca9c919d71e58e8d59af9d617339c294af9ed689394efa4046420ada": {
       "fingerprint": "85530c020cd9ed25beb4c39da4fe31a66ff17271893825834c8fa8d34963c565",
-      "retry_after": "2026-12-18T18:46:00.189922+00:00"
+      "retry_after": "2026-12-20T08:24:33.991600+00:00"
     },
     "db17aec4d5cc7644513940266dfc63cccb5dc9f89b30fee7d9064d56b328ffd8": {
       "fingerprint": "0bffa78252f2f04db6427d2b405d9a675dba662cbe0322cc83faadc471bb7426",
@@ -19815,11 +19815,15 @@
     "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8": {
       "fingerprint": "9fa340d3ec4fc06064ac23bfa65676a8c47df1bd0fc71a68a6e37697bdd2f35f",
       "retry_after": "2026-12-20T05:34:21.264998+00:00"
+    },
+    "426d0015ac9915237d670771b8358e1381d0be7482963a410ca2abd077a2e9fd": {
+      "fingerprint": "d66290c652840f2214586eeb72c2f956a9b926ae36073c9777148b4aae0e5c8a",
+      "retry_after": "2026-12-20T08:24:34.045579+00:00"
     }
   },
   "daily": {
-    "date": "2026-12-19",
-    "count": 6,
+    "date": "2026-12-20",
+    "count": 0,
     "picks": 0
   }
 }
