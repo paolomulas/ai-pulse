@@ -18156,8 +18156,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "f1775528446f4fa13c8a4755a89eb36b8f37300bc4901b64cba4c232a6414e64",
-      "retry_after": "2026-12-21T04:52:34.025823+00:00"
+      "fingerprint": "a6afc3cac288d2ce35ce4bfefe6fc7176247aa15d7b0e5fb3e8fc202e449e342",
+      "retry_after": "2026-12-21T08:03:00.305619+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18658,7 +18658,7 @@
     },
     "b79e12ae96f93647a6cf1142254dee2dde0bb44005c708b7f63c272e540a2c6f": {
       "fingerprint": "566c88718bc204f98928452005812effd2e95610fc86a1dd87c246d15dd9b1d2",
-      "retry_after": "2026-12-21T01:20:31.675568+00:00"
+      "retry_after": "2026-12-21T08:03:00.111098+00:00"
     },
     "f8cad1ec7781743136944037ff655a1ff3dd4a96b0b0e021f3cc4a6bf3ca3447": {
       "fingerprint": "f80585d30a2e1028bfcb743f33617988fa8ff1378ffea3bc64e0e170b5ba0add",
@@ -18940,8 +18940,8 @@
       }
     },
     "8a70d410b1973fe64b96223828494f7c74e3b0857525f3f54fcfd3952a84b21b": {
-      "fingerprint": "cad39010248292688363667a2dc0414b5358205dab631d00fce4669e8c566b31",
-      "retry_after": "2026-12-21T01:20:31.807018+00:00"
+      "fingerprint": "5fbfb5b1f943681326c786b11f868bf1217a0be4befa3adbb6b3e78ab097dcfa",
+      "retry_after": "2026-12-21T08:03:00.229319+00:00"
     },
     "1b6229ca02e0650deb28e3cc1e5370d41312970991d2373cafce9f5ef7c6d809": {
       "fingerprint": "cf1a3fff537ca2b28b752a47d0548f07726aa860193ef2b06e39def3eb6d4d1d",
@@ -19810,7 +19810,7 @@
     },
     "51686469a15d35b54e5d9e2ef4421bbd9eb81b21f2cf7aa098e062d8ab945f10": {
       "fingerprint": "40ce948b2e6d9f9df24de159040f5a28ab151a62362a88c8f9632d5b201ba7d8",
-      "retry_after": "2026-12-21T01:20:31.742728+00:00"
+      "retry_after": "2026-12-21T08:03:00.178936+00:00"
     },
     "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8": {
       "fingerprint": "9fa340d3ec4fc06064ac23bfa65676a8c47df1bd0fc71a68a6e37697bdd2f35f",
@@ -19826,7 +19826,7 @@
     }
   },
   "daily": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "count": 0,
     "picks": 0
   }
