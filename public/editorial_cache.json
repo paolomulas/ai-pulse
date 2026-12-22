@@ -18245,87 +18245,87 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "824993747272f09bca1ca2c9277b51ef9c40c1929a0b023e52ce9712d4aecc0c",
+      "fingerprint": "fc4df0a5c4c8cb838f1495e3af34dc0c49335660d35674e5e05dd1f0dd256a99",
       "editorial": {
         "editorial": {
           "it": {
-            "title": "LibreChat: la piattaforma AI open source e self-hosted",
-            "summary": "LibreChat offre un accesso unificato a OpenAI, Claude, Gemini, DeepSeek e modelli locali attraverso una piattaforma open source e self-hosted. Include funzionalità avanzate come agenti, supporto MCP, interprete di codice e accesso multiutente sicuro.",
-            "why_it_matters": "Garantisce agli utenti la flessibilità di gestire e integrare molteplici intelligenze artificiali in un unico ambiente controllato e open source.",
-            "extended_analysis": "La piattaforma sviluppata in TypeScript unisce una vasta gamma di strumenti e modelli in un'unica interfaccia self-hosted. Con oltre 48.000 stelle su GitHub, dimostra una forte adozione e interesse da parte della community degli sviluppatori.\n\nLe funzionalità includono agenti, subagenti, capacità multimodali, generazione di immagini e voce, oltre a strumenti di ricerca web e interpretazione del codice. L'architettura supporta inoltre un accesso multiutente sicuro per team e organizzazioni.\n\nNei prossimi sviluppi sarà importante osservare l'evoluzione delle integrazioni con nuovi modelli linguistici e l'espansione delle capacità degli agenti autonomi all'interno della piattaforma.",
-            "context": "Nel panorama attuale degli strumenti di IA, la necessità di centralizzare l'accesso a diversi modelli commerciali e locali spinge verso soluzioni self-hosted e aperte.",
+            "title": "LibreChat: Piattaforma IA open-source e self-hosted",
+            "summary": "LibreChat offre un accesso unificato e open-source a modelli avanzati come OpenAI, Claude, Gemini, DeepSeek e modelli locali. La piattaforma include funzionalità avanzate come agenti, subagenti, MCP, interprete di codice e accesso multiutente sicuro.",
+            "why_it_matters": "Questo strumento offre una soluzione self-hosted versatile per centralizzare molteplici servizi di intelligenza artificiale in un'unica interfaccia unificata.",
+            "extended_analysis": "LibreChat si posiziona come una piattaforma open-source flessibile per la gestione centralizzata di molteplici modelli di IA. La disponibilità di funzionalità avanzate come la ricerca web, la memoria, i progetti e le chat programmate amplia le possibilità d'uso per sviluppatori e organizzazioni.\n\nDal punto di vista tecnico, il progetto supporta la generazione di immagini e voce, chat multimodali e l'accesso multiutente sicuro, rispondendo a esigenze complesse di privacy e controllo dei dati aziendali.\n\nSarà importante monitorare l'evoluzione del codice sorgente in TypeScript e l'adozione della piattaforma da parte della community open-source per valutarne la scalabilità a lungo termine.",
+            "context": "Nel panorama attuale dell'intelligenza artificiale, la necessità di piattaforme self-hosted e aperte per gestire molteplici provider di modelli linguistici è in costante crescita.",
             "key_takeaways": [
-              "Piattaforma open source e self-hosted basata su TypeScript.",
               "Accesso unificato a OpenAI, Claude, Gemini, DeepSeek e modelli locali.",
-              "Include agenti, supporto MCP, interprete di codice e funzioni multimodali."
+              "Include agenti, subagenti, MCP, Skills e interprete di codice.",
+              "Progettato per offrire un accesso multiutente sicuro e self-hosted."
             ],
             "highlights": [
-              "Oltre 48.000 stelle su GitHub.",
-              "Supporto per accesso multiutente sicuro e generazione di voce e immagini."
+              "Piattaforma open-source scritta in TypeScript.",
+              "Supporta chat multimodale, generazione di voce e immagini."
             ]
           },
           "en": {
-            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
-            "summary": "LibreChat provides unified access to OpenAI, Claude, Gemini, DeepSeek, and local models through an open-source, self-hosted platform. It features advanced capabilities including agents, MCP support, a code interpreter, and secure multi-user access.",
-            "why_it_matters": "It offers users the flexibility to manage and integrate multiple artificial intelligence systems within a single, controlled open-source environment.",
-            "extended_analysis": "Built with TypeScript, the platform centralizes a wide range of tools and models into one self-hosted interface. With over 48,000 stars on GitHub, it demonstrates substantial community engagement and adoption among developers.\n\nThe feature set includes agents, subagents, multimodal support, voice and image generation, web search, and a code interpreter. The architecture also ensures secure multi-user access for collaborative environments.\n\nFuture updates will likely focus on expanding model integrations and enhancing agentic capabilities within the platform.",
-            "context": "Within the modern AI ecosystem, the demand to centralize diverse commercial and local models drives the popularity of flexible, open-source self-hosted solutions.",
+            "title": "LibreChat: Open-Source and Self-Hosted AI Platform",
+            "summary": "LibreChat provides open-source, self-hosted unified access to major AI models including OpenAI, Claude, Gemini, DeepSeek, and local alternatives. It features agents, subagents, MCP, code interpretation, web search, memory, and secure multi-user access.",
+            "why_it_matters": "It delivers a comprehensive, self-hosted solution for centralizing multiple AI services and workflows under a single user interface.",
+            "extended_analysis": "LibreChat serves as a flexible open-source alternative for deploying and managing diverse AI models from a unified dashboard. Its feature set encompasses advanced tooling such as agents, subagents, Model Context Protocol (MCP), skills, and code interpreters.\n\nBuilt with TypeScript, the platform supports multimodal chat, voice and image generation, scheduled chats, and secure multi-user access, making it suitable for both individual power users and collaborative environments.\n\nObservers should watch future updates to its repository and community contributions to track how modular AI architectures evolve in self-hosted deployments.",
+            "context": "As organizations and individuals adopt multiple AI providers, open-source self-hosted interfaces have become essential for data privacy and workflow unification.",
             "key_takeaways": [
-              "Open-source and self-hosted AI platform written in TypeScript.",
-              "Unified access to major commercial providers and local models.",
-              "Comprehensive features including agents, MCP, and multimodal chat."
+              "Unified access to OpenAI, Claude, Gemini, DeepSeek, and local models.",
+              "Advanced features including agents, MCP, skills, and code interpreter.",
+              "Secure multi-user self-hosted architecture built with TypeScript."
             ],
             "highlights": [
-              "More than 48,000 stars on GitHub.",
-              "Features secure multi-user access and code execution tools."
+              "Open-source repository hosted on GitHub.",
+              "Includes multimodal chat, voice, and image generation capabilities."
             ]
           },
           "es": {
-            "title": "LibreChat: La plataforma de IA de código abierto y autohospedada",
-            "summary": "LibreChat ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales mediante una plataforma de código abierto y autohospedada. Incluye funciones avanzadas como agentes, soporte MCP, intérprete de código y acceso multiusuario seguro.",
-            "why_it_matters": "Ofrece a los usuarios la flexibilidad de gestionar e integrar múltiples inteligencias artificiales en un entorno único controlado y de código abierto.",
-            "extended_analysis": "Desarrollada en TypeScript, la plataforma centraliza una amplia gama de herramientas y modelos en una interfaz autohospedada. Con más de 48.000 estrellas en GitHub, refleja un fuerte interés y adopción por parte de la comunidad de desarrolladores.\n\nEntre sus características destacan los agentes, subagentes, soporte multimodal, generación de voz e imágenes, búsqueda web e intérprete de código. La arquitectura también permite un acceso multiusuario seguro.\n\nEn el futuro, será clave observar la evolución de las integraciones con nuevos modelos y la expansión de las capacidades de los agentes.",
-            "context": "En el panorama actual de la inteligencia artificial, la necesidad de unificar el acceso a diversos modelos comerciales y locales impulsa el desarrollo de soluciones abiertas y autohospedadas.",
+            "title": "LibreChat: Plataforma de IA de código abierto y autohospedada",
+            "summary": "LibreChat ofrece acceso unificado y de código abierto a modelos como OpenAI, Claude, Gemini, DeepSeek y opciones locales. Incluye agentes, subagentes, MCP, intérprete de código, búsqueda web y acceso multiusuario seguro.",
+            "why_it_matters": "Proporciona una solución autohospedada y versátil para centralizar múltiples servicios y flujos de trabajo de inteligencia artificial.",
+            "extended_analysis": "LibreChat se presenta como una alternativa flexible de código abierto para la gestión centralizada de diversos modelos de IA. Su conjunto de funciones abarca herramientas avanzadas como agentes, subagentes, MCP, habilidades e intérprete de código.\n\nDesarrollado en TypeScript, el proyecto admite chat multimodal, generación de voz e imágenes, chats programados y acceso multiusuario seguro, respondiendo a necesidades de control y privacidad de datos.\n\nConviene seguir de cerca la evolución del repositorio y las contribuciones de la comunidad para evaluar el desarrollo de arquitecturas de IA autohospedadas.",
+            "context": "En el ecosistema actual de la inteligencia artificial, la demanda de plataformas abiertas y autohospedadas para gestionar múltiples proveedores de modelos sigue expandiéndose.",
             "key_takeaways": [
-              "Plataforma de IA de código abierto y autohospedada en TypeScript.",
               "Acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales.",
-              "Incluye agentes, soporte MCP, chat multimodal y herramientas de código."
+              "Incorpora agentes, subagentes, MCP, habilidades e intérprete de código.",
+              "Arquitectura autohospedada con soporte para acceso multiusuario seguro."
             ],
             "highlights": [
-              "Más de 48.000 estrellas en GitHub.",
-              "Soporte para acceso multiusuario seguro y generación multimedia."
+              "Proyecto de código abierto desarrollado en TypeScript.",
+              "Funcionalidades de chat multimodal y generación de voz e imágenes."
             ]
           },
           "zh-CN": {
             "title": "LibreChat：开源且自托管的AI平台",
-            "summary": "LibreChat是一个开源且自托管的AI平台，提供对OpenAI、Claude、Gemini、DeepSeek及本地模型的统一访问。它集成了智能体、MCP支持、代码解释器以及安全的多用户访问等高级功能。",
-            "why_it_matters": "它赋予用户在单一可控的开源环境中管理和集成多种人工智能模型的灵活性。",
-            "extended_analysis": "该平台使用TypeScript构建，将广泛的工具和模型整合到一个自托管的界面中。在GitHub上拥有超过48,000颗星，展现了开发者社区的高度认可与采用。\n\n其功能包括智能体、子智能体、多模态聊天、语音与图像生成、网页搜索以及代码解释器。该架构还为团队提供安全的多用户访问支持。\n\n未来的发展重点预计将放在扩展模型集成以及增强平台内的智能体功能上。",
-            "context": "在当前的人工智能生态中，集中管理各种商业和本地模型的需求推动了对灵活开源自托管解决方案的关注。",
+            "summary": "LibreChat是一个开源、自托管的AI平台，提供对OpenAI、Claude、Gemini、DeepSeek及本地模型的统一访问。它支持智能体、子智能体、MCP、代码解释器、网络搜索及安全的的多用户访问。",
+            "why_it_matters": "它为用户提供了一个功能全面的自托管解决方案，可在单一界面中集中管理多种人工智能服务。",
+            "extended_analysis": "LibreChat作为一个灵活的开源平台，能够帮助开发者和组织在统一面板中部署和管理多样化的AI模型。其内置功能涵盖了智能体、子智能体、模型上下文协议（MCP）、技能以及代码解释器等先进工具。\n\n该项目使用TypeScript编写，支持多模态聊天、语音与图像生成、定时聊天以及安全的多用户访问权限。这些特性满足了对数据隐私和工作流整合有较高要求的场景。\n\n未来可继续关注其开源代码库的更新迭代以及社区生态的发展，以了解自托管AI架构的演进方向。",
+            "context": "随着人工智能模型的日益丰富，开源且支持自托管的集成界面对于保障数据隐私和简化工作流程变得愈发重要。",
             "key_takeaways": [
-              "基于TypeScript构建的开源自托管AI平台。",
-              "统一访问主流商业模型及本地模型。",
-              "包含智能体、MCP支持及多模态聊天等全面功能。"
+              "统一访问OpenAI、Claude、Gemini、DeepSeek及本地模型。",
+              "集成智能体、子智能体、MCP、技能和代码解释器等功能。",
+              "采用TypeScript构建的自托管安全多用户架构。"
             ],
             "highlights": [
-              "在GitHub上获得超过48,000颗星。",
-              "支持安全的多用户访问和代码执行工具。"
+              "托管于GitHub的开源代码库。",
+              "支持多模态聊天、语音及图像生成功能。"
             ]
           },
           "de": {
-            "title": "LibreChat: Die Open-Source- und Self-Hosted-KI-Plattform",
-            "summary": "LibreChat bietet einen einheitlichen Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle über eine Open-Source- und Self-Hosted-Plattform. Sie umfasst erweiterte Funktionen wie Agenten, MCP-Unterstützung, Code-Interpreter und sicheren Mehrbenutzerzugriff.",
-            "why_it_matters": "Sie bietet Anwendern die Flexibilität, verschiedene Künstliche Intelligenzen in einer einzigen, kontrollierten Open-Source-Umgebung zu verwalten und zu integrieren.",
-            "extended_analysis": "Die in TypeScript entwickelte Plattform bündelt eine Vielzahl von Werkzeugen und Modellen in einer einzigen selbst gehosteten Oberfläche. Mit über 48.000 Sternen auf GitHub zeigt sie eine hohe Akzeptanz in der Entwickler-Community.\n\nZu den Merkmalen gehören Agenten, Subagenten, multimodale Chats, Sprach- und Bildgenerierung, Websuche sowie ein Code-Interpreter. Die Architektur gewährleistet zudem einen sicheren Mehrbenutzerzugriff für Teams.\n\nZukünftige Updates werden sich voraussichtlich auf die Integration weiterer Sprachmodelle und den Ausbau der Agentenfunktionen konzentrieren.",
-            "context": "Im aktuellen KI-Ökosystem treibt die Notwendigkeit, unterschiedliche kommerzielle und lokale Modelle zu zentralisieren, das Interesse an flexiblen, selbst gehosteten Open-Source-Lösungen voran.",
+            "title": "LibreChat: Open-Source- und Self-Hosted-KI-Plattform",
+            "summary": "LibreChat bietet einen einheitlichen Open-Source-Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle. Die Plattform umfasst Agents, Subagents, MCP, Code-Interpreter, Websuche und eine sichere Mehrbenutzer-Umgebung.",
+            "why_it_matters": "Sie stellt eine vielseitige, selbst gehostete Lösung dar, um verschiedene KI-Dienste und Arbeitsabläufe in einer einzigen Benutzeroberfläche zu bündeln.",
+            "extended_analysis": "LibreChat positioniert sich als flexible Open-Source-Plattform für die zentrale Verwaltung diverser KI-Modelle. Der Funktionsumfang umfasst fortschrittliche Werkzeuge wie Agents, Subagents, Model Context Protocol (MCP), Skills und Code-Interpreter.\n\nDas in TypeScript entwickelte Projekt unterstützt multimodale Chats, Sprach- und Bildgenerierung, geplante Chats sowie einen sicheren Mehrbenutzerzugriff. Damit richtet es sich an Anwender, die Wert auf Datenkontrolle und Datenschutz legen.\n\nDie weitere Entwicklung des Repositorys und die Beiträge der Open-Source-Community bieten Einblicke in die Zukunft selbst gehosteter KI-Infrastrukturen.",
+            "context": "Im aktuellen KI-Umfeld gewinnen offene und selbst gehostete Schnittstellen an Bedeutung, um die Nutzung verschiedener Modell-Anbieter datenschutzkonform zu bündeln.",
             "key_takeaways": [
-              "Open-Source- und Self-Hosted-KI-Plattform in TypeScript.",
               "Einheitlicher Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle.",
-              "Umfasst Agenten, MCP-Unterstützung und multimodale Chat-Funktionen."
+              "Erweiterte Funktionen wie Agents, MCP, Skills und Code-Interpreter.",
+              "Sichere, selbst gehostete Mehrbenutzerarchitektur in TypeScript."
             ],
             "highlights": [
-              "Über 48.000 Sterne auf GitHub.",
-              "Unterstützt sicheren Mehrbenutzerzugriff und Code-Ausführung."
+              "Open-Source-Projekt auf GitHub.",
+              "Unterstützt multimodale Chats sowie Sprach- und Bildgenerierung."
             ]
           }
         },
@@ -18333,7 +18333,7 @@
         "editorial_status": "verified",
         "editorial_model": "gemini-3.5-flash-lite",
         "editorial_version": 4,
-        "relevance_score": 75,
+        "relevance_score": 70,
         "editor_pick_reason": ""
       }
     },
@@ -19701,7 +19701,96 @@
     },
     "cc41896e390f7538be73fb875d06feacdefa868ab6af54b0287247282fd52a0d": {
       "fingerprint": "7c1e772000c0d6900410cebf41179f57f9d02deef8182bec1af8e5f850dc07d9",
-      "retry_after": "2026-12-22T07:28:37.214228+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Come Harbor è diventato lo standard per le valutazioni degli agenti IA",
+            "summary": "Alex Shaw di Manifest spiega l'ascesa di Harbor, lo strumento emerso dai creatori di Terminal-Bench per la valutazione degli agenti IA. L'episodio esplora il funzionamento dei task, dai sandbox ai verificatori, offrendo spunti sul lavoro dietro le quinte.",
+            "why_it_matters": "Comprendere come vengono valutati gli agenti IA è cruciale mentre cresce l'adozione di sistemi autonomi complessi nei laboratori di frontiera e universitari.",
+            "extended_analysis": "L'episodio approfondisce l'evoluzione tecnica dalle chiamate di singolo modello fino alla gestione di interi computer virtuali in contesti di valutazione rigorosi.\n\nVengono analizzati aspetti pratici come l'esecuzione in parallelo di centinaia di prove isolate, la gestione di valutazioni basate su modelli e i costi legati al consumo di token.\n\nViene inoltre discussa la recente crescita di Manifest, inclusi i dettagli sui round di finanziamento e l'apertura di Harbor Hub al pubblico.",
+            "context": "Il panorama delle valutazioni per l'intelligenza artificiale richiede standard sempre più sofisticati per testare le capacità e i comportamenti imprevisti degli agenti autonomi.",
+            "key_takeaways": [
+              "Come funzionano i task in Harbor, dal sandbox al verificatore.",
+              "L'importanza di eseguire prove isolate in parallelo su larga scala.",
+              "Le sfide economiche e tecniche legate al consumo massiccio di token."
+            ],
+            "highlights": [
+              "Alex Shaw è il cofondatore di Manifest, la società dietro Harbor.",
+              "L'episodio include una dimostrazione pratica di un task matematico in Harbor Hub."
+            ]
+          },
+          "en": {
+            "title": "How Harbor Became the Standard for AI Agent Evals",
+            "summary": "Alex Shaw of Manifest joins the podcast to discuss how Harbor became a standard tool for AI agent evaluations. The episode covers the mechanics of Harbor tasks, from sandboxes to verifiers, alongside insights into agent behavior and platform growth.",
+            "why_it_matters": "Rigorous evaluation frameworks are essential as frontier and university labs increasingly deploy autonomous AI agents for complex problem-solving.",
+            "extended_analysis": "The conversation traces the technical transition from simple model calls to running full virtual computers for benchmarking.\n\nListeners get a look at running hundreds of parallel isolated trials, dealing with model-based evaluations, and tracking high-volume token consumption.\n\nThe discussion also touches upon Manifest's recent milestones, including funding updates and opening Harbor Hub to the wider community.",
+            "context": "As AI agents take on increasingly complex workflows, standardized evaluation infrastructure has become a central focus for both academic and industry labs.",
+            "key_takeaways": [
+              "The anatomy of a Harbor task, combining sandboxes and verifiers.",
+              "Strategies for executing hundreds of isolated trials in parallel.",
+              "Practical considerations for scaling token-heavy AI post-training."
+            ],
+            "highlights": [
+              "Alex Shaw is the cofounder of Manifest, the company behind Harbor.",
+              "Featured insights include a live walkthrough of a math task in Harbor Hub."
+            ]
+          },
+          "es": {
+            "title": "Cómo Harbor se convirtió en el estándar para evaluaciones de agentes de IA",
+            "summary": "Alex Shaw, cofundador de Manifest, analiza cómo Harbor se consolidó como estándar para evaluar agentes de IA. El episodio detalla el funcionamiento interno de las tareas, desde los entornos aislados hasta los verificadores.",
+            "why_it_matters": "A medida que los agentes autónomos asumen tareas complejas, contar con marcos de evaluación estandarizados es vital para medir su rendimiento con precisión.",
+            "extended_analysis": "El análisis explora la transición técnica desde simples llamadas de modelos hasta la ejecución de equipos virtuales enteros para pruebas de rendimiento.\n\nSe abordan aspectos operativos como la gestión de cientos de pruebas aisladas en paralelo y los desafíos económicos del consumo masivo de tokens.\n\nTambién se examinan los recientes hitos de crecimiento de Manifest y la apertura de Harbor Hub a la comunidad.",
+            "context": "El desarrollo de infraestructuras de evaluación robustas responde a la necesidad de analizar de forma segura y replicable las capacidades de los sistemas de IA avanzados.",
+            "key_takeaways": [
+              "El funcionamiento práctico de las tareas y verificación en Harbor.",
+              "La ejecución concurrente de múltiples pruebas aisladas.",
+              "La gestión de recursos y costos en flujos de trabajo avanzados."
+            ],
+            "highlights": [
+              "Alex Shaw representa a Manifest, la empresa creadora de Harbor.",
+              "El episodio presenta un recorrido en vivo por una tarea matemática en Harbor Hub."
+            ]
+          },
+          "zh-CN": {
+            "title": "Harbor 如何成为 AI 智能体评估的标准工具",
+            "summary": "Manifest 联合创始人 Alex Shaw 做客播客，探讨 Harbor 如何发展成为 AI 智能体评估的重要标准。节目详细介绍了 Harbor 任务的运作机制，从沙箱环境到验证器的设计细节。",
+            "why_it_matters": "随着自主 AI 智能体被广泛应用于复杂工作流，建立可靠且标准化的评估框架对于衡量模型能力至关重要。",
+            "extended_analysis": "本期节目回顾了从简单的模型调用到在基准测试中运行完整虚拟计算机的技术演变过程。\n\n讨论涵盖了并行运行数百个隔离测试、处理基于模型的评估以及监控庞大 Token 消耗量等实际议题。\n\n同时，节目还提及了 Manifest 的最新发展动态以及向公众开放 Harbor Hub 的相关背景。",
+            "context": "在学术界和前沿实验室加速探索自主智能体的背景下，评估工具的标准化已成为行业发展的核心议题之一。",
+            "key_takeaways": [
+              "Harbor 任务从沙箱到验证器的核心构成。",
+              "如何高效执行大规模并行隔离测试。",
+              "大规模训练与评估中的资源调配考量。"
+            ],
+            "highlights": [
+              "Alex Shaw 是 Harbor 背后的公司 Manifest 的联合创始人。",
+              "节目中包含对 Harbor Hub 中数学任务的实时演示。"
+            ]
+          },
+          "de": {
+            "title": "Wie Harbor zum Standard für KI-Agenten-Evaluierungen wurde",
+            "summary": "Alex Shaw von Manifest spricht darüber, wie sich Harbor als Standardwerkzeug für die Evaluierung von KI-Agenten etabliert hat. Die Episode beleuchtet die Funktionsweise von Tasks, Sandboxes und Verifizierern.",
+            "why_it_matters": "Verlässliche Evaluierungsmethoden sind entscheidend, da akademische und industrielle Labore zunehmend komplexe autonome KI-Agenten einsetzen.",
+            "extended_analysis": "Das Gespräch beleuchtet den technischen Wandel von einfachen Modellaufrufen hin zur Ausführung ganzer virtueller Computer für Benchmarks.\n\nBehandelt werden unter anderem die parallele Ausführung hunderter isolierter Testläufe, modellbasierte Bewertungen und die damit verbundenen Token-Kosten.\n\nZudem werden jüngste Meilensteine von Manifest und die Öffnung des Harbor Hub für die Community besprochen.",
+            "context": "Die zunehmende Verbreitung autonomer Agenten erfordert robuste und standardisierte Evaluierungsinfrastrukturen in der KI-Forschung und -Entwicklung.",
+            "key_takeaways": [
+              "Der Aufbau von Harbor-Tasks mittels Sandbox und Verifizierer.",
+              "Methoden zur parallelen Durchführung isolierter Testläufe.",
+              "Praktische Einblicke in ressourcenintensive KI-Evaluierungen."
+            ],
+            "highlights": [
+              "Alex Shaw ist Mitgründer von Manifest, dem Unternehmen hinter Harbor.",
+              "Die Episode bietet einen Einblick in einen mathematischen Task im Harbor Hub."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 0,
+        "editor_pick_reason": ""
+      }
     },
     "0423e5f755ec7a10d7bfad8be5a0c6c96f195f7272636f3227fab0c5eab04ebe": {
       "fingerprint": "fe15ea857a5f815b7057f887d18d02b654dc49e440c941329f5ac042e026d85a",
@@ -19798,7 +19887,96 @@
     },
     "3f081abd4fe9ba61d27e0eec30211ace6c01dfe9a2d540f4cc08504b198cbf53": {
       "fingerprint": "eaacbd84631e2540be34283ccb2e697f7a2a03a1f7ec7a7597b221a8b4c1556f",
-      "retry_after": "2026-12-22T07:28:36.771176+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "AI:AM - Le frontiere degli agenti, Astra 6.3 e le tutele per l'IA",
+            "summary": "In questo episodio di AI in the AM, esploriamo le capacità emergenti e il \"gusto\" di Astra 6.3, le recenti mosse di pubbliche relazioni di Anthropic e i consigli pratici del pioniere degli agenti personali Daniel Miessler.",
+            "why_it_matters": "Comprendere le ultime novità sugli agenti autonomi e sulle strategie aziendali aiuta a decifrare la direzione tecnologica ed economica del settore.",
+            "extended_analysis": "Il panorama dell'intelligenza artificiale continua a evolversi rapidamente, sollevando interrogativi cruciali sulla governance e sulle capacità dei nuovi sistemi. In questo episodio, l'attenzione si concentra sulle recenti evoluzioni di Astra 6.3 e sulle prospettive condivise da esperti del settore come Daniel Miessler.\n\nLe discussioni spaziano dalle strategie di comunicazione di Anthropic alle riflessioni normative, offrendo uno sguardo d'insieme sulle sfide attuali e future che definiscono l'ecosistema dell'IA.",
+            "context": "Il podcast The Cognitive Revolution analizza regolarmente gli sviluppi più rilevanti nel campo dell'intelligenza artificiale, esaminandone l'impatto tecnico e sociale attraverso il confronto con esperti e leader del settore.",
+            "key_takeaways": [
+              "Analisi delle capacità emergenti e del \"gusto\" di Astra 6.3.",
+              "Consigli pratici dal ricercatore di sicurezza Daniel Miessler sugli agenti personali.",
+              "Panoramica sulle recenti iniziative di comunicazione di Anthropic."
+            ],
+            "highlights": [
+              "Intervento del ricercatore di sicurezza e pioniere degli agenti personali Daniel Miessler.",
+              "Discussione con il CEO di Warp."
+            ]
+          },
+          "en": {
+            "title": "AI:AM: Agent Frontiers, Astra 6.3's Taste, and AI Governance",
+            "summary": "This episode of AI in the AM explores Astra 6.3's surprising emergent capabilities and \"taste,\" Anthropic's PR tour, and practical tips from security researcher and personal agent pioneer Daniel Miessler.",
+            "why_it_matters": "Keeping track of agent frontiers and industry strategies provides essential insight into where the artificial intelligence ecosystem is heading next.",
+            "extended_analysis": "The fast-paced evolution of artificial intelligence brings new capabilities and structural questions to the forefront. This episode covers key developments including Astra 6.3 and strategic insights shared by security researcher Daniel Miessler.\n\nListeners also get perspective on Anthropic's public relations efforts and a conversation with the CEO of Warp, touching on broader industry dynamics and regulatory concepts.",
+            "context": "The Cognitive Revolution podcast explores the frontier of artificial intelligence, breaking down technical breakthroughs, industry positioning, and the societal implications of emerging technologies.",
+            "key_takeaways": [
+              "Examination of Astra 6.3's emergent capabilities and taste.",
+              "Actionable insights on personal agents from Daniel Miessler.",
+              "Overview of Anthropic's PR strategies and industry leadership perspectives."
+            ],
+            "highlights": [
+              "Insights from security researcher and personal agent pioneer Daniel Miessler.",
+              "Discussion featuring the CEO of Warp."
+            ]
+          },
+          "es": {
+            "title": "AI:AM: Fronteras de agentes, el gusto de Astra 6.3 y relaciones públicas",
+            "summary": "Este episodio de AI in the AM analiza las capacidades emergentes y el \"gusto\" de Astra 6.3, la gira de relaciones públicas de Anthropic y los consejos del investigador Daniel Miessler.",
+            "why_it_matters": "Comprender los avances en agentes inteligentes y las dinámicas del sector permite anticipar los próximos cambios tecnológicos y regulatorios.",
+            "extended_analysis": "El desarrollo de la inteligencia artificial avanza con rapidez, generando nuevos debates sobre las capacidades de los sistemas actuales y la gobernanza del sector. Este episodio aborda las novedades en torno a Astra 6.3 y las perspectivas compartidas por expertos como Daniel Miessler.\n\nAdemás, se examinan las iniciativas comunicativas de Anthropic y se discuten temas clave con el director ejecutivo de Warp.",
+            "context": "El podcast The Cognitive Revolution analiza los cambios más significativos en la inteligencia artificial, conectando las innovaciones técnicas con su impacto en la industria.",
+            "key_takeaways": [
+              "Exploración de las capacidades emergentes de Astra 6.3.",
+              "Consejos prácticos sobre agentes personales de la mano de Daniel Miessler.",
+              "Revisión de la estrategia de relaciones públicas de Anthropic."
+            ],
+            "highlights": [
+              "Participación del investigador de seguridad Daniel Miessler.",
+              "Entrevista y perspectiva del CEO de Warp."
+            ]
+          },
+          "zh-CN": {
+            "title": "AI:AM：智能体前沿、Astra 6.3 的独到品味与行业动态",
+            "summary": "本期 AI in the AM 探讨了 Astra 6.3 令人惊讶的涌现能力与“品味”、Anthropic 的公关活动，以及安全研究员 Daniel Miessler 带来的实用建议。",
+            "why_it_matters": "了解智能体的前沿进展与行业动向，有助于把握人工智能生态系统未来的发展方向。",
+            "extended_analysis": "人工智能领域的快速演进不断带来新的技术突破与监管思考。本期节目重点关注 Astra 6.3 的最新动态，并分享了安全研究员 Daniel Miessler 关于个人智能体的专业见解。\n\n此外，节目还涉及 Anthropic 的公关策略以及与 Warp 首席执行官的对话，全面剖析了当前的技术与市场环境。",
+            "context": "《The Cognitive Revolution》播客持续关注人工智能的最前沿发展，通过深度讨论剖析技术创新及其对行业和社会的影响。",
+            "key_takeaways": [
+              "分析 Astra 6.3 的涌现能力与“品味”。",
+              "获取安全研究员 Daniel Miessler 关于个人智能体的实用见解。",
+              "了解 Anthropic 的公关动作与行业动态。"
+            ],
+            "highlights": [
+              "安全研究员兼个人智能体先驱 Daniel Miessler 的分享。",
+              "与 Warp 首席执行官的对话交流。"
+            ]
+          },
+          "de": {
+            "title": "AI:AM: Agenten-Grenzlinien, Astra 6.3 und Branchen-Einblicke",
+            "summary": "Diese Episode von AI in the AM beleuchtet die überraschenden Fähigkeiten von Astra 6.3, Anthropics PR-Aktivitäten und nützliche Tipps von Sicherheitsforscher Daniel Miessler.",
+            "why_it_matters": "Die Verfolgung von Agenten-Innovationen und Branchenstrategien liefert wesentliche Einblicke in die zukünftige Entwicklung der Künstlichen Intelligenz.",
+            "extended_analysis": "Die rasante Entwicklung der Künstlichen Intelligenz wirft kontinuierlich neue Fragen zu Systemfähigkeiten und Regulierung auf. Diese Ausgabe widmet sich den Neuerungen rund um Astra 6.3 sowie den Perspektiven von Experten wie Daniel Miessler.\n\nZudem werden Anthropics Kommunikationsstrategien und Einblicke im Gespräch mit dem CEO von Warp thematisiert, um ein umfassendes Bild der aktuellen Technologielandschaft zu zeichnen.",
+            "context": "Der Podcast The Cognitive Revolution untersucht regelmäßig die wegweisenden Entwicklungen im Bereich der Künstlichen Intelligenz und beleuchtet deren technologische und wirtschaftliche Implikationen.",
+            "key_takeaways": [
+              "Untersuchung der emergenten Fähigkeiten und des „Geschmacks“ von Astra 6.3.",
+              "Praktische Ratschläge zum Thema persönliche Agenten von Daniel Miessler.",
+              "Überblick über Anthropic-PR und Branchenperspektiven."
+            ],
+            "highlights": [
+              "Beiträge des Sicherheitsforschers und Agenten-Pioniers Daniel Miessler.",
+              "Diskussion mit dem CEO von Warp."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 45,
+        "editor_pick_reason": ""
+      }
     },
     "bf2ba4383ffb375e21ac806cae47a74abf6853b7212a93b9bcce6eda2107f28e": {
       "fingerprint": "3435246caf1d7693441213c1d7f13d298190aca1d7fd52f6102d37946f13f820",
@@ -20001,11 +20179,15 @@
     "5fe21d2b4ecab0b0d155093a6e6ab840418403ca7f39e16ef22c0a3ac253e717": {
       "fingerprint": "784330e6ebdc29270ba8822c24eb5254884821ea2aa3c43e8f72251e3ff06aec",
       "retry_after": "2026-12-21T04:52:33.961756+00:00"
+    },
+    "ae4bb1285386c3e1574556c907309efdf65dd43126919c8d44f515a7d386356e": {
+      "fingerprint": "67a52b22e515fdb6ba130e7304ed2ade2f597b9e91f71aaeddf52556ab7585ea",
+      "retry_after": "2026-12-22T13:59:22.513358+00:00"
     }
   },
   "daily": {
     "date": "2026-12-22",
-    "count": 2,
+    "count": 5,
     "picks": 1
   }
 }
