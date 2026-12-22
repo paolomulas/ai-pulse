@@ -18156,97 +18156,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "adeb72eaa87d624d49b3d8b98cd291ac7ff5fc9002bcde8e2a0e3c909c6a9b14",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "LibreChat: la piattaforma AI open source e self-hosted",
-            "summary": "LibreChat offre un accesso unificato a modelli avanzati come OpenAI, Claude, Gemini, DeepSeek e modelli locali attraverso una piattaforma open-source e self-hosted. Il progetto integra funzionalità avanzate tra cui agenti, subagenti, interpretazione del codice e navigazione web.",
-            "why_it_matters": "Garantisce agli utenti e alle organizzazioni il controllo completo sui propri dati e l'accesso flessibile a una vasta gamma di modelli linguistici tramite un'unica interfaccia sicura e multiutente.",
-            "extended_analysis": "Nel panorama attuale dell'intelligenza artificiale, la gestione centralizzata di molteplici modelli commerciali e locali rappresenta una sfida complessa per sviluppatori e aziende. LibreChat risponde a questa esigenza offrendo una piattaforma self-hosted basata su TypeScript che aggrega servizi come OpenAI, Anthropic Claude, Google Gemini e DeepSeek.\n\nIl progetto si distingue per la presenza di strumenti sofisticati come agenti, subagenti, supporto MCP, Artifacts e capacità di interpretazione del codice e ricerca web. Tali caratteristiche ampliano l'interazione oltre la semplice chat testuale, abilitando flussi di lavoro multimediali e vocali avanzati in un ambiente sicuro e multiutente.",
-            "context": "La crescente diffusione di modelli linguistici eterogenei spinge verso soluzioni di orchestrazione indipendenti, che riducono la dipendenza da un singolo fornitore e garantiscono la privacy dei dati tramite il deployment autonomo.",
-            "key_takeaways": [
-              "Piattaforma open source e self-hosted per la gestione unificata di molteplici modelli AI.",
-              "Supporto per OpenAI, Claude, Gemini, DeepSeek e modelli locali con accesso multiutente sicuro.",
-              "Inclusione di funzionalità avanzate come agenti, subagenti, interprete di codice e ricerca web."
-            ],
-            "highlights": [
-              "Sviluppato in TypeScript con oltre 48.000 stelle su GitHub.",
-              "Offre funzionalità multimediali, generazione di immagini, voce e gestione della memoria."
-            ]
-          },
-          "en": {
-            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
-            "summary": "LibreChat provides unified access to OpenAI, Claude, Gemini, DeepSeek, and local models through a secure, self-hosted open-source platform. The system features advanced capabilities including agents, subagents, code interpretation, and web search.",
-            "why_it_matters": "It grants users and organizations complete control over their data while offering flexible, centralized access to a broad ecosystem of commercial and local language models.",
-            "extended_analysis": "As the artificial intelligence landscape diversifies with numerous proprietary and open models, developers and teams require flexible orchestration tools. LibreChat addresses this by delivering a TypeScript-based, self-hosted platform that consolidates major AI providers into a single interface.\n\nThe project incorporates sophisticated features such as multi-agent architectures, Model Context Protocol (MCP) support, Artifacts, code execution, and web search. These additions transform the platform from a basic chat interface into a comprehensive workspace supporting multimodal interactions, voice, and image generation within a secure multi-user environment.",
-            "context": "The proliferation of distinct AI models drives demand for independent, self-hosted interfaces that safeguard user privacy and prevent vendor lock-in.",
-            "key_takeaways": [
-              "Open-source and self-hosted AI platform for unified model access.",
-              "Integrates major providers like OpenAI, Anthropic, Google, and DeepSeek alongside local models.",
-              "Equipped with advanced tools including agents, subagents, code interpreter, and web search."
-            ],
-            "highlights": [
-              "TypeScript repository with over 48,000 GitHub stars.",
-              "Supports secure multi-user access, memory, projects, and voice/image generation."
-            ]
-          },
-          "es": {
-            "title": "LibreChat: La plataforma de IA de código abierto y autohospedada",
-            "summary": "LibreChat ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales a través de una plataforma autohospedada de código abierto. Incluye herramientas avanzadas como agentes, subagentes, intérprete de código y búsqueda web.",
-            "why_it_matters": "Permite a los usuarios y organizaciones mantener un control total sobre sus datos al tiempo que centraliza el acceso a múltiples modelos lingüísticos en un entorno seguro.",
-            "extended_analysis": "Ante la amplia variedad de modelos de inteligencia artificial disponibles en la actualidad, la necesidad de contar con interfaces de gestión flexibles es cada vez mayor. LibreChat responde a este desafío con una solución basada en TypeScript que unifica servicios comerciales y locales.\n\nEl proyecto destaca por su soporte para agentes, subagentes, Artifacts, búsqueda web e interpretación de código. Estas capacidades permiten a los equipos ejecutar flujos de trabajo complejos y multimedia, incluyendo generación de voz e imagen, manteniendo la seguridad en accesos multiusuario.",
-            "context": "El crecimiento de los modelos de lenguaje heterogéneos fomenta el uso de plataformas independientes que eviten la dependencia de un único proveedor y protejan la privacidad.",
-            "key_takeaways": [
-              "Plataforma de código abierto y autohospedada para la gestión unificada de IA.",
-              "Compatible con OpenAI, Claude, Gemini, DeepSeek y modelos locales.",
-              "Integra funciones avanzadas como agentes, subagentes y herramientas de desarrollo."
-            ],
-            "highlights": [
-              "Desarrollado en TypeScript con más de 48.000 estrellas en GitHub.",
-              "Ofrece soporte para acceso multiusuario seguro, memoria y generación de imágenes y voz."
-            ]
-          },
-          "zh-CN": {
-            "title": "LibreChat：开源且支持自托管的AI平台",
-            "summary": "LibreChat是一个开源且支持自托管的AI平台，可统一访问OpenAI、Claude、Gemini、DeepSeek及本地模型。系统集成了智能体、子智能体、代码解释器和网页搜索等高级功能。",
-            "why_it_matters": "它赋予了用户和组织对数据的完全控制权，并通过单一的安全多用户界面灵活连接多种商业与本地语言模型。",
-            "extended_analysis": "随着人工智能生态系统中各种专属模型和开源模型的涌现，开发者和团队需要更加灵活的调度工具。LibreChat通过基于TypeScript的自托管架构，将主流AI服务整合至统一的平台中。\n\n该项目引入了多智能体架构、MCP支持、Artifacts、代码执行和网页搜索等复杂特性。这些功能将基础对话界面转变为支持多模态交互、语音及图像生成的综合工作环境，并确保了多用户环境下的安全性。",
-            "context": "不同AI模型的普及推动了对独立自托管界面的需求，这有助于保护用户隐私并避免对单一供应商的过度依赖。",
-            "key_takeaways": [
-              "用于统一访问模型的开源及自托管AI平台。",
-              "支持OpenAI、Claude、Gemini、DeepSeek及本地模型的多用户访问。",
-              "内置智能体、子智能体、代码解释器及网页搜索等高级工具。"
-            ],
-            "highlights": [
-              "使用TypeScript编写，在GitHub上拥有超过48,000枚星标。",
-              "支持安全的多用户访问、记忆功能、项目管理以及语音和图像生成。"
-            ]
-          },
-          "de": {
-            "title": "LibreChat: Die Open-Source- und Self-Hosted-KI-Plattform",
-            "summary": "LibreChat bietet einen vereinheitlichten Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle über eine selbst gehostete Open-Source-Plattform. Das System umfasst Agenten, Subagenten, Code-Interpreter und Websuche.",
-            "why_it_matters": "Es ermöglicht Nutzern und Organisationen die vollständige Kontrolle über ihre Daten und bündelt den Zugriff auf verschiedene kommerzielle und lokale Sprachmodelle in einer sicheren Umgebung.",
-            "extended_analysis": "Angesichts der Vielzahl unterschiedlicher kommerzieller und offener KI-Modelle steigt der Bedarf an flexiblen Orchestrierungswerkzeugen. LibreChat begegnet dieser Herausforderung mit einer auf TypeScript basierenden, selbst gehosteten Plattform zur zentralen Modellverwaltung.\n\nDas Projekt integriert fortgeschrittene Funktionen wie Agenten, Subagenten, MCP-Unterstützung, Artifacts, Code-Ausführung und Websuche. Dadurch verwandelt sich die Benutzeroberfläche von einem einfachen Chat in eine umfassende Arbeitsumgebung für multimodale Interaktionen, Sprache und Bildgenerierung bei gleichzeitig sicherem Mehrbenutzerbetrieb.",
-            "context": "Die Verbreitung heterogener KI-Modelle fördert den Einsatz unabhängiger, selbst gehosteter Schnittstellen, um den Datenschutz zu wahren und die Abhängigkeit von einzelnen Anbietern zu verringern.",
-            "key_takeaways": [
-              "Open-Source- und Self-Hosted-Plattform für den einheitlichen Zugriff auf KI-Modelle.",
-              "Unterstützt OpenAI, Claude, Gemini, DeepSeek sowie lokale Modelle mit sicherem Mehrbenutzerzugriff.",
-              "Integriert fortschrittliche Werkzeuge wie Agenten, Subagenten, Code-Interpreter und Websuche."
-            ],
-            "highlights": [
-              "Entwickelt in TypeScript mit über 48.000 Sternen auf GitHub.",
-              "Bietet Funktionen für Multimodalität, Sprach- und Bildgenerierung sowie Speicherverwaltung."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 75,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "6502f70f43f397d093104d5fdb9649f816528514b951ac2c756004b686ede7d6",
+      "retry_after": "2026-12-23T03:29:06.306512+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -19029,8 +18940,97 @@
       }
     },
     "8a70d410b1973fe64b96223828494f7c74e3b0857525f3f54fcfd3952a84b21b": {
-      "fingerprint": "34756343fa903f9a9713ec444b50ac016d959a659d5fc3663d256a72e5882653",
-      "retry_after": "2026-12-21T14:53:15.379721+00:00"
+      "fingerprint": "f0c4e35a6bf03fb854d23de675e4639984ffdb3274d235fef53e5ad369721bc1",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Colibri: un motore d'inferenza gerarchico per modelli MoE",
+            "summary": "Colibri è un nuovo motore d'inferenza scritto in C pensato per gestire modelli di intelligenza artificiale di tipo Mixture of Experts distribuendo i componenti su più livelli hardware. Sfrutta GPU, RAM e storage NVMe per far girare modelli complessi sull'hardware già posseduto.",
+            "why_it_matters": "Questo approccio gerarchico permette di eseguire modelli avanzati senza richiedere costose infrastrutture dedicate, distribuendo i carichi di lavoro tra le risorse di sistema disponibili.",
+            "extended_analysis": "Il progetto adotta un'architettura stratificata che posiziona gli esperti più attivi sulla GPU tramite CUDA o Vulkan, quelli intermedi nella RAM e quelli meno richiesti direttamente su disco NVMe. Scritto interamente in C, punta all'efficienza e alla compatibilità con hardware comune. Sarà importante osservare l'evoluzione delle prestazioni reali su configurazioni consumer.",
+            "context": "L'esecuzione locale di modelli di grandi dimensioni incontra spesso limiti fisici di memoria hardware. Soluzioni che ottimizzano la gestione dei livelli di memoria offrono nuove prospettive per l'adozione locale di architetture complesse.",
+            "key_takeaways": [
+              "Motore d'inferenza gerarchico per modelli Mixture of Experts.",
+              "Gestione stratificata tra GPU, RAM e NVMe.",
+              "Scritto in C per funzionare sull'hardware esistente."
+            ],
+            "highlights": [
+              "Supporta backend grafici come CUDA e Vulkan.",
+              "Gestisce esperti caldi sulla GPU e freddi su NVMe."
+            ]
+          },
+          "en": {
+            "title": "Colibri: A Hierarchical Inference Engine for Frontier MoE Models",
+            "summary": "Colibri is a new C-written inference engine designed for frontier Mixture of Experts models. It organizes components hierarchically, keeping hot experts on the GPU, warm ones in RAM, and cold ones streamed from NVMe storage.",
+            "why_it_matters": "By distributing model components across existing hardware tiers, it opens up possibilities for running advanced AI architectures locally without requiring expensive dedicated infrastructure.",
+            "extended_analysis": "The project utilizes a tiered layout using CUDA or Vulkan for GPU acceleration while streaming less active parameters from system RAM and NVMe drives. Written in C, it prioritizes low-level efficiency to operate on consumer-grade hardware. Future community testing will reveal how well streaming latency handles real-world inference workloads.",
+            "context": "Running large-scale AI models locally typically faces severe hardware bottlenecks, particularly around memory capacity. Software solutions bridging GPU, system memory, and storage help address these resource constraints.",
+            "key_takeaways": [
+              "Hierarchical inference engine tailored for MoE models.",
+              "Multi-tier storage strategy spanning GPU, RAM, and NVMe.",
+              "Written in C to run on standard user hardware."
+            ],
+            "highlights": [
+              "Utilizes CUDA and Vulkan for GPU acceleration.",
+              "Streams cold experts dynamically from NVMe storage."
+            ]
+          },
+          "es": {
+            "title": "Colibri: Un motor de inferencia jerárquico para modelos MoE",
+            "summary": "Colibri es un motor de inferencia escrito en C diseñado para modelos Mixture of Experts. Distribuye los componentes de forma jerárquica, situando los expertos activos en la GPU, los intermedios en la RAM y los fríos en discos NVMe.",
+            "why_it_matters": "Este diseño permite ejecutar arquitecturas avanzadas de IA utilizando el hardware que ya se posee, reduciendo la necesidad de costosas configuraciones de servidores dedicados.",
+            "extended_analysis": "El sistema organiza los datos en capas utilizando CUDA o Vulkan para aceleración gráfica, memoria RAM para datos intermedios y almacenamiento NVMe para los parámetros menos frecuentes. Escrito en C, busca maximizar la eficiencia en equipos locales. Será clave observar el rendimiento práctico en diversos escenarios.",
+            "context": "La ejecución local de modelos de gran tamaño suele verse limitada por la memoria disponible. Las estrategias de ingeniería que combinan diferentes niveles de almacenamiento buscan superar estas barreras físicas.",
+            "key_takeaways": [
+              "Motor de inferencia jerárquico para modelos MoE.",
+              "Distribución de datos entre GPU, RAM y NVMe.",
+              "Desarrollado en C para funcionar con hardware disponible."
+            ],
+            "highlights": [
+              "Soporta los backends gráficos CUDA y Vulkan.",
+              "Transmite expertos fríos directamente desde NVMe."
+            ]
+          },
+          "zh-CN": {
+            "title": "Colibri：面向前沿混合专家模型的层次化推理引擎",
+            "summary": "Colibri 是一个用 C 语言编写的新型推理引擎，专为前沿的 Mixture of Experts 模型设计。它采用层次化架构，将活跃的专家放在 GPU 上，较热的放在内存中，冷门的专家则从 NVMe 存储中流式传输。",
+            "why_it_matters": "通过在现有硬件层级之间分配模型组件，它让用户能够在普通硬件上运行复杂的大型模型，而无需昂贵的专用服务器集群。",
+            "extended_analysis": "该项目利用 CUDA 或 Vulkan 将高频参数保留在 GPU 上，同时将温热参数放在系统内存中，冷门参数通过 NVMe 动态读取。整个系统用 C 语言编写，旨在实现硬件的高效利用。未来需关注其在实际运行中的延迟和吞吐量表现。",
+            "context": "在本地运行超大规模 AI 模型时，内存容量不足往往是最大的硬件瓶颈。通过软件层优化内存和存储的分级调度，正成为解决硬件限制的重要方向。",
+            "key_takeaways": [
+              "针对 Mixture of Experts 模型的层次化推理引擎。",
+              "实现 GPU、内存与 NVMe 之间的分层存储管理。",
+              "使用 C 语言编写，适配现有硬件设备。"
+            ],
+            "highlights": [
+              "支持 CUDA 和 Vulkan 图形后端。",
+              "可从 NVMe 动态流式传输冷门专家参数。"
+            ]
+          },
+          "de": {
+            "title": "Colibri: Ein hierarchischer Inferenz-Engine für MoE-Modelle",
+            "summary": "Colibri ist eine in C geschriebene Inferenz-Engine für Mixture-of-Experts-Modelle, die Komponenten hierarchisch organisiert. Aktive Experten laufen auf der GPU, wärmere im RAM und kalte werden von NVMe-Speichern gestreamt.",
+            "why_it_matters": "Dieser Ansatz ermöglicht den Betrieb fortschrittlicher KI-Architekturen auf bereits vorhandener Hardware, ohne dass teure dedizierte Serverinfrastrukturen erforderlich sind.",
+            "extended_analysis": "Das System nutzt CUDA oder Vulkan für GPU-Beschleunigung, während weniger genutzte Parameter im System-RAM oder auf NVMe-Laufwerken vorgehalten werden. Die Implementierung in C zielt auf maximale Effizienz ab. Es bleibt abzuwarten, wie sich das Streaming in der Praxis auf die Inferenzgeschwindigkeit auswirkt.",
+            "context": "Lokale Ausführungen großer KI-Modelle stoßen oft an physikalische Speicherbegrenzungen. Softwarelösungen, die GPU, Arbeitsspeicher und Massenspeicher intelligent verschalten, eröffnen neue Wege für lokale Bereitstellungen.",
+            "key_takeaways": [
+              "Hierarchische Inferenz-Engine für MoE-Modelle.",
+              "Mehrstufige Verwaltung über GPU, RAM und NVMe.",
+              "In C geschrieben für den Einsatz auf vorhandener Hardware."
+            ],
+            "highlights": [
+              "Unterstützt CUDA und Vulkan als GPU-Backends.",
+              "Streamt kalte Experten dynamisch von NVMe-Speichern."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     },
     "1b6229ca02e0650deb28e3cc1e5370d41312970991d2373cafce9f5ef7c6d809": {
       "fingerprint": "cf1a3fff537ca2b28b752a47d0548f07726aa860193ef2b06e39def3eb6d4d1d",
@@ -19608,7 +19608,7 @@
     },
     "2bd16db4d55b08098bf1b0f7dddf861f53bdf2b9e325c0167a054cb2d6dd1868": {
       "fingerprint": "b42932c4fbe3b6146c75d2f5d72a6ae9f3530b328a0c0b80a15c376ce29860f1",
-      "retry_after": "2026-12-20T05:34:21.197594+00:00"
+      "retry_after": "2026-12-23T03:28:55.225016+00:00"
     },
     "cc41896e390f7538be73fb875d06feacdefa868ab6af54b0287247282fd52a0d": {
       "fingerprint": "7c1e772000c0d6900410cebf41179f57f9d02deef8182bec1af8e5f850dc07d9",
@@ -20077,7 +20077,96 @@
     },
     "51686469a15d35b54e5d9e2ef4421bbd9eb81b21f2cf7aa098e062d8ab945f10": {
       "fingerprint": "40ce948b2e6d9f9df24de159040f5a28ab151a62362a88c8f9632d5b201ba7d8",
-      "retry_after": "2026-12-21T08:03:00.178936+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Le \"Dark Factories\" sono una bufala secondo il CEO di Atlassian Mike Cannon-Brookes",
+            "summary": "In questo episodio, il CEO di Atlassian Mike Cannon-Brookes discute l'evoluzione dello sviluppo software e dell'intelligenza artificiale. Si analizzano temi cruciali come la gestione del contesto, l'uso degli agenti e i dati di DX basati su oltre 340.000 ingegneri.",
+            "why_it_matters": "Comprendere come Atlassian affronta l'integrazione dell'IA nel ciclo di vita dello sviluppo offre una prospettiva chiave sulle sfide reali della collaborazione aziendale e degli strumenti per sviluppatori.",
+            "extended_analysis": "Il podcast esplora il percorso di Atlassian dai 300 milioni di dollari di fatturato all'IPO fino ai 7 miliardi di ARR attuali, esaminando come la collaborazione e il contesto rimangano il problema centrale. Vengono presentati concetti come lo Story Factory, il Teamwork Graph e l'utilizzo di strumenti di IA come Claude Code, Codex e Cursor.\n\nVengono inoltre discussi dati empirici provenienti da oltre 500 organizzazioni e 340.000 ingegneri, evidenziando metriche come la quota di codice unito generato dall'IA e approcci pratici per evitare il cosiddetto 'AI slop'. L'analisi offre uno sguardo approfondito su come le aziende tecnologiche cercano di bilanciare automazione e revisione umana.",
+            "context": "L'episodio si inserisce nel dibattito in corso sull'adozione dell'intelligenza artificiale nello sviluppo software, affrontando il divario tra le promesse di automazione totale e le reali esigenze di contesto e coordinamento dei team.",
+            "key_takeaways": [
+              "Il problema fondamentale della collaborazione e del contesto rimane invariato anche con l'introduzione degli agenti IA.",
+              "Analisi dei dati DX su oltre 340.000 ingegneri riguardo all'adozione e alla permanenza del codice generato dall'intelligenza artificiale.",
+              "Discussione sull'integrazione tra specifiche Jira, decisioni di team e strumenti di programmazione assistita come Claude Code e Cursor."
+            ],
+            "highlights": [
+              "Intervista al CEO di Atlassian Mike Cannon-Brookes.",
+              "Approfondimento sul Teamwork Graph e sul funzionamento interno di Story Factory."
+            ]
+          },
+          "en": {
+            "title": "Dark Factories Are Total Bullshit with Atlassian CEO Mike Cannon-Brookes",
+            "summary": "Atlassian CEO Mike Cannon-Brookes joins Latent Space to discuss why 'dark factories' are a myth. The episode explores how Atlassian scales from its 2015 IPO to $7B ARR, tackling team context, AI agents, and developer experience data.",
+            "why_it_matters": "Examining how a major software giant integrates AI agents and manages developer tools provides essential insights into the future of enterprise software engineering and team collaboration.",
+            "extended_analysis": "This episode covers Atlassian's growth from a $300M revenue company at its 2015 IPO to $7B ARR, focusing on the persistent challenge of giving teams context for their work. Hosts and guests explore Story Factory, Teamwork Graph, and how Jira connects specifications to AI tools like Claude Code, Codex, and Cursor.\n\nThe discussion also incorporates DX data from over 340,000 engineers across 500+ organizations, examining metrics such as AI's share of merged code. Listeners can expect insights on avoiding AI slop, managing human review, and practical applications of internal tools like Dia.",
+            "context": "As the software industry grapples with sweeping AI adoption, leaders are reevaluating how engineering workflows, code review, and developer productivity metrics evolve alongside autonomous coding agents.",
+            "key_takeaways": [
+              "Context and team collaboration remain the core challenges in software development, even with advanced AI agents.",
+              "Insights from DX data covering over 340,000 engineers on the adoption and retention of AI-generated code.",
+              "Practical look at how Jira connects decisions to modern coding assistants like Claude Code and Cursor."
+            ],
+            "highlights": [
+              "Featuring Atlassian CEO Mike Cannon-Brookes discussing the state of developer tooling.",
+              "Exploration of Story Factory, Teamwork Graph, and internal AI experiments."
+            ]
+          },
+          "es": {
+            "title": "Las 'Dark Factories' son una farsa con el CEO de Atlassian Mike Cannon-Brookes",
+            "summary": "El CEO de Atlassian, Mike Cannon-Brookes, analiza en este episodio por qué las llamadas 'dark factories' son una gran mentira. Se examina el crecimiento de la empresa, el uso de agentes de IA y los datos de DX sobre el desarrollo de software.",
+            "why_it_matters": "Analizar cómo Atlassian aborda la integración de la inteligencia artificial y la gestión del contexto ofrece una visión realista sobre el futuro de las herramientas de desarrollo y la colaboración en equipo.",
+            "extended_analysis": "El episodio repasa la evolución de Atlassian desde su salida a bolsa en 2015 con 300 millones de ingresos hasta los 7 mil millones de ARR actuales. Se debate cómo resolver el problema central de proporcionar contexto a los equipos, integrando herramientas como Jira con asistentes de código basados en IA como Claude Code, Codex y Cursor.\n\nAdemás, se analizan datos de DX procedentes de más de 340.000 ingenieros en más de 500 organizaciones, evaluando el porcentaje de código fusionado generado por IA y qué cambios pueden prescindir de la revisión humana de forma segura.",
+            "context": "El debate surge en un momento de gran expectación sobre la automatización total de la programación, contrastando las expectativas comerciales con los datos reales sobre productividad y flujos de trabajo de los desarrolladores.",
+            "key_takeaways": [
+              "El contexto y la colaboración de los equipos siguen siendo el principal desafío técnico, incluso con agentes inteligentes.",
+              "Revisión de datos de DX basados en más de 340.000 ingenieros sobre el uso de código generado por IA.",
+              "Explicación de cómo herramientas como Teamwork Graph y Story Factory conectan las decisiones de los equipos."
+            ],
+            "highlights": [
+              "Entrevista principal a Mike Cannon-Brookes, CEO de Atlassian.",
+              "Análisis de la adopción del código generado por IA en el ecosistema de desarrollo."
+            ]
+          },
+          "zh-CN": {
+            "title": "Atlassian CEO 麦克·坎农-布鲁克斯谈“黑暗工厂”与AI软件工程",
+            "summary": "Atlassian 首席执行官迈克·坎农-布鲁克斯做客播客，探讨为什么“黑暗工厂”纯属无稽之谈。本期节目深入讨论了团队协作上下文、AI代理的应用以及开发者体验数据。",
+            "why_it_matters": "了解大型软件企业如何将AI代理融入开发流程并解决上下文管理问题，对于把握未来工程工具的发展方向具有重要参考价值。",
+            "extended_analysis": "节目回顾了 Atlassian 从 2015 年 IPO 时期的 3亿美元收入发展到如今 70 亿美元 ARR 的历程，核心问题依然是如何为团队协作提供关键上下文。讨论涵盖了 Story Factory、Teamwork Graph 以及 Jira 如何将需求规范与 Claude Code、Codex 和 Cursor 等 AI 编程工具相连接。\n\n此外，节目还分享了来自 500 多家组织、超过 34万名工程师的 DX 数据，探讨了合并代码中 AI 生成代码的占比及其留存情况，并反思了如何避免低质量的 AI 代码泛滥。",
+            "context": "随着软件行业全面推进AI工具集成，业界正在审视全自动编程的实际表现与团队协作、代码审查之间的平衡关系。",
+            "key_takeaways": [
+              "无论AI代理如何发展，为团队提供正确的上下文依然是软件工程的核心挑战。",
+              "基于 34 万多名工程师的 DX 数据，分析了 AI 生成代码的实际采用率与留存率。",
+              "探讨了 Jira 如何通过 Teamwork Graph 将任务与现代 AI 编码助手连接起来。"
+            ],
+            "highlights": [
+              "特邀 Atlassian CEO 迈克·坎农-布鲁克斯分享行业见解。",
+              "深入解析 Story Factory 与内部工具的实际应用。"
+            ]
+          },
+          "de": {
+            "title": "Atlassian-CEO Mike Cannon-Brookes über den Mythos der 'Dark Factories'",
+            "summary": "Atlassian-CEO Mike Cannon-Brookes diskutiert in dieser Episode, warum vollautomatische 'Dark Factories' Unsinn sind. Es geht um Teamkontext, KI-Agenten und aktuelle Entwicklerdaten von über 340.000 Ingenieuren.",
+            "why_it_matters": "Die Einblicke in Atlassians Umgang mit KI-Agenten und Entwickler-Tools zeigen, wie große Softwareunternehmen die Herausforderungen von Teamkoordination und Automatisierung bewältigen.",
+            "extended_analysis": "Die Episode beleuchtet Atlassians Weg vom Börsengang 2015 bis zu einem ARR von 7 Milliarden US-Dollar und widmet sich der zentralen Frage, wie Teams den nötigen Kontext für ihre wichtigste Arbeit erhalten. Vorgestellt werden unter anderem Story Factory, Teamwork Graph und die Verknüpfung von Jira-Spezifikationen mit KI-Programmierassistenten wie Claude Code, Codex und Cursor.\n\nZudem werden DX-Daten von über 340.000 Ingenieuren in mehr als 500 Organisationen ausgewertet. Dabei wird beleuchtet, wie hoch der Anteil von KI-generiertem Code an zusammengeführten Commits ist und welche Best Practices beim Einsatz von Automatisierung gelten.",
+            "context": "Vor dem Hintergrund einer rasanten KI-Integration in die Softwareentwicklung beleuchtet das Gespräch die Kluft zwischen Automatisierungsversprechen und den alltäglichen Realitäten der kollaborativen Teamarbeit.",
+            "key_takeaways": [
+              "Kontext und Teamzusammenarbeit bleiben auch im Zeitalter von KI-Agenten die zentralen Herausforderungen.",
+              "Auswertung von DX-Daten von über 340.000 Ingenieuren zur Akzeptanz von KI-Code.",
+              "Praktische Einblicke in die Verknüpfung von Jira-Aufgaben mit modernen KI-Entwicklungstools."
+            ],
+            "highlights": [
+              "Gastauftritt von Atlassian-CEO Mike Cannon-Brookes.",
+              "Detaillierte Einblicke in Teamwork Graph und interne Entwickler-Tooling-Strategien."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 25,
+        "editor_pick_reason": ""
+      }
     },
     "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8": {
       "fingerprint": "9fa340d3ec4fc06064ac23bfa65676a8c47df1bd0fc71a68a6e37697bdd2f35f",
@@ -20102,7 +20191,7 @@
   },
   "daily": {
     "date": "2026-12-22",
-    "count": 6,
+    "count": 8,
     "picks": 1
   }
 }
