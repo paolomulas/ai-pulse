@@ -18156,8 +18156,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "6502f70f43f397d093104d5fdb9649f816528514b951ac2c756004b686ede7d6",
-      "retry_after": "2026-12-23T03:29:06.306512+00:00"
+      "fingerprint": "8c43146553b16df1f26139539290134fd378a300eeb219c676101cd52fd48fad",
+      "retry_after": "2026-12-23T07:47:04.714296+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18658,7 +18658,7 @@
     },
     "b79e12ae96f93647a6cf1142254dee2dde0bb44005c708b7f63c272e540a2c6f": {
       "fingerprint": "566c88718bc204f98928452005812effd2e95610fc86a1dd87c246d15dd9b1d2",
-      "retry_after": "2026-12-22T21:57:07.492675+00:00"
+      "retry_after": "2026-12-23T07:47:04.457858+00:00"
     },
     "f8cad1ec7781743136944037ff655a1ff3dd4a96b0b0e021f3cc4a6bf3ca3447": {
       "fingerprint": "f80585d30a2e1028bfcb743f33617988fa8ff1378ffea3bc64e0e170b5ba0add",
@@ -19890,97 +19890,8 @@
       }
     },
     "bf2ba4383ffb375e21ac806cae47a74abf6853b7212a93b9bcce6eda2107f28e": {
-      "fingerprint": "3435246caf1d7693441213c1d7f13d298190aca1d7fd52f6102d37946f13f820",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "OpenAI lancia Skydive: ChatGPT vede e usa il Mac in tempo reale",
-            "summary": "OpenAI ha presentato Skydive, una nuova interfaccia desktop per macOS che consente a ChatGPT di interagire direttamente con il computer tramite istruzioni scritte o vocali, operando a una velocità superiore rispetto alle precedenti funzioni.",
-            "why_it_matters": "Skydive trasforma la collaborazione uomo-computer permettendo a ChatGPT di vedere lo schermo, cliccare e digitare in tempo reale, consentendo agli utenti di guidare le attività semplicemente parlando.",
-            "extended_analysis": "Annunciato da OpenAI, Skydive sfrutta i progressi della famiglia di modelli GPT-6 per offrire maggiore velocità e precisione nell'uso del computer. Gli utenti possono interagire tramite voce o testo, mentre lo strumento sovrappone elementi grafici e annotazioni per mostrare le azioni compiute sullo schermo.\n\nAl momento del lancio, la funzione è disponibile tramite l'app desktop di ChatGPT per macOS per gli utenti Pro al di fuori di SEE, Regno Unito e Svizzera, e per gli utenti Business Premium globali, con piani di espansione futura per altre aree geografiche e sistemi operativi.",
-            "context": "Il rilascio si inserisce nello sviluppo continuo delle interfacce basate sull'intelligenza artificiale per l'automazione dei flussi di lavoro desktop, sfruttando i recenti progressi nei modelli di linguaggio e multimodalità.",
-            "key_takeaways": [
-              "Skydive permette a ChatGPT di vedere lo schermo e utilizzare il Mac in tempo reale.",
-              "Supporta interazioni vocali e testuali con risposte visive e annotazioni sullo schermo.",
-              "È disponibile per utenti macOS Pro (in alcune regioni) e Business Premium."
-            ],
-            "highlights": [
-              "Operativo tramite l'app desktop di ChatGPT per macOS.",
-              "Basato sui progressi della famiglia di modelli GPT-6."
-            ]
-          },
-          "en": {
-            "title": "Introducing Skydive: ChatGPT Can Now See and Use Your Mac",
-            "summary": "OpenAI has introduced Skydive, a new desktop interface for macOS that allows ChatGPT to view and interact with your Mac in real time through text or voice instructions.",
-            "why_it_matters": "Skydive changes how we interact with software by enabling ChatGPT to execute computer tasks rapidly, letting users guide workflows dynamically with natural voice and text commands.",
-            "extended_analysis": "Powered by advances in the GPT-6 model family regarding speed and computer-use precision, Skydive can click, type, and navigate desktop applications. It also provides visual feedback through on-screen overlays, drawings, and text annotations to assist the user.\n\nAt launch, Skydive is available in the ChatGPT macOS desktop app for Pro users outside the EEA, UK, and Switzerland, as well as worldwide Business Premium users, with expansions planned for other regions and Windows.",
-            "context": "This release reflects the broader industry trend of integrating AI directly into operating system interfaces to automate complex desktop workflows safely and efficiently.",
-            "key_takeaways": [
-              "Skydive lets ChatGPT view and operate your Mac in real time.",
-              "Users can collaborate using both voice and text interchangeably.",
-              "Available for macOS Pro users in select regions and global Business Premium users."
-            ],
-            "highlights": [
-              "Integrated directly into the ChatGPT desktop app for macOS.",
-              "Leverages GPT-6 model capabilities for enhanced speed and computer use."
-            ]
-          },
-          "es": {
-            "title": "Presentación de Skydive: ChatGPT ve y usa tu Mac en tiempo real",
-            "summary": "OpenAI ha presentado Skydive, una nueva interfaz de escritorio para macOS que permite a ChatGPT ver y usar tu ordenador en tiempo real mediante instrucciones escritas o de voz.",
-            "why_it_matters": "Skydive redefine la interacción con el software permitiendo que ChatGPT complete tareas complejas en pantalla mientras el usuario supervisa y guía el proceso de forma natural.",
-            "extended_analysis": "Basado en los avances de la familia de modelos GPT-6 en velocidad y precisión, Skydive puede hacer clic, escribir y navegar entre aplicaciones de escritorio. Además, utiliza elementos gráficos y anotaciones superpuestas para explicar sus acciones.\n\nEn su lanzamiento, está disponible en la app de escritorio de ChatGPT para macOS para usuarios Pro fuera del EEE, Reino Unido y Suiza, y para usuarios Business Premium de todo el mundo, con planes de expansión futura.",
-            "context": "El lanzamiento responde al desarrollo de herramientas de inteligencia artificial capaces de operar interfaces gráficas de usuario a alta velocidad para asistir en tareas cotidianas y profesionales.",
-            "key_takeaways": [
-              "Permite a ChatGPT interactuar visualmente y controlar el Mac.",
-              "Admite comandos de voz y texto con superposiciones gráficas en pantalla.",
-              "Disponible inicialmente para usuarios macOS Pro seleccionados y Business Premium."
-            ],
-            "highlights": [
-              "Accesible a través de la aplicación de escritorio de ChatGPT para macOS.",
-              "Diseñado con los avances de velocidad y precisión de GPT-6."
-            ]
-          },
-          "zh-CN": {
-            "title": "OpenAI发布Skydive：让ChatGPT实时查看并操作Mac",
-            "summary": "OpenAI推出了全新的桌面界面Skydive，支持macOS系统。通过文字或语音指令，ChatGPT可以实时查看并操作你的Mac电脑。",
-            "why_it_matters": "Skydive改变了人机交互方式，使ChatGPT能够快速执行电脑端任务，用户只需通过自然对话即可指导工作流程。",
-            "extended_analysis": "Skydive依托GPT-6模型家族在计算机使用方面的速度与准确性优势，能够点击、输入并浏览桌面应用程序。它还可以在屏幕上叠加图形和注释，协助用户完成各项操作。\n\n目前，该功能已在macOS版ChatGPT桌面端推出，面向欧洲经济区、英国和瑞士以外的Pro用户以及全球Business Premium用户开放，未来还将逐步扩展至其他地区和Windows平台。",
-            "context": "此项发布体现了人工智能在直接操控操作系统图形界面以实现桌面工作流自动化方面的最新进展。",
-            "key_takeaways": [
-              "Skydive让ChatGPT能够实时查看并操作Mac。",
-              "支持通过语音和文本进行无缝协作与交互。",
-              "面向特定地区的macOS Pro用户及全球Business Premium用户推出。"
-            ],
-            "highlights": [
-              "集成在ChatGPT的macOS桌面应用程序中。",
-              "基于GPT-6模型在计算机操作上的速度与准确性改进。"
-            ]
-          },
-          "de": {
-            "title": "Skydive vorgestellt: ChatGPT sieht und bedient deinen Mac",
-            "summary": "OpenAI hat Skydive vorgestellt, eine neue Desktop-Schnittstelle für macOS, mit der ChatGPT deinen Mac in Echtzeit über Sprach- oder Texteingaben sehen und steuern kann.",
-            "why_it_matters": "Skydive verändert die Software-Interaktion, indem es ChatGPT ermöglicht, Computeraufgaben rasch auszuführen und Anwender den Prozess durch natürliche Sprachbefehle steuern.",
-            "extended_analysis": "Möglich wird dies durch Fortschritte der GPT-6-Modellfamilie hinsichtlich Geschwindigkeit und Präzision bei der Computernutzung. Skydive kann klicken, tippen und durch Apps navigieren, während visuelle Overlays und Annotationen zusätzliche Orientierung bieten.\n\nZum Start ist Skydive in der ChatGPT-Desktop-App für macOS für Pro-Nutzer außerhalb des EWR, des UK und der Schweiz sowie für weltweite Business Premium-Nutzer verfügbar. Eine Ausweitung auf weitere Regionen und Windows ist geplant.",
-            "context": "Die Veröffentlichung reiht sich in den Trend ein, KI-Modelle direkt in Betriebssystemoberflächen zu integrieren, um die Produktivität und Automatisierung am Desktop zu steigern.",
-            "key_takeaways": [
-              "Skydive erlaubt ChatGPT die visuelle Erfassung und Steuerung des Macs.",
-              "Unterstützt nahtlose Übergänge zwischen Sprach- und Texteingaben.",
-              "Verfügbar für macOS Pro-Nutzer in ausgewählten Regionen und globale Business Premium-Nutzer."
-            ],
-            "highlights": [
-              "Direkt in die ChatGPT-Desktop-App für macOS integriert.",
-              "Nutzt die Geschwindigkeits- und Genauigkeitsvorteile von GPT-6."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 92,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "12db382ce65e36ac2e1946edaee7678564a74e0b3d05841947e27dc4efb41d9e",
+      "retry_after": "2026-12-23T07:47:04.651070+00:00"
     },
     "050531955e6e3c091bb9e2093e4002c8cec62b2c54de2c82d61a738e44a25eb0": {
       "fingerprint": "d809ce8d31be8e4f9c01844e8cc7f54cd27d673279325cc577a0963d98d687b1",
@@ -20186,12 +20097,12 @@
     },
     "b256eb9c9ebcf467e5ccec4770fe13511cdc391462e42e651340d966bb8892cf": {
       "fingerprint": "f7b43262ca882155673a079d75e502004ad09b7415f74265bdd1046c51c497b3",
-      "retry_after": "2026-12-22T21:57:09.390608+00:00"
+      "retry_after": "2026-12-23T07:47:04.563888+00:00"
     }
   },
   "daily": {
-    "date": "2026-12-22",
-    "count": 8,
-    "picks": 1
+    "date": "2026-12-23",
+    "count": 0,
+    "picks": 0
   }
 }
