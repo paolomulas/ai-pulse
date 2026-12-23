@@ -18156,8 +18156,97 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "8c43146553b16df1f26139539290134fd378a300eeb219c676101cd52fd48fad",
-      "retry_after": "2026-12-23T07:47:04.714296+00:00"
+      "fingerprint": "5deb7aba3e5b61b64ebefc7c27bda4db6894ceb1e88bcf309d1ad4570d1392fc",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "LibreChat: la piattaforma AI open-source e self-hosted",
+            "summary": "LibreChat offre un accesso unificato e open-source a molteplici modelli di intelligenza artificiale, tra cui OpenAI, Claude, Gemini, DeepSeek e modelli locali. La piattaforma include funzionalità avanzate come agenti, supporto MCP, interprete di codice e accesso multiutente sicuro.",
+            "why_it_matters": "Consente agli utenti e alle organizzazioni di gestire molteplici servizi e modelli di IA all'interno di un'unica interfaccia self-hosted flessibile e sicura.",
+            "extended_analysis": "Sviluppato in TypeScript e con un forte seguito su GitHub con oltre 48.000 stelle, LibreChat si propone come una soluzione versatile per chi cerca il controllo totale sui propri dati e flussi di lavoro di intelligenza artificiale. L'architettura supporta una vasta gamma di funzionalità tra cui ricerca web, memoria, generazione di immagini e voce.\n\nNel panorama attuale degli strumenti di IA, la necessità di piattaforme unificate e auto-ospitate è in costante crescita per garantire privacy e personalizzazione. Monitorare i prossimi aggiornamenti del progetto aiuterà a comprendere l'evoluzione delle piattaforme open-source orientate agli agenti.",
+            "context": "Il progetto risponde alla crescente domanda di alternative open-source e flessibili alle interfacce proprietarie dei singoli fornitori di modelli linguistici.",
+            "key_takeaways": [
+              "Accesso unificato a molteplici provider e modelli locali.",
+              "Piattaforma open-source e self-hosted orientata alla privacy.",
+              "Supporto per agenti, subagenti, MCP e interprete di codice."
+            ],
+            "highlights": [
+              "Oltre 48.000 stelle su GitHub.",
+              "Linguaggio di programmazione principale: TypeScript."
+            ]
+          },
+          "en": {
+            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
+            "summary": "LibreChat provides unified open-source access to multiple AI models, including OpenAI, Claude, Gemini, DeepSeek, and local alternatives. The platform features advanced tools like agents, subagents, MCP, an artifact system, code interpreter, and secure multi-user management.",
+            "why_it_matters": "It gives users and organizations a flexible, self-hosted interface to consolidate various AI services while maintaining control over their deployment and data.",
+            "extended_analysis": "Written in TypeScript and boasting over 48,000 GitHub stars, LibreChat addresses the demand for modular and customizable AI workflows. By incorporating features like web search, memory, voice and image generation, and scheduled chats, it functions as a comprehensive ecosystem.\n\nAs the AI landscape diversifies, self-hosted multi-model platforms play an essential role for developers and enterprises seeking flexibility without vendor lock-in. Future updates will reveal how these collaborative open-source tools adapt to emerging agentic architectures.",
+            "context": "The project reflects the broader industry movement toward open-source orchestration layers that aggregate multiple proprietary and local intelligence providers.",
+            "key_takeaways": [
+              "Unified access to major commercial and local AI models.",
+              "Self-hosted and open-source architecture for security and control.",
+              "Extensive feature set including agents, MCP, and code interpreter."
+            ],
+            "highlights": [
+              "Over 48,000 stars on GitHub.",
+              "Built using TypeScript."
+            ]
+          },
+          "es": {
+            "title": "LibreChat: La plataforma de IA abierta y autohospedada",
+            "summary": "LibreChat ofrece acceso unificado y de código abierto a múltiples modelos de IA, integrando OpenAI, Claude, Gemini, DeepSeek y opciones locales. La plataforma incluye agentes, subagentes, soporte MCP, intérprete de código y acceso multiusuario seguro.",
+            "why_it_matters": "Permite a los usuarios y organizaciones consolidar diversos servicios de inteligencia artificial en una única interfaz flexible y autohospedada.",
+            "extended_analysis": "Desarrollado en TypeScript y con más de 48.000 estrellas en GitHub, LibreChat responde a la necesidad de contar con control total sobre las herramientas y datos de IA. Su arquitectura integra capacidades avanzadas como búsqueda web, memoria, generación de imágenes y voz.\n\nA medida que evoluciona el ecosistema tecnológico, las soluciones de código abierto que unifican múltiples proveedores ganan relevancia para evitar la dependencia de un único fabricante. Conviene observar la evolución futura de sus funciones orientadas a agentes.",
+            "context": "El proyecto surge para satisfacer la demanda de plataformas autohospedadas capaces de centralizar diferentes proveedores de modelos de lenguaje.",
+            "key_takeaways": [
+              "Acceso centralizado a modelos comerciales y locales.",
+              "Arquitectura autohospedada enfocada en la privacidad.",
+              "Soporte integrado para agentes, MCP e intérprete de código."
+            ],
+            "highlights": [
+              "Más de 48.000 estrellas en GitHub.",
+              "Desarrollado principalmente en TypeScript."
+            ]
+          },
+          "zh-CN": {
+            "title": "LibreChat：开源且可自托管的 AI 平台",
+            "summary": "LibreChat 提供了一个统一的开源平台，可连接 OpenAI、Claude、Gemini、DeepSeek 及本地模型。该平台支持智能体、子智能体、MCP、代码解释器、网络搜索以及安全的多用户访问。",
+            "why_it_matters": "它为用户和组织提供了一个灵活的自托管界面，能够在统一环境中整合多种主流与本地 AI 服务。",
+            "extended_analysis": "该项目使用 TypeScript 编写，在 GitHub 上拥有超过 48,000 颗星，展示了开源社区对模块化和可定制 AI 工作流的强劲需求。通过集成网页搜索、记忆、语音及图像生成功能，它为开发者构建了一个全面的交互环境。\n\n随着多模型应用日益普及，自托管平台在确保数据隐私和灵活性方面发挥着重要作用。持续关注该项目的后续更新，有助于了解开源智能体架构的发展趋势。",
+            "context": "该项目顺应了市场对能够聚合多个专有及本地模型的大语言模型开源编排层的需求。",
+            "key_takeaways": [
+              "统一访问多个主流商业与本地 AI 模型。",
+              "强调隐私控制的开源自托管架构。",
+              "内置智能体、MCP、代码解释器等丰富功能。"
+            ],
+            "highlights": [
+              "GitHub 星标数超过 48,000。",
+              "主要编程语言为 TypeScript。"
+            ]
+          },
+          "de": {
+            "title": "LibreChat: Die Open-Source und Self-Hosted KI-Plattform",
+            "summary": "LibreChat bietet einen einheitlichen Open-Source-Zugriff auf zahlreiche KI-Modelle wie OpenAI, Claude, Gemini, DeepSeek und lokale Alternativen. Die Plattform umfasst Agents, Subagents, MCP, Code-Interpreter, Websuche und eine sichere Mehrbenutzerverwaltung.",
+            "why_it_matters": "Sie ermöglicht Anwendern und Organisationen die flexible Bündelung verschiedener KI-Dienste in einer einzigen, selbst gehosteten Umgebung unter eigener Kontrolle.",
+            "extended_analysis": "Das in TypeScript entwickelte Projekt zählt über 48.000 Sterne auf GitHub und bedient die Nachfrage nach anpassbaren und modularen KI-Arbeitsabläufen. Durch die Integration von Funktionen wie Websuche, Speicher, Sprach- und Bildgenerierung deckt es ein breites Anwendungsspektrum ab.\n\nIn einer sich schnell verändernden Technologielandschaft gewinnen selbst gehostete Multi-Modell-Plattformen an Bedeutung, um Unabhängigkeit von einzelnen Anbietern zu wahren. Beobachtenswert ist, wie sich die agentenbasierten Funktionen des Projekts weiterentwickeln.",
+            "context": "Das Projekt reagiert auf die wachsende Nachfrage nach quelloffenen Orchestrierungsschichten, die mehrere kommerzielle und lokale Intelligenzanbieter zusammenführen.",
+            "key_takeaways": [
+              "Zentralisierter Zugriff auf führende kommerzielle und lokale Modelle.",
+              "Selbst gehostete Open-Source-Architektur für volle Datenkontrolle.",
+              "Umfangreiche Funktionen wie Agents, MCP und Code-Interpreter."
+            ],
+            "highlights": [
+              "Über 48.000 GitHub-Sterne.",
+              "Hauptprogrammiersprache ist TypeScript."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18658,7 +18747,7 @@
     },
     "b79e12ae96f93647a6cf1142254dee2dde0bb44005c708b7f63c272e540a2c6f": {
       "fingerprint": "566c88718bc204f98928452005812effd2e95610fc86a1dd87c246d15dd9b1d2",
-      "retry_after": "2026-12-23T07:47:04.457858+00:00"
+      "retry_after": "2026-12-23T13:54:28.128928+00:00"
     },
     "f8cad1ec7781743136944037ff655a1ff3dd4a96b0b0e021f3cc4a6bf3ca3447": {
       "fingerprint": "f80585d30a2e1028bfcb743f33617988fa8ff1378ffea3bc64e0e170b5ba0add",
@@ -20097,12 +20186,105 @@
     },
     "b256eb9c9ebcf467e5ccec4770fe13511cdc391462e42e651340d966bb8892cf": {
       "fingerprint": "f7b43262ca882155673a079d75e502004ad09b7415f74265bdd1046c51c497b3",
-      "retry_after": "2026-12-23T07:47:04.563888+00:00"
+      "retry_after": "2026-12-23T13:54:29.105647+00:00"
+    },
+    "e8f2a594592178f04f2a716cfe14b265e14b97eb89978e467e289fcd11746b27": {
+      "fingerprint": "8fcbdb5414f049a8ed02c8bb81f95da5683c1e7f41bc3781055389bce45cf52f",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Valutazione clinica dell'harness CliniAtlas su HealthBench Professional",
+            "summary": "Una recente ricerca valuta l'harness agentico CliniAtlas su 525 casi clinici del benchmark HealthBench Professional. Lo studio analizza quattro modelli di linguaggio in configurazioni progressive, misurando i miglioramenti in termini di accuratezza e sicurezza.",
+            "why_it_matters": "I sistemi di harness strutturati offrono un metodo promettente per migliorare l'affidabilità dei modelli linguistici in ambito medico, riducendo omissioni e carenze di citazioni.",
+            "extended_analysis": "Lo studio ha esaminato la progressione a tre bracci di CliniAtlas utilizzando quattro modelli di base. Ogni modello è stato testato singolarmente, con uno strato di policy fondamentale e all'interno dell'harness completo, che include routing adattivo e validazione delle citazioni.\n\nI punteggi aggregati sono aumentati in modo incrementale passando dal modello isolato alle configurazioni più avanzate, evidenziando il contributo di policy e pipeline. La ricerca monitora anche metriche operative come la latenza e la frequenza di citazioni inline.\n\nSarà importante osservare come queste architetture di harness evolveranno nei test clinici reali e se i benefici osservati su HealthBench Professional si tradurranno in applicazioni pratiche stabili.",
+            "context": "L'affidabilità dei grandi modelli di linguaggio in medicina è una sfida aperta, spesso limitata da risposte prive di citazioni verificabili o mancanti di confini di sicurezza adeguati. L'uso di harness strutturati mira a mitigare queste criticità.",
+            "key_takeaways": [
+              "Valutazione condotta su tutti i 525 casi del benchmark HealthBench Professional.",
+              "Testati quattro diversi modelli di linguaggio come dorsali.",
+              "Aumento dei punteggi aggregati passando dalla configurazione isolata alla pipeline completa."
+            ],
+            "highlights": [
+              "I punteggi aggregati sono saliti dal 45,0% (Alone) al 57,6% (Rules) e al 60,7% (Pipeline).",
+              "La pipeline completa ha ridotto le risposte vuote dell'82%."
+            ]
+          },
+          "en": {
+            "title": "Evaluation of CliniAtlas Agentic Harness on HealthBench Professional",
+            "summary": "A new paper evaluates the three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases using four model backbones. The study measures performance gains from foundational policy layers and full pipeline integration.",
+            "why_it_matters": "Structured clinical harnesses represent a promising approach to improving large language model reliability in medicine by addressing safety boundaries and citation gaps.",
+            "extended_analysis": "The evaluation tested models as standalone units, with a foundational harness policy layer, and within the full CliniAtlas pipeline featuring adaptive routing and live retrieval. Results showed monotonic score increases across the progression.\n\nOperational metrics indicated improvements in inline citations and a reduction in empty outputs, though median latency ranged from 30.1 to 54.7 seconds. The study also cross-graded a random sample using an independent model to verify scoring consistency.\n\nFuture observations should monitor how these agentic harness architectures perform under broader clinical evaluation standards and across diverse deployment environments.",
+            "context": "Standalone large language models in healthcare frequently encounter issues regarding safety boundaries, flawed premises, and lack of verifiable citations, prompting research into structured runtime harnesses.",
+            "key_takeaways": [
+              "Evaluated across the complete 525-case HealthBench Professional benchmark.",
+              "Tested four distinct model backbones in a three-arm progression.",
+              "Demonstrated cumulative score improvements from rules and pipeline layers."
+            ],
+            "highlights": [
+              "Pooled length-adjusted scores increased from 45.0% alone to 60.7% with the full pipeline.",
+              "Inline citations reached 79.2%-81.5% and empty outputs dropped by 82%."
+            ]
+          },
+          "es": {
+            "title": "Evaluación del harness agéntico CliniAtlas en HealthBench Professional",
+            "summary": "Una nueva investigación evalúa la progresión de tres brazos del harness agéntico CliniAtlas en los 525 casos de HealthBench Professional utilizando cuatro modelos base. El estudio analiza el impacto de las capas de políticas y la tubería completa.",
+            "why_it_matters": "Los harness clínicos estructurados son un método prometedor para mejorar la fiabilidad de los modelos de lenguaje en medicina, abordando la falta de citas verificables y los límites de seguridad.",
+            "extended_analysis": "El estudio probó modelos de forma aislada, con una capa de políticas fundamental y dentro del harness completo de CliniAtlas, que añade enrutamiento adaptativo y validación de citas. Los resultados mostraron aumentos acumulativos en las puntuaciones.\n\nLas métricas operativas destacaron un incremento en las citaciones en línea y una reducción en las respuestas vacías, con latencias medianas estimadas. Parte de la muestra fue evaluada de forma independiente para asegurar la robustez de la calificación.\n\nSerá relevante vigilar cómo estas estructuras de soporte evolucionan en futuras investigaciones y su aplicabilidad en escenarios médicos reales.",
+            "context": "Los grandes modelos de lenguaje independientes en medicina a menudo omiten límites de seguridad o carecen de referencias verificables, lo que impulsa el desarrollo de marcos de control estructurados.",
+            "key_takeaways": [
+              "Evaluación completa en los 525 casos del benchmark HealthBench Professional.",
+              "Uso de cuatro modelos base diferentes en una progresión de tres brazos.",
+              "Incremento de las puntuaciones acumuladas con la capa de reglas y la tubería completa."
+            ],
+            "highlights": [
+              "Las puntuaciones aumentaron del 45,0% en solitario al 60,7% con la tubería completa.",
+              "Las salidas vacías se redujeron en un 82% gracias al harness operativo."
+            ]
+          },
+          "zh-CN": {
+            "title": "CliniAtlas智能代理架构在HealthBench Professional上的评估",
+            "summary": "一项最新研究评估了CliniAtlas智能代理架构在全部525个HealthBench Professional案例中的三臂进展情况。该研究测试了四个模型骨干在不同配置下的表现提升。",
+            "why_it_matters": "结构化临床架构是提高大语言模型在医学领域可靠性的有前景的方法，有助于解决安全性边界缺失和缺乏可验证引用等问题。",
+            "extended_analysis": "该评估测试了独立模型、带有基础策略层的模型以及包含自适应路由和实时医学检索的完整CliniAtlas架构。结果显示，随着架构层级的增加，评分呈现单调上升趋势。\n\n运营指标表明，内联引用率有所上升，空白输出显著减少。部分样本经由独立模型重新评分以验证结果的一致性。\n\n未来需要关注此类代理架构在更广泛的临床验证标准中的表现以及其实际应用潜力。",
+            "context": "独立的大语言模型在医疗应用中经常面临缺乏安全边界和可验证引用的问题，这促使业界研究结构化的运行时控制架构。",
+            "key_takeaways": [
+              "在完整的525个HealthBench Professional案例上进行评估。",
+              "测试了四个不同的模型骨干。",
+              "展示了从基础模型到完整管道的得分累积提升。"
+            ],
+            "highlights": [
+              "合并长度调整得分从单独使用的45.0%上升至完整管道的60.7%。",
+              "内联引用率达到79.2%-81.5%，空输出减少了82%。"
+            ]
+          },
+          "de": {
+            "title": "Evaluierung des CliniAtlas Agentic Harness auf HealthBench Professional",
+            "summary": "Eine neue Untersuchung bewertet die dreistufige Progression des CliniAtlas Agentic Harness anhand aller 525 Fälle des HealthBench Professional Benchmarks. Die Studie analysiert Leistungssteigerungen über vier Modell-Backbones hinweg.",
+            "why_it_matters": "Strukturierte klinische Harness-Systeme bieten einen vielversprechenden Ansatz zur Verbesserung der Zuverlässigkeit von Sprachmodellen in der Medizin, insbesondere hinsichtlich Sicherheitsgrenzen und Zitationen.",
+            "extended_analysis": "Die Evaluierung testete Modelle als eigenständige Einheiten, mit einer grundlegenden Policy-Schicht und innerhalb der vollständigen CliniAtlas-Pipeline mit adaptivem Routing und Live-Retrieval. Die Ergebnisse zeigten kontinuierliche Leistungssteigerungen.\n\nOperative Kennzahlen belegten eine Erhöhung der Inline-Zitationen sowie eine Reduzierung leerer Ausgaben. Ein Teil der Stichproben wurde zur Validierung der Bewertung unabhängig gegengelesen.\n\nZukünftig wird zu beobachten sein, wie sich diese Architekturen in erweiterten klinischen Testumgebungen und unter realen Bedingungen bewähren.",
+            "context": "Eigenständige Sprachmodelle im Gesundheitswesen lassen häufig Sicherheitsgrenzen oder überprüfbare Zitate vermissen, was die Forschung zu strukturierten Kontrollarchitekturen vorantreibt.",
+            "key_takeaways": [
+              "Durchgeführt am vollständigen HealthBench Professional Benchmark mit 525 Fällen.",
+              "Getestet mit vier verschiedenen Modell-Backbones in einer dreistufigen Progression.",
+              "Nachweis kumulativer Leistungszuwächse durch Regel- und Pipelineschichten."
+            ],
+            "highlights": [
+              "Die gepoolten Scores stiegen von 45,0% (Alone) auf 60,7% (Pipeline).",
+              "Leere Ausgaben wurden um 82% reduziert, bei Inline-Zitationen von bis zu 81,5%."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 74,
+        "editor_pick_reason": ""
+      }
     }
   },
   "daily": {
     "date": "2026-12-23",
-    "count": 0,
+    "count": 2,
     "picks": 0
   }
 }
