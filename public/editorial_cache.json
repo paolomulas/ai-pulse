@@ -18245,97 +18245,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "37e0741fffa9efaaa84f218f7c8bc7a3056fdbf4b6d2ac92531c9c33a6df13e7",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "LibreChat: la piattaforma AI open-source e self-hosted",
-            "summary": "LibreChat si afferma come piattaforma AI open-source e self-hosted, offrendo un accesso unificato a modelli multipli tra cui OpenAI, Claude, Gemini, DeepSeek e modelli locali. La soluzione integra funzionalità avanzate tra cui agenti, subagenti, MCP, strumenti di interpretazione del codice e ricerca web.",
-            "why_it_matters": "Questa piattaforma offre agli utenti un controllo completo sui propri dati grazie a un accesso unificato e sicuro per più utenti, rispondendo alla crescente domanda di alternative self-hosted nel panorama dell'intelligenza artificiale.",
-            "extended_analysis": "Nel panorama tecnologico attuale, la gestione autonoma e sicura dei dati di intelligenza artificiale rappresenta una priorità crescente per sviluppatori e organizzazioni. LibreChat risponde a questa esigenza offrendo una piattaforma self-hosted basata su TypeScript che aggrega molteplici servizi e modelli in un'unica interfaccia coerente.\n\nLe funzionalità integrate, come la gestione di agenti e subagenti, la generazione di immagini e voce, e il supporto a strumenti come il code interpreter e la ricerca web, ampliano le possibilità d'uso senza dipendere da un unico fornitore. Monitorare l'evoluzione di questi strumenti open-source è essenziale per comprendere il futuro dell'adozione dell'AI aziendale e personale.",
-            "context": "Il progetto risponde alla crescente frammentazione dei servizi di intelligenza artificiale commerciali, offrendo un'infrastruttura centralizzata e controllabile direttamente dagli utenti finali o dai team di sviluppo.",
-            "key_takeaways": [
-              "Accesso unificato a molteplici provider di AI e modelli locali.",
-              "Architettura self-hosted con supporto per accessi multi-utente sicuri.",
-              "Integrazione di strumenti avanzati come agenti, MCP e interprete di codice."
-            ],
-            "highlights": [
-              "Piattaforma open-source sviluppata in TypeScript.",
-              "Oltre 48.000 stelle su GitHub a dicembre 2026."
-            ]
-          },
-          "en": {
-            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
-            "summary": "LibreChat is an open-source, self-hosted AI platform delivering unified access to OpenAI, Claude, Gemini, DeepSeek, and local models. It features advanced capabilities like agents, subagents, MCP, Skills, Artifacts, code interpretation, and secure multi-user access.",
-            "why_it_matters": "It provides users with comprehensive control over their AI workflows and data privacy, combining multiple commercial and local models into a single, self-hosted interface.",
-            "extended_analysis": "As the demand for flexible and private artificial intelligence infrastructure grows, open-source solutions are becoming critical for developers and organizations. LibreChat addresses this by aggregating diverse foundational models and local alternatives under one unified platform built with TypeScript.\n\nBy incorporating complex features such as agent workflows, web search, memory, and code interpreters, the project bridges the gap between proprietary platforms and self-hosted autonomy. Observing how these open ecosystems evolve will be vital for future infrastructure planning.",
-            "context": "The platform addresses the need for centralized orchestration across disparate AI models while maintaining data sovereignty through self-hosting.",
-            "key_takeaways": [
-              "Unified access to major commercial models and local alternatives.",
-              "Secure multi-user self-hosted architecture.",
-              "Advanced tooling including agents, subagents, and Model Context Protocol."
-            ],
-            "highlights": [
-              "Open-source repository implemented in TypeScript.",
-              "Surpassed 48,000 GitHub stars by December 2026."
-            ]
-          },
-          "es": {
-            "title": "LibreChat: La plataforma de IA de código abierto y autoalojada",
-            "summary": "LibreChat se presenta como una plataforma de IA de código abierto y autoalojada que ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales. Incluye características avanzadas como agentes, subagentes, MCP, intérprete de código y acceso multiusuario seguro.",
-            "why_it_matters": "Ofrece a los usuarios control total sobre su infraestructura de inteligencia artificial y privacidad de datos, centralizando múltiples proveedores y modelos locales en una sola interfaz.",
-            "extended_analysis": "Ante la creciente necesidad de soberanía sobre los datos y flexibilidad operativa, las soluciones de código abierto autohospedadas cobran gran relevancia. LibreChat agrupa diversos modelos y herramientas avanzadas en un entorno unificado basado en TypeScript.\n\nLa inclusión de capacidades como agentes, búsqueda web, memoria y generación de contenido multimedia permite a los equipos gestionar flujos de trabajo complejos de manera independiente. Seguir el desarrollo de este ecosistema resulta clave para entender el futuro del despliegue de IA.",
-            "context": "El proyecto surge para simplificar la interacción con múltiples inteligencias artificiales mediante una arquitectura centralizada y privada.",
-            "key_takeaways": [
-              "Acceso unificado a múltiples servicios y modelos locales.",
-              "Arquitectura autoalojada con gestión segura de múltiples usuarios.",
-              "Soporte integrado para agentes, subagentes y herramientas técnicas."
-            ],
-            "highlights": [
-              "Desarrollado principalmente en TypeScript.",
-              "Más de 48.000 estrellas en GitHub hasta diciembre de 2026."
-            ]
-          },
-          "zh-CN": {
-            "title": "LibreChat：开源且自托管的AI聚合平台",
-            "summary": "LibreChat 是一个开源且自托管的 AI 平台，提供对 OpenAI、Claude、Gemini、DeepSeek 及本地模型的统一访问。它集成了智能体、子智能体、MCP、代码解释器、网页搜索及安全的科学多用户访问功能。",
-            "why_it_matters": "它通过将多个主流和本地模型整合至单一自托管界面中，为用户提供了对 AI 工作流和数据隐私的全面控制权。",
-            "extended_analysis": "随着对灵活且私密的 AI 基础设施需求不断增长，开源自托管方案对开发者和组织愈发重要。LibreChat 基于 TypeScript 构建，将多样化的底层模型与本地替代方案聚合在同一平台下。\n\n通过引入智能体、网页搜索、记忆和代码解释器等复杂功能，该项目在专有平台与自托管自主权之间架起桥梁。观察这些开源生态系统的演变对于未来的技术规划至关重要。",
-            "context": "该项目旨在解决多模型碎片化问题，通过自托管架构为终端用户和开发团队提供集中化且可控的交互环境。",
-            "key_takeaways": [
-              "统一访问各大商业 AI 模型与本地模型。",
-              "支持安全多用户访问的自托管架构。",
-              "集成智能体、MCP 及代码解释器等高级工具。"
-            ],
-            "highlights": [
-              "基于 TypeScript 开发的开源项目。",
-              "截至2026年12月在 GitHub 上获得超过48,000颗星。"
-            ]
-          },
-          "de": {
-            "title": "LibreChat: Die Open-Source und Self-Hosted AI-Plattform",
-            "summary": "LibreChat ist eine Open-Source- und Self-Hosted-KI-Plattform, die einen einheitlichen Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle ermöglicht. Sie bietet fortschrittliche Funktionen wie Agenten, Subagenten, MCP, Code-Interpreter und sicheren Mehrbenutzerzugriff.",
-            "why_it_matters": "Die Plattform gibt Anwendern die vollständige Kontrolle über ihre Daten und KI-Workflows zurück, indem sie kommerzielle und lokale Modelle in einer einzigen, selbst gehosteten Oberfläche zusammenführt.",
-            "extended_analysis": "In einer Zeit, in der Datenschutz und Flexibilität bei der KI-Nutzung an Bedeutung gewinnen, bieten Open-Source-Lösungen eine wertvolle Alternative zu proprietären Diensten. LibreChat vereint verschiedene Basismodelle und lokale Alternativen in einer TypeScript-basierten Anwendung.\n\nDurch die Integration von Agenten-Workflows, Websuche, Speicher und Code-Interpretation können komplexe Aufgaben unabhängig abgewickelt werden. Die Weiterentwicklung solcher Open-Source-Projekte ist entscheidend für zukünftige Infrastrukturentscheidungen.",
-            "context": "Das Projekt adressiert die Fragmentierung verschiedener KI-Dienste und bietet eine zentralisierte, datenschutzfreundliche Infrastruktur für Einzelpersonen und Teams.",
-            "key_takeaways": [
-              "Einheitlicher Zugriff auf verschiedene kommerzielle und lokale Modelle.",
-              "Self-Hosted-Architektur mit sicherem Multi-User-Support.",
-              "Integrierte Werkzeuge wie Agenten, Subagenten und Code-Interpreter."
-            ],
-            "highlights": [
-              "Open-Source-Repository implementiert in TypeScript.",
-              "Über 48.000 GitHub-Sterne bis Dezember 2026."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 65,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "4ec552a5abbc3950383d34f2d08e9e9ecc4e707c1e2d125f3c393d4a601f0b72",
+      "retry_after": "2026-12-25T03:35:00.027108+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -20247,7 +20158,7 @@
     },
     "bf2ba4383ffb375e21ac806cae47a74abf6853b7212a93b9bcce6eda2107f28e": {
       "fingerprint": "12db382ce65e36ac2e1946edaee7678564a74e0b3d05841947e27dc4efb41d9e",
-      "retry_after": "2026-12-24T03:20:18.116708+00:00"
+      "retry_after": "2026-12-25T03:34:59.995899+00:00"
     },
     "050531955e6e3c091bb9e2093e4002c8cec62b2c54de2c82d61a738e44a25eb0": {
       "fingerprint": "d809ce8d31be8e4f9c01844e8cc7f54cd27d673279325cc577a0963d98d687b1",
@@ -20644,6 +20555,14 @@
         "relevance_score": 35,
         "editor_pick_reason": ""
       }
+    },
+    "400c43012a8a70f13a0368cb7efc8a446e02c7d0960535987f0c55ecf979f9aa": {
+      "fingerprint": "71d0222d9e86078c236a645c487c51e767395a442120911b1ca8f623b4a82900",
+      "retry_after": "2026-12-25T03:34:59.908312+00:00"
+    },
+    "c9dcf326a7384121de6b84a74e6cc4542b74ae5662948d9889021fab6cc8401f": {
+      "fingerprint": "0a28cf978fc9f42a8d80bc1d8c8e9cbb2f1b741376e1e604ec84bbb288686cb3",
+      "retry_after": "2026-12-25T03:34:59.959261+00:00"
     }
   },
   "daily": {
