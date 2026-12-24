@@ -10843,7 +10843,96 @@
     },
     "a989f1582084d0cf153c32d2fa32483a4ec12dee696b65f0f20a1d5ab4b8abfd": {
       "fingerprint": "bcc01de37d4b9865fc3e5203c0f584a1279f7b56d25237e80cd362a8b87cd476",
-      "retry_after": "2026-12-23T21:49:33.186025+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Anthropic annuncia Claude Fable 5.2 e Claude Mythos 5.2",
+            "summary": "Anthropic ha svelato i nuovi modelli Claude Fable 5.2 e Claude Mythos 5.2, progettati per affrontare le sfide tecniche più complesse in ambiti come programmazione, finanza e scienze. I nuovi sistemi offrono prestazioni migliorate, maggiore velocità e costi ridotti rispetto alle versioni precedenti.",
+            "why_it_matters": "Questi modelli mirano a superare i limiti precedenti nell'ingegneria e nella ricerca scientifica complessa, offrendo al contempo un accesso differenziato in base ai controlli di sicurezza.",
+            "extended_analysis": "I nuovi modelli condividono la stessa architettura di base, ma presentano differenze significative nei profili di accesso. Claude Fable 5.2 è ampiamente disponibile grazie a rigorose tutele per la sicurezza informatica e la biologia, mentre Claude Mythos 5.2 è accessibile tramite specifici programmi di verifica per organizzazioni nel settore delle scienze della vita e della sicurezza informatica.\n\nDal punto di vista economico e operativo, i modelli generano output fino al 30% più velocemente rispetto alla versione 5.1 e introducono una modalità rapida opzionale che accelera ulteriormente la generazione dei token. Sono inoltre posizionati per gestire flussi di lavoro avanzati, fungendo da consulenti o orchestratori per altri modelli della famiglia Claude.",
+            "context": "Il rilascio si inserisce nella continua evoluzione dei modelli linguistici di grandi dimensioni orientati al ragionamento avanzato, alla programmazione autonoma e all'analisi scientifica di alto livello.",
+            "key_takeaways": [
+              "Presentati Claude Fable 5.2 e Claude Mythos 5.2 per sfide tecniche complesse.",
+              "Fable è disponibile per tutti, mentre Mythos richiede programmi di verifica dedicati.",
+              "Maggiore velocità di generazione e prezzi inferiori rispetto alla generazione precedente."
+            ],
+            "highlights": [
+              "Velocità di output superiore del 30% rispetto a Fable 5.1 e Mythos 5.1.",
+              "Prezzo base di 8 dollari per milione di token di input e 40 dollari per milione di output."
+            ]
+          },
+          "en": {
+            "title": "Anthropic Introduces Claude Fable 5.2 and Claude Mythos 5.2",
+            "summary": "Anthropic has released Claude Fable 5.2 and Claude Mythos 5.2, new models built to handle demanding technical challenges in coding, finance, and science. The update brings improved performance, clearer communication, faster generation speeds, and lower pricing.",
+            "why_it_matters": "These models push the boundaries of agentic coding and complex scientific problem-solving, providing advanced capabilities for open-ended technical work.",
+            "extended_analysis": "Claude Fable and Claude Mythos share the same underlying model foundation, yet serve different deployment pathways. Fable 5.2 incorporates robust safeguards making it widely accessible, whereas Mythos 5.2 is restricted to verified organizations through expanded Life Sciences and Cyber Verification Programs.\n\nOperationally, the models produce outputs up to 30 percent faster than their 5.1 predecessors and introduce an optional fast mode. They are designed to act as advisors or orchestrators alongside other models like Claude Opus 5.5, creating a flexible ecosystem for tasks ranging from routine coding to advanced research.",
+            "context": "The announcement highlights ongoing advances in specialized AI models aimed at hard engineering, complex automation, and rigorous scientific evaluation.",
+            "key_takeaways": [
+              "New 5.2 versions target advanced coding, science, and technical workflows.",
+              "Access is managed via public availability for Fable and strict verification for Mythos.",
+              "Features a 30% speed increase and reduced token pricing compared to version 5.1."
+            ],
+            "highlights": [
+              "Standard pricing set at $8 per million input tokens and $40 per million output tokens.",
+              "Includes an optional fast mode accelerating generation by up to 2.5 times."
+            ]
+          },
+          "es": {
+            "title": "Anthropic presenta Claude Fable 5.2 y Claude Mythos 5.2",
+            "summary": "Anthropic ha lanzado Claude Fable 5.2 y Claude Mythos 5.2, nuevos modelos optimizados para resolver complejos desafíos técnicos en programación, finanzas y ciencias. La actualización ofrece mayor velocidad, costos reducidos y capacidades mejoradas de razonamiento y visión.",
+            "why_it_matters": "Estos sistemas amplían el alcance de la inteligencia artificial en la ingeniería de vanguardia y la investigación científica avanzada, ofreciendo opciones flexibles de despliegue.",
+            "extended_analysis": "Aunque Fable y Mythos comparten la misma arquitectura base, se diferencian en sus políticas de acceso y seguridad. Fable 5.2 está disponible de forma general con salvaguardas actualizadas, mientras que Mythos 5.2 requiere la participación en programas de verificación para aplicaciones biomésticas y de ciberseguridad.\n\nEn el plano técnico, los modelos ofrecen una generación de tokens un 30% más rápida que la versión anterior e introducen un modo rápido opcional. Además, pueden integrarse en flujos de trabajo complejos como asesores u orquestadores para otros modelos de la familia Claude.",
+            "context": "El lanzamiento refleja la tendencia actual de la industria hacia modelos especializados capaces de abordar tareas científicas y de programación de alta complejidad.",
+            "key_takeaways": [
+              "Lanzamiento de los modelos 5.2 para retos técnicos de gran envergadura.",
+              "Diferenciación de acceso según salvaguardas de seguridad y programas de verificación.",
+              "Reducción de precios y aumento de la velocidad de procesamiento de tokens."
+            ],
+            "highlights": [
+              "Velocidad de salida hasta un 30% más rápida que en la generación previa.",
+              "Disponibilidad de un modo rápido opcional con mayor aceleración."
+            ]
+          },
+          "zh-CN": {
+            "title": "Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2",
+            "summary": "Anthropic 推出了全新的 Claude Fable 5.2 和 Claude Mythos 5.2 模型，旨在应对编程、金融和科学领域的最高技术挑战。新版本在推理、编程和视觉能力上有所提升，并实现了更快的生成速度和更低的定价。",
+            "why_it_matters": "这些模型为复杂的技术研发和科学探索提供了更强大的计算能力，并通过分级访问机制平衡了功能与安全。",
+            "extended_analysis": "Fable 5.2 和 Mythos 5.2 基于相同的底层模型构建，但面向不同的使用场景。Fable 配备了严格的安全防护机制，可向所有用户开放；而 Mythos 则通过生命科学和网络验证计划向获批的专业机构提供访问。\n\n在性能方面，新模型的输出速度比 5.1 版本提升了高达 30%，并引入了可选的快速模式。它们可以作为其他模型的顾问或协调员，融入更广泛的开发和研究工作流中。",
+            "context": "此次发布展示了 AI 领域在复杂工程、自动化编程以及科学评估方面的持续技术演进。",
+            "key_takeaways": [
+              "推出面向高难度技术挑战的 5.2 版本模型。",
+              "通过不同的安全验证机制管理 Fable 与 Mythos 的访问权限。",
+              "提升了生成速度并降低了输入输出的代币成本。"
+            ],
+            "highlights": [
+              "输出速度较前代提升最高达 30%。",
+              "标准定价为每百万输入代币 8 美元，每百万输出代币 40 美元。"
+            ]
+          },
+          "de": {
+            "title": "Anthropic kündigt Claude Fable 5.2 und Claude Mythos 5.2 an",
+            "summary": "Anthropic hat Claude Fable 5.2 und Claude Mythos 5.2 vorgestellt, neue Modelle für anspruchsvolle technische Herausforderungen in Programmierung, Finanzen und Wissenschaft. Die Aktualisierung bietet eine verbesserte Leistung, höhere Generierungsgeschwindigkeiten und gesenkte Kosten.",
+            "why_it_matters": "Diese Modelle erweitern die Möglichkeiten im Bereich des agentenbasierten Programmierens und der komplexen wissenschaftlichen Problemlösung durch spezialisierte Architektur.",
+            "extended_analysis": "Fable 5.2 und Mythos 5.2 basieren auf demselben zugrundeliegenden Modell, richten sich jedoch durch unterschiedliche Sicherheitsvorkehrungen an verschiedene Nutzergruppen. Während Fable mit entsprechenden Schutzmaßnahmen für alle Anwender verfügbar ist, wird Mythos über erweiterte Verifizierungsprogramme für spezialisierte Organisationen bereitgestellt.\n\nTechnisch gesehen arbeiten die neuen Versionen bis zu 30 Prozent schneller als ihre Vorgänger und bieten einen optionalen Schnellmodus. Sie sind so konzipiert, dass sie als Berater oder Orchestratoren innerhalb des Claude-Ökosystems agieren können, um komplexe Arbeitsabläufe zu unterstützen.",
+            "context": "Die Veröffentlichung unterstreicht die fortlaufende Entwicklung von spezialisierten KI-Modellen für anspruchsvolle technische und wissenschaftliche Aufgaben.",
+            "key_takeaways": [
+              "Einführung der 5.2-Modellreihe für komplexe technische Aufgaben.",
+              "Differenzierter Zugriff basierend auf Sicherheitsvorkehrungen und Verifizierungsprogrammen.",
+              "Erhöhte Ausgabegeschwindigkeit und reduzierte Token-Preise gegenüber der Version 5.1."
+            ],
+            "highlights": [
+              "Bis zu 30 % schnellere Token-Generierung im Vergleich zu Claude 5.1.",
+              "Optionaler Schnellmodus für eine noch schnellere Verarbeitung verfügbar."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 88,
+        "editor_pick_reason": ""
+      }
     },
     "a6dcab63bbffc0a7333581fdb49cac38f0ce75ecfc7f98547ee6dbb9c5904881": {
       "fingerprint": "ad4ce4b997ee69f2f4ac850153d3b02f0855abe91c6f11e04e2381e3d313d1fe",
@@ -18156,8 +18245,97 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "dce56f32f8d6f82f3c038a9e934c5e12b4c9e414e949b295a2436578e771024f",
-      "retry_after": "2026-12-24T07:57:00.911216+00:00"
+      "fingerprint": "c9b97cf54d44f6c88e57208a3b2a528020f8e17595af9b7f54373dd66249f390",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "LibreChat: la piattaforma AI open source e self-hosted",
+            "summary": "LibreChat offre un accesso unificato a modelli avanzati come OpenAI, Claude, Gemini, DeepSeek e modelli locali attraverso una piattaforma open source e self-hosted in TypeScript.",
+            "why_it_matters": "Garantisce agli utenti il controllo totale dei propri dati e flussi di lavoro, integrando funzionalità avanzate come agenti, subagenti, MCP e strumenti di ricerca.",
+            "extended_analysis": "La piattaforma si posiziona come una soluzione completa per chi cerca un'alternativa flessibile e aperta per la gestione di molteplici intelligenze artificiali. Grazie al supporto per la generazione di immagini, la voce, la memoria e l'accesso multi-utente sicuro, risponde a diverse esigenze operative.\n\nNel panorama attuale dei progetti open source su GitHub, con oltre 48.500 stelle, LibreChat rappresenta un punto di riferimento per lo sviluppo e l'integrazione di strumenti basati su TypeScript orientati all'autonomia.",
+            "context": "Il progetto risponde alla crescente richiesta di infrastrutture AI self-hosted e aperte, permettendo l'utilizzo sia di servizi commerciali che di modelli locali in un unico ambiente.",
+            "key_takeaways": [
+              "Accesso unificato a molteplici modelli commerciali e locali.",
+              "Architettura self-hosted basata su TypeScript con oltre 48.500 stelle su GitHub.",
+              "Inclusione di funzionalità avanzate come agenti, subagenti e strumenti di interpretazione del codice."
+            ],
+            "highlights": [
+              "Piattaforma open source e self-hosted per l'accesso unificato all'IA.",
+              "Supporto per agenti, subagenti, MCP, Skills e Artifacts."
+            ]
+          },
+          "en": {
+            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
+            "summary": "LibreChat provides unified access to OpenAI, Claude, Gemini, DeepSeek, and local models through a self-hosted, open-source TypeScript platform.",
+            "why_it_matters": "It grants users complete data control and flexible workflow management, featuring advanced capabilities like agents, subagents, MCP, and code interpretation.",
+            "extended_analysis": "The project serves as a comprehensive hub for interacting with diverse artificial intelligence services while maintaining local control. By supporting multimodal chat, voice, image generation, and secure multi-user access, it accommodates a broad range of deployment scenarios.\n\nWith over 48,500 stars on GitHub, LibreChat highlights the strong community demand for versatile, open-source interfaces that bridge proprietary models and local alternatives under a single roof.",
+            "context": "The platform addresses the need for sovereign, self-hosted AI solutions, enabling teams and individuals to manage multiple model providers within a unified interface.",
+            "key_takeaways": [
+              "Unified access to major commercial models and local alternatives.",
+              "TypeScript-based self-hosted architecture with over 48,500 GitHub stars.",
+              "Rich feature set including agents, subagents, code interpretation, and web search."
+            ],
+            "highlights": [
+              "Open-source and self-hosted AI platform.",
+              "Built-in support for multimodal chat, voice, and image generation."
+            ]
+          },
+          "es": {
+            "title": "LibreChat: La plataforma de IA de código abierto y autohospedada",
+            "summary": "LibreChat ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales mediante una plataforma en TypeScript autohospedada y de código abierto.",
+            "why_it_matters": "Permite un control total de los datos y flujos de trabajo, integrando funciones avanzadas como agentes, subagentes, MCP y herramientas de interpretación de código.",
+            "extended_analysis": "La plataforma se presenta como una solución integral para gestionar múltiples modelos de inteligencia artificial bajo una infraestructura propia. Con características como chat multimodal, voz, generación de imágenes y acceso multiusuario seguro, cubre un amplio espectro de necesidades operativas.\n\nRespaldado por más de 48.500 estrellas en GitHub, el proyecto demuestra el interés de la comunidad por alternativas abiertas y flexibles en el ecosistema de desarrollo en TypeScript.",
+            "context": "El proyecto responde a la demanda de herramientas de IA independientes y autohospedadas, facilitando la combinación de servicios comerciales y modelos locales.",
+            "key_takeaways": [
+              "Acceso unificado a diversos modelos comerciales y locales.",
+              "Arquitectura autohospedada en TypeScript con más de 48.500 estrellas en GitHub.",
+              "Soporte para agentes, subagentes, búsqueda web y generación de contenido."
+            ],
+            "highlights": [
+              "Plataforma de código abierto y autohospedada.",
+              "Funcionalidades avanzadas de agentes, memoria y acceso multiusuario."
+            ]
+          },
+          "zh-CN": {
+            "title": "LibreChat：开源且可自托管的AI平台",
+            "summary": "LibreChat是一个基于TypeScript构建的开源、自托管AI平台，提供对OpenAI、Claude、Gemini、DeepSeek及本地模型的统一访问。",
+            "why_it_matters": "它赋予用户对数据和工作流的完全控制权，同时集成了智能体、子智能体、MCP、代码解释器和网络搜索等高级功能。",
+            "extended_analysis": "该平台为管理多种人工智能服务提供了一个综合且灵活的解决方案。通过支持多模态聊天、语音、图像生成以及安全的多用户访问，它满足了多样化的部署需求。\n\n在GitHub上获得超过48,500颗星标的LibreChat，体现了开发者社区对开源、自主可控的AI接口方案的持续关注与认可。",
+            "context": "该项目迎合了市场对自主托管和开放式AI基础设施的需求，使用户能够在单一界面中无缝调用商业API与本地运行的模型。",
+            "key_takeaways": [
+              "统一访问主流商业模型与本地模型。",
+              "基于TypeScript的自托管架构，在GitHub拥有超过48,500星标。",
+              "内置智能体、子智能体、代码解释器及网络搜索等丰富功能。"
+            ],
+            "highlights": [
+              "开源且可自托管的AI平台。",
+              "支持多模态聊天、语音及图像生成功能。"
+            ]
+          },
+          "de": {
+            "title": "LibreChat: Die Open-Source- und Self-Hosted-KI-Plattform",
+            "summary": "LibreChat bietet einen einheitlichen Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle über eine selbst gehostete Open-Source-Plattform.",
+            "why_it_matters": "Es gibt Benutzern die vollständige Kontrolle über Daten und Workflows und integriert erweiterte Funktionen wie Agenten, Subagenten, MCP und Web-Suche.",
+            "extended_analysis": "Die Plattform positioniert sich als umfassende Lösung für die Verwaltung verschiedener Künstlicher Intelligenzen in einer selbst kontrollierten Umgebung. Mit Unterstützung für multimodales Chatten, Sprache, Bildgenerierung und sicheren Mehrbenutzerzugriff deckt sie zahlreiche Anwendungsbereiche ab.\n\nMit über 48.500 Sternen auf GitHub spiegelt das Projekt das große Interesse der Community an flexiblen, in TypeScript entwickelten Open-Source-Schnittstellen wider.",
+            "context": "Das Projekt reagiert auf die Nachfrage nach souveränen, selbst gehosteten KI-Infrastrukturen, die kommerzielle Dienste und lokale Modelle in einer Benutzeroberfläche vereinen.",
+            "key_takeaways": [
+              "Einheitlicher Zugriff auf kommerzielle und lokale Modelle.",
+              "TypeScript-basierte Self-Hosted-Architektur mit über 48.500 GitHub-Sternen.",
+              "Umfangreiche Funktionen wie Agenten, Subagenten und Code-Interpreter."
+            ],
+            "highlights": [
+              "Open-Source- und Self-Hosted-KI-Plattform.",
+              "Integrierte Unterstützung für multimodales Chatten und Bildgenerierung."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18658,7 +18836,96 @@
     },
     "b79e12ae96f93647a6cf1142254dee2dde0bb44005c708b7f63c272e540a2c6f": {
       "fingerprint": "566c88718bc204f98928452005812effd2e95610fc86a1dd87c246d15dd9b1d2",
-      "retry_after": "2026-12-24T07:57:00.689929+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Lo stato del commercio agentico con Jan Čurn di Apify",
+            "summary": "In questo episodio, swyx conversa con Jan Čurn, cofondatore e CEO di Apify, per esplorare come il commercio agentico stia cambiando il pagamento e l'uso degli strumenti digitali. Vengono analizzati i compensi milionari ai creatori e l'interazione tra intelligenza artificiale e strumenti di scraping.",
+            "why_it_matters": "Comprendere come gli agenti autonomi gestiscono i pagamenti per le API e i servizi digitali offre una prospettiva concreta sull'evoluzione dell'economia delle macchine.",
+            "extended_analysis": "Il podcast affronta il tema dell'ascesa del commercio agentico, esaminando scenari pratici in cui un agente software deve decidere autonomamente di acquistare una chiamata API o un servizio di scraping per completare un compito.\n\nVengono discussi argomenti chiave come l'ingresso nel track MCP di AI Engineer, il funzionamento dei pagamenti automatici tramite x402 e Machine Payments Protocol, e la crescita dei compensi erogati da Apify ai suoi sviluppatori nel corso dell'ultimo anno.\n\nL'episodio offre spunti utili per capire la sostenibilità economica dei marketplace di strumenti per sviluppatori e le sfide legate alla gestione dei portafogli digitali per i sistemi autonomi.",
+            "context": "L'episodio si inserisce nel contesto della conferenza AI Engineer CODE, dove si analizzano le intersezioni tra ingegneria dell'intelligenza artificiale e mercati digitali automatizzati.",
+            "key_takeaways": [
+              "Apify ha registrato una crescita significativa nei pagamenti ai creatori, raggiungendo cifre milionarie.",
+              "Gli agenti software richiedono nuove modalità di pagamento e gestione del portafoglio per accedere ad API e strumenti.",
+              "Vengono esaminati protocolli come x402 e Machine Payments Protocol per la gestione delle transazioni tra macchine."
+            ],
+            "highlights": [
+              "Conversazione tra swyx e Jan Čurn, CEO di Apify.",
+              "Analisi dei pagamenti ai creatori e della gestione economica degli strumenti per agenti."
+            ]
+          },
+          "en": {
+            "title": "The State of Agentic Commerce with Jan Čurn of Apify",
+            "summary": "In this episode, swyx sits down with Apify cofounder and CEO Jan Čurn to explore how agentic commerce is transforming digital payments and tool usage. They discuss creator payouts and how AI agents handle transactions for APIs and web scrapers.",
+            "why_it_matters": "Understanding how autonomous agents handle payments for digital services offers a tangible look into the emerging economy of machine-to-machine transactions.",
+            "extended_analysis": "The podcast tackles the rise of agentic commerce by examining practical scenarios where a software agent autonomously decides to purchase an API call or a web scraper to complete a task. Key topics include Apify's creator payouts, joining the AI Engineer MCP track, and payment mechanics via protocols like x402 and the Machine Payments Protocol.\n\nThe discussion provides valuable insights into developer marketplaces, tool pricing strategies under uncertainty, and the infrastructure needed when an AI agent picks up the tab for digital tools.",
+            "context": "Recorded at AI Engineer CODE, the episode captures current industry discussions around integrating autonomous agents with developer tools and automated marketplaces.",
+            "key_takeaways": [
+              "Apify's payouts to developers grew significantly, reflecting increased activity on the platform.",
+              "AI agents introduce new requirements for automated wallets and machine-to-machine payment protocols.",
+              "Protocols like x402 and the Machine Payments Protocol facilitate transactions initiated by software agents."
+            ],
+            "highlights": [
+              "Interview with Jan Čurn, cofounder and CEO of Apify.",
+              "Exploration of agent payments, scraper pricing, and developer marketplaces."
+            ]
+          },
+          "es": {
+            "title": "El estado del comercio agéntico con Jan Čurn de Apify",
+            "summary": "En este episodio, swyx conversa con Jan Čurn, cofundador y CEO de Apify, para explorar cómo el comercio agéntico está transformando los pagos digitales y el uso de herramientas. Se analizan los pagos a creadores y cómo los agentes de IA gestionan transacciones de API.",
+            "why_it_matters": "Comprender cómo los agentes autónomos gestionan los pagos por servicios digitales ofrece una perspectiva concreta sobre la evolución de la economía de las máquinas.",
+            "extended_analysis": "El podcast aborda el auge del comercio agéntico examinando escenarios prácticos donde un agente de software debe decidir de forma autónoma adquirir una llamada API o un servicio de extracción de datos para completar una tarea.\n\nSe discuten temas clave como la integración en el track MCP de AI Engineer, el funcionamiento de los pagos automáticos mediante x402 y Machine Payments Protocol, y el crecimiento de los pagos realizados por Apify a sus desarrolladores.\n\nEl episodio ofrece claves útiles para entender la sostenibilidad económica de los mercados de herramientas y los retos asociados a la gestión de monederos digitales para sistemas autónomos.",
+            "context": "El episodio se registra en el contexto de AI Engineer CODE, analizando las intersecciones entre la ingeniería de inteligencia artificial y los mercados automatizados.",
+            "key_takeaways": [
+              "Apify experimentó un aumento sustancial en los pagos a creadores durante el último año.",
+              "Los agentes de software plantean la necesidad de nuevas soluciones de pago y monederos digitales.",
+              "Se examinan protocolos como x402 y Machine Payments Protocol para transacciones entre máquinas."
+            ],
+            "highlights": [
+              "Conversación entre swyx y Jan Čurn, CEO de Apify.",
+              "Análisis de pagos a creadores y transacciones gestionadas por agentes de IA."
+            ]
+          },
+          "zh-CN": {
+            "title": "Apify CEO Jan Čurn 谈智能体商务的现状",
+            "summary": "在本期节目中，swyx 与 Apify 联合创始人兼 CEO Jan Čurn 深入探讨了智能体商务如何改变数字支付与工具使用。节目讨论了面向开发者的收入分成以及人工智能代理如何为 API 和网页抓取工具支付费用。",
+            "why_it_matters": "了解自主智能体如何处理数字服务的支付，为我们观察机器间交易的新兴经济提供了一个切实的窗口。",
+            "extended_analysis": "播客探讨了智能体商务 (Agentic Commerce) 的崛起，剖析了软件智能体在完成任务时如何自主决定购买 API 调用或网页抓取服务的实际场景。讨论的核心议题包括 Apify 开发者收入的增长、AI Engineer MCP 赛道的应用，以及通过 x402 和机器支付协议 (Machine Payments Protocol) 实现的支付机制。\n\n本期节目为理解开发者市场、不确定性下的工具定价策略，以及当 AI 智能体需要为数字工具付费时所需的基础设施提供了有价值的见解。",
+            "context": "本期节目记录于 AI Engineer CODE 会议期间，聚焦于将自主智能体与开发者工具及自动化市场相结合的行业前沿讨论。",
+            "key_takeaways": [
+              "Apify 平台向开发者的支付额实现了显著增长。",
+              "AI 智能体对自动化钱包和机器间支付协议提出了新的需求。",
+              "探讨了 x402 和机器支付协议在处理软件智能体发起交易时的作用。"
+            ],
+            "highlights": [
+              "采访 Apify 联合创始人兼 CEO Jan Čurn。",
+              "探讨智能体支付、抓取工具定价及开发者市场。"
+            ]
+          },
+          "de": {
+            "title": "Der Stand des agentenbasierten Handels mit Jan Čurn von Apify",
+            "summary": "In dieser Episode spricht swyx mit Jan Čurn, Mitgründer und CEO von Apify, darüber, wie der agentenbasierte Handel digitale Zahlungen und die Nutzung von Tools verändert. Diskutiert werden Entwickler-Auszahlungen und wie KI-Agenten Transaktionen für APIs abwickeln.",
+            "why_it_matters": "Zu verstehen, wie autonome Agenten Zahlungen für digitale Dienste abwickeln, bietet einen konkreten Einblick in die aufstrebende Wirtschaft von Maschine-zu-Maschine-Transaktionen.",
+            "extended_analysis": "Der Podcast widmet sich dem Aufstieg des agentenbasierten Handels und beleuchtet praktische Szenarien, in denen ein Softwareagent eigenständig entscheidet, einen API-Aufruf oder einen Web-Scraper zu erwerben, um eine Aufgabe zu lösen. Zu den Hauptthemen gehören die Auszahlungen von Apify an Entwickler, die Integration in den AI Engineer MCP-Track sowie Zahlungsmechanismen über Protokolle wie x402 und das Machine Payments Protocol.\n\nDie Diskussion liefert wertvolle Einblicke in Entwickler-Marktplätze, Preisstrategien unter Unsicherheit und die Infrastruktur, die erforderlich ist, wenn ein KI-Agent die Bezahlung für digitale Werkzeuge übernimmt.",
+            "context": "Die Episode wurde im Rahmen der Konferenz AI Engineer CODE aufgenommen und greift aktuelle Branchendiskussionen zur Verknüpfung autonomer Agenten mit Entwicklertools auf.",
+            "key_takeaways": [
+              "Apifys Auszahlungen an Entwickler verzeichneten im Jahresvergleich ein starkes Wachstum.",
+              "KI-Agenten erfordern neue Ansätze für automatisierte Wallets und maschinelle Zahlungsprotokolle.",
+              "Protokolle wie x402 und das Machine Payments Protocol unterstützen Transaktionen von Softwareagenten."
+            ],
+            "highlights": [
+              "Interview mit Jan Čurn, Mitgründer und CEO von Apify.",
+              "Erörterung von Agentenzahlungen, Scraper-Preisen und Entwickler-Marktplätzen."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 45,
+        "editor_pick_reason": ""
+      }
     },
     "f8cad1ec7781743136944037ff655a1ff3dd4a96b0b0e021f3cc4a6bf3ca3447": {
       "fingerprint": "f80585d30a2e1028bfcb743f33617988fa8ff1378ffea3bc64e0e170b5ba0add",
@@ -20097,7 +20364,7 @@
     },
     "b256eb9c9ebcf467e5ccec4770fe13511cdc391462e42e651340d966bb8892cf": {
       "fingerprint": "f7b43262ca882155673a079d75e502004ad09b7415f74265bdd1046c51c497b3",
-      "retry_after": "2026-12-24T07:57:00.773017+00:00"
+      "retry_after": "2026-12-24T14:52:58.655039+00:00"
     },
     "e8f2a594592178f04f2a716cfe14b265e14b97eb89978e467e289fcd11746b27": {
       "fingerprint": "8fcbdb5414f049a8ed02c8bb81f95da5683c1e7f41bc3781055389bce45cf52f",
@@ -20199,7 +20466,7 @@
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 0,
+    "count": 3,
     "picks": 0
   }
 }
