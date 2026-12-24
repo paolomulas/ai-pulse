@@ -18245,87 +18245,87 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "c9b97cf54d44f6c88e57208a3b2a528020f8e17595af9b7f54373dd66249f390",
+      "fingerprint": "37e0741fffa9efaaa84f218f7c8bc7a3056fdbf4b6d2ac92531c9c33a6df13e7",
       "editorial": {
         "editorial": {
           "it": {
-            "title": "LibreChat: la piattaforma AI open source e self-hosted",
-            "summary": "LibreChat offre un accesso unificato a modelli avanzati come OpenAI, Claude, Gemini, DeepSeek e modelli locali attraverso una piattaforma open source e self-hosted in TypeScript.",
-            "why_it_matters": "Garantisce agli utenti il controllo totale dei propri dati e flussi di lavoro, integrando funzionalità avanzate come agenti, subagenti, MCP e strumenti di ricerca.",
-            "extended_analysis": "La piattaforma si posiziona come una soluzione completa per chi cerca un'alternativa flessibile e aperta per la gestione di molteplici intelligenze artificiali. Grazie al supporto per la generazione di immagini, la voce, la memoria e l'accesso multi-utente sicuro, risponde a diverse esigenze operative.\n\nNel panorama attuale dei progetti open source su GitHub, con oltre 48.500 stelle, LibreChat rappresenta un punto di riferimento per lo sviluppo e l'integrazione di strumenti basati su TypeScript orientati all'autonomia.",
-            "context": "Il progetto risponde alla crescente richiesta di infrastrutture AI self-hosted e aperte, permettendo l'utilizzo sia di servizi commerciali che di modelli locali in un unico ambiente.",
+            "title": "LibreChat: la piattaforma AI open-source e self-hosted",
+            "summary": "LibreChat si afferma come piattaforma AI open-source e self-hosted, offrendo un accesso unificato a modelli multipli tra cui OpenAI, Claude, Gemini, DeepSeek e modelli locali. La soluzione integra funzionalità avanzate tra cui agenti, subagenti, MCP, strumenti di interpretazione del codice e ricerca web.",
+            "why_it_matters": "Questa piattaforma offre agli utenti un controllo completo sui propri dati grazie a un accesso unificato e sicuro per più utenti, rispondendo alla crescente domanda di alternative self-hosted nel panorama dell'intelligenza artificiale.",
+            "extended_analysis": "Nel panorama tecnologico attuale, la gestione autonoma e sicura dei dati di intelligenza artificiale rappresenta una priorità crescente per sviluppatori e organizzazioni. LibreChat risponde a questa esigenza offrendo una piattaforma self-hosted basata su TypeScript che aggrega molteplici servizi e modelli in un'unica interfaccia coerente.\n\nLe funzionalità integrate, come la gestione di agenti e subagenti, la generazione di immagini e voce, e il supporto a strumenti come il code interpreter e la ricerca web, ampliano le possibilità d'uso senza dipendere da un unico fornitore. Monitorare l'evoluzione di questi strumenti open-source è essenziale per comprendere il futuro dell'adozione dell'AI aziendale e personale.",
+            "context": "Il progetto risponde alla crescente frammentazione dei servizi di intelligenza artificiale commerciali, offrendo un'infrastruttura centralizzata e controllabile direttamente dagli utenti finali o dai team di sviluppo.",
             "key_takeaways": [
-              "Accesso unificato a molteplici modelli commerciali e locali.",
-              "Architettura self-hosted basata su TypeScript con oltre 48.500 stelle su GitHub.",
-              "Inclusione di funzionalità avanzate come agenti, subagenti e strumenti di interpretazione del codice."
+              "Accesso unificato a molteplici provider di AI e modelli locali.",
+              "Architettura self-hosted con supporto per accessi multi-utente sicuri.",
+              "Integrazione di strumenti avanzati come agenti, MCP e interprete di codice."
             ],
             "highlights": [
-              "Piattaforma open source e self-hosted per l'accesso unificato all'IA.",
-              "Supporto per agenti, subagenti, MCP, Skills e Artifacts."
+              "Piattaforma open-source sviluppata in TypeScript.",
+              "Oltre 48.000 stelle su GitHub a dicembre 2026."
             ]
           },
           "en": {
             "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
-            "summary": "LibreChat provides unified access to OpenAI, Claude, Gemini, DeepSeek, and local models through a self-hosted, open-source TypeScript platform.",
-            "why_it_matters": "It grants users complete data control and flexible workflow management, featuring advanced capabilities like agents, subagents, MCP, and code interpretation.",
-            "extended_analysis": "The project serves as a comprehensive hub for interacting with diverse artificial intelligence services while maintaining local control. By supporting multimodal chat, voice, image generation, and secure multi-user access, it accommodates a broad range of deployment scenarios.\n\nWith over 48,500 stars on GitHub, LibreChat highlights the strong community demand for versatile, open-source interfaces that bridge proprietary models and local alternatives under a single roof.",
-            "context": "The platform addresses the need for sovereign, self-hosted AI solutions, enabling teams and individuals to manage multiple model providers within a unified interface.",
+            "summary": "LibreChat is an open-source, self-hosted AI platform delivering unified access to OpenAI, Claude, Gemini, DeepSeek, and local models. It features advanced capabilities like agents, subagents, MCP, Skills, Artifacts, code interpretation, and secure multi-user access.",
+            "why_it_matters": "It provides users with comprehensive control over their AI workflows and data privacy, combining multiple commercial and local models into a single, self-hosted interface.",
+            "extended_analysis": "As the demand for flexible and private artificial intelligence infrastructure grows, open-source solutions are becoming critical for developers and organizations. LibreChat addresses this by aggregating diverse foundational models and local alternatives under one unified platform built with TypeScript.\n\nBy incorporating complex features such as agent workflows, web search, memory, and code interpreters, the project bridges the gap between proprietary platforms and self-hosted autonomy. Observing how these open ecosystems evolve will be vital for future infrastructure planning.",
+            "context": "The platform addresses the need for centralized orchestration across disparate AI models while maintaining data sovereignty through self-hosting.",
             "key_takeaways": [
               "Unified access to major commercial models and local alternatives.",
-              "TypeScript-based self-hosted architecture with over 48,500 GitHub stars.",
-              "Rich feature set including agents, subagents, code interpretation, and web search."
+              "Secure multi-user self-hosted architecture.",
+              "Advanced tooling including agents, subagents, and Model Context Protocol."
             ],
             "highlights": [
-              "Open-source and self-hosted AI platform.",
-              "Built-in support for multimodal chat, voice, and image generation."
+              "Open-source repository implemented in TypeScript.",
+              "Surpassed 48,000 GitHub stars by December 2026."
             ]
           },
           "es": {
-            "title": "LibreChat: La plataforma de IA de código abierto y autohospedada",
-            "summary": "LibreChat ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales mediante una plataforma en TypeScript autohospedada y de código abierto.",
-            "why_it_matters": "Permite un control total de los datos y flujos de trabajo, integrando funciones avanzadas como agentes, subagentes, MCP y herramientas de interpretación de código.",
-            "extended_analysis": "La plataforma se presenta como una solución integral para gestionar múltiples modelos de inteligencia artificial bajo una infraestructura propia. Con características como chat multimodal, voz, generación de imágenes y acceso multiusuario seguro, cubre un amplio espectro de necesidades operativas.\n\nRespaldado por más de 48.500 estrellas en GitHub, el proyecto demuestra el interés de la comunidad por alternativas abiertas y flexibles en el ecosistema de desarrollo en TypeScript.",
-            "context": "El proyecto responde a la demanda de herramientas de IA independientes y autohospedadas, facilitando la combinación de servicios comerciales y modelos locales.",
+            "title": "LibreChat: La plataforma de IA de código abierto y autoalojada",
+            "summary": "LibreChat se presenta como una plataforma de IA de código abierto y autoalojada que ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales. Incluye características avanzadas como agentes, subagentes, MCP, intérprete de código y acceso multiusuario seguro.",
+            "why_it_matters": "Ofrece a los usuarios control total sobre su infraestructura de inteligencia artificial y privacidad de datos, centralizando múltiples proveedores y modelos locales en una sola interfaz.",
+            "extended_analysis": "Ante la creciente necesidad de soberanía sobre los datos y flexibilidad operativa, las soluciones de código abierto autohospedadas cobran gran relevancia. LibreChat agrupa diversos modelos y herramientas avanzadas en un entorno unificado basado en TypeScript.\n\nLa inclusión de capacidades como agentes, búsqueda web, memoria y generación de contenido multimedia permite a los equipos gestionar flujos de trabajo complejos de manera independiente. Seguir el desarrollo de este ecosistema resulta clave para entender el futuro del despliegue de IA.",
+            "context": "El proyecto surge para simplificar la interacción con múltiples inteligencias artificiales mediante una arquitectura centralizada y privada.",
             "key_takeaways": [
-              "Acceso unificado a diversos modelos comerciales y locales.",
-              "Arquitectura autohospedada en TypeScript con más de 48.500 estrellas en GitHub.",
-              "Soporte para agentes, subagentes, búsqueda web y generación de contenido."
+              "Acceso unificado a múltiples servicios y modelos locales.",
+              "Arquitectura autoalojada con gestión segura de múltiples usuarios.",
+              "Soporte integrado para agentes, subagentes y herramientas técnicas."
             ],
             "highlights": [
-              "Plataforma de código abierto y autohospedada.",
-              "Funcionalidades avanzadas de agentes, memoria y acceso multiusuario."
+              "Desarrollado principalmente en TypeScript.",
+              "Más de 48.000 estrellas en GitHub hasta diciembre de 2026."
             ]
           },
           "zh-CN": {
-            "title": "LibreChat：开源且可自托管的AI平台",
-            "summary": "LibreChat是一个基于TypeScript构建的开源、自托管AI平台，提供对OpenAI、Claude、Gemini、DeepSeek及本地模型的统一访问。",
-            "why_it_matters": "它赋予用户对数据和工作流的完全控制权，同时集成了智能体、子智能体、MCP、代码解释器和网络搜索等高级功能。",
-            "extended_analysis": "该平台为管理多种人工智能服务提供了一个综合且灵活的解决方案。通过支持多模态聊天、语音、图像生成以及安全的多用户访问，它满足了多样化的部署需求。\n\n在GitHub上获得超过48,500颗星标的LibreChat，体现了开发者社区对开源、自主可控的AI接口方案的持续关注与认可。",
-            "context": "该项目迎合了市场对自主托管和开放式AI基础设施的需求，使用户能够在单一界面中无缝调用商业API与本地运行的模型。",
+            "title": "LibreChat：开源且自托管的AI聚合平台",
+            "summary": "LibreChat 是一个开源且自托管的 AI 平台，提供对 OpenAI、Claude、Gemini、DeepSeek 及本地模型的统一访问。它集成了智能体、子智能体、MCP、代码解释器、网页搜索及安全的科学多用户访问功能。",
+            "why_it_matters": "它通过将多个主流和本地模型整合至单一自托管界面中，为用户提供了对 AI 工作流和数据隐私的全面控制权。",
+            "extended_analysis": "随着对灵活且私密的 AI 基础设施需求不断增长，开源自托管方案对开发者和组织愈发重要。LibreChat 基于 TypeScript 构建，将多样化的底层模型与本地替代方案聚合在同一平台下。\n\n通过引入智能体、网页搜索、记忆和代码解释器等复杂功能，该项目在专有平台与自托管自主权之间架起桥梁。观察这些开源生态系统的演变对于未来的技术规划至关重要。",
+            "context": "该项目旨在解决多模型碎片化问题，通过自托管架构为终端用户和开发团队提供集中化且可控的交互环境。",
             "key_takeaways": [
-              "统一访问主流商业模型与本地模型。",
-              "基于TypeScript的自托管架构，在GitHub拥有超过48,500星标。",
-              "内置智能体、子智能体、代码解释器及网络搜索等丰富功能。"
+              "统一访问各大商业 AI 模型与本地模型。",
+              "支持安全多用户访问的自托管架构。",
+              "集成智能体、MCP 及代码解释器等高级工具。"
             ],
             "highlights": [
-              "开源且可自托管的AI平台。",
-              "支持多模态聊天、语音及图像生成功能。"
+              "基于 TypeScript 开发的开源项目。",
+              "截至2026年12月在 GitHub 上获得超过48,000颗星。"
             ]
           },
           "de": {
-            "title": "LibreChat: Die Open-Source- und Self-Hosted-KI-Plattform",
-            "summary": "LibreChat bietet einen einheitlichen Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle über eine selbst gehostete Open-Source-Plattform.",
-            "why_it_matters": "Es gibt Benutzern die vollständige Kontrolle über Daten und Workflows und integriert erweiterte Funktionen wie Agenten, Subagenten, MCP und Web-Suche.",
-            "extended_analysis": "Die Plattform positioniert sich als umfassende Lösung für die Verwaltung verschiedener Künstlicher Intelligenzen in einer selbst kontrollierten Umgebung. Mit Unterstützung für multimodales Chatten, Sprache, Bildgenerierung und sicheren Mehrbenutzerzugriff deckt sie zahlreiche Anwendungsbereiche ab.\n\nMit über 48.500 Sternen auf GitHub spiegelt das Projekt das große Interesse der Community an flexiblen, in TypeScript entwickelten Open-Source-Schnittstellen wider.",
-            "context": "Das Projekt reagiert auf die Nachfrage nach souveränen, selbst gehosteten KI-Infrastrukturen, die kommerzielle Dienste und lokale Modelle in einer Benutzeroberfläche vereinen.",
+            "title": "LibreChat: Die Open-Source und Self-Hosted AI-Plattform",
+            "summary": "LibreChat ist eine Open-Source- und Self-Hosted-KI-Plattform, die einen einheitlichen Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle ermöglicht. Sie bietet fortschrittliche Funktionen wie Agenten, Subagenten, MCP, Code-Interpreter und sicheren Mehrbenutzerzugriff.",
+            "why_it_matters": "Die Plattform gibt Anwendern die vollständige Kontrolle über ihre Daten und KI-Workflows zurück, indem sie kommerzielle und lokale Modelle in einer einzigen, selbst gehosteten Oberfläche zusammenführt.",
+            "extended_analysis": "In einer Zeit, in der Datenschutz und Flexibilität bei der KI-Nutzung an Bedeutung gewinnen, bieten Open-Source-Lösungen eine wertvolle Alternative zu proprietären Diensten. LibreChat vereint verschiedene Basismodelle und lokale Alternativen in einer TypeScript-basierten Anwendung.\n\nDurch die Integration von Agenten-Workflows, Websuche, Speicher und Code-Interpretation können komplexe Aufgaben unabhängig abgewickelt werden. Die Weiterentwicklung solcher Open-Source-Projekte ist entscheidend für zukünftige Infrastrukturentscheidungen.",
+            "context": "Das Projekt adressiert die Fragmentierung verschiedener KI-Dienste und bietet eine zentralisierte, datenschutzfreundliche Infrastruktur für Einzelpersonen und Teams.",
             "key_takeaways": [
-              "Einheitlicher Zugriff auf kommerzielle und lokale Modelle.",
-              "TypeScript-basierte Self-Hosted-Architektur mit über 48.500 GitHub-Sternen.",
-              "Umfangreiche Funktionen wie Agenten, Subagenten und Code-Interpreter."
+              "Einheitlicher Zugriff auf verschiedene kommerzielle und lokale Modelle.",
+              "Self-Hosted-Architektur mit sicherem Multi-User-Support.",
+              "Integrierte Werkzeuge wie Agenten, Subagenten und Code-Interpreter."
             ],
             "highlights": [
-              "Open-Source- und Self-Hosted-KI-Plattform.",
-              "Integrierte Unterstützung für multimodales Chatten und Bildgenerierung."
+              "Open-Source-Repository implementiert in TypeScript.",
+              "Über 48.000 GitHub-Sterne bis Dezember 2026."
             ]
           }
         },
@@ -18333,7 +18333,7 @@
         "editorial_status": "verified",
         "editorial_model": "gemini-3.5-flash-lite",
         "editorial_version": 4,
-        "relevance_score": 75,
+        "relevance_score": 65,
         "editor_pick_reason": ""
       }
     },
@@ -19875,7 +19875,96 @@
     },
     "2bd16db4d55b08098bf1b0f7dddf861f53bdf2b9e325c0167a054cb2d6dd1868": {
       "fingerprint": "b42932c4fbe3b6146c75d2f5d72a6ae9f3530b328a0c0b80a15c376ce29860f1",
-      "retry_after": "2026-12-24T03:20:17.998177+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Una GPU per la biologia: Adrian Veres e Sam Sinai di Dyno Therapeutics",
+            "summary": "In questo episodio di AI for Science, Brandon Anderson e RJ Honicky incontrano Adrian Veres e Sam Sinai di Dyno Therapeutics per esplorare come l'intelligenza artificiale affronti le sfide della somministrazione di medicinali genetici.",
+            "why_it_matters": "Comprendere come i modelli di IA possano ottimizzare la ricerca biologica e la somministrazione di terapie offre spunti cruciali sull'evoluzione futura della medicina genetica.",
+            "extended_analysis": "Adrian Veres e Sam Sinai discutono del loro lavoro a Dyno Therapeutics, paragonando il laboratorio a una GPU e affrontando il problema dell'allineamento tra i dati di laboratorio e l'efficacia nei pazienti. L'episodio esamina il valore degli esperimenti falliti e la collaborazione con Anthropic.\n\nVengono inoltre analizzati i limiti dei benchmark biologici attuali e il concetto di 'agenzia genetica' per i pazienti e le loro famiglie, offrendo una panoramica approfondita sul futuro delle terapie geniche.",
+            "context": "Il settore della biologia computazionale cerca di integrare l'apprendimento automatico per accelerare la scoperta e lo sviluppo di trattamenti medici mirati.",
+            "key_takeaways": [
+              "Il valore dei fallimenti sperimentali nell'addestramento dei modelli.",
+              "Il parallelismo tra il laboratorio di Dyno e una GPU.",
+              "L'importanza di superare il divario tra studi animali ed efficacia umana."
+            ],
+            "highlights": [
+              "Ospiti: Adrian Veres (CSO) e Sam Sinai (Head of Machine Learning) di Dyno Therapeutics.",
+              "Conduttori: Brandon Anderson e RJ Honicky."
+            ]
+          },
+          "en": {
+            "title": "A GPU for Biology with Adrian Veres and Sam Sinai",
+            "summary": "Brandon Anderson and RJ Honicky host Adrian Veres and Sam Sinai from Dyno Therapeutics to discuss how AI models aim to optimize the delivery of genetic medicines and accelerate biological research.",
+            "why_it_matters": "Exploring how artificial intelligence tackles delivery challenges in gene therapy provides essential perspective on modern computational biology and clinical relevance.",
+            "extended_analysis": "The conversation explores the intersection of machine learning and biotechnology at Dyno Therapeutics, featuring cofounders Adrian Veres and Sam Sinai. They discuss experimental design, failure analysis, and the alignment problem between lab predictions and patient outcomes.\n\nThe episode also touches upon animal studies, the Anthropic collaboration, and what genetic agency could mean for patients, highlighting the remaining hurdles for AI agents in scientific workflows.",
+            "context": "Computational biology relies increasingly on machine learning architectures to model complex biological systems and streamline wet-lab experimentation.",
+            "key_takeaways": [
+              "How machine learning models are applied to genetic medicine delivery.",
+              "The significance of analyzing failed experiments alongside successful hits.",
+              "Framing human relevance and translational challenges as an alignment problem."
+            ],
+            "highlights": [
+              "Guests include cofounders Adrian Veres and Sam Sinai of Dyno Therapeutics.",
+              "Hosted by Brandon Anderson and RJ Honicky on Latent Space."
+            ]
+          },
+          "es": {
+            "title": "Una GPU para la biología con Adrian Veres y Sam Sinai",
+            "summary": "Brandon Anderson y RJ Honicky conversan con Adrian Veres y Sam Sinai de Dyno Therapeutics sobre el uso de la inteligencia artificial para resolver los retos de entrega en la medicina genética.",
+            "why_it_matters": "Analizar cómo los modelos de IA abordan la complejidad biológica ayuda a entender el futuro de la investigación terapéutica y su traducción clínica.",
+            "extended_analysis": "En este episodio, los cofundadores de Dyno Therapeutics, Adrian Veres y Sam Sinai, explican su enfoque sobre la administración de medicamentos genéticos. Comparan su laboratorio con una GPU y debaten sobre el problema de alinear los resultados de laboratorio con los datos en pacientes humanos.\n\nLa charla también aborda la colaboración con Anthropic, los límites de los estudios en animales y el significado de la 'agencia genética' para los pacientes.",
+            "context": "La intersección entre la computación y la biología busca transformar la manera en que se diseñan y entregan las terapias genéticas avanzadas.",
+            "key_takeaways": [
+              "El papel de los experimentos fallidos en la mejora de los modelos.",
+              "La analogía del laboratorio como una GPU para la experimentación en paralelo.",
+              "El desafío de alinear las predicciones de laboratorio con la realidad clínica."
+            ],
+            "highlights": [
+              "Participan Adrian Veres y Sam Sinai, cofundadores de Dyno Therapeutics.",
+              "Presentado por Brandon Anderson y RJ Honicky."
+            ]
+          },
+          "zh-CN": {
+            "title": "面向生物学的 GPU：对话 Adrian Veres 与 Sam Sinai",
+            "summary": "本期节目中，Brandon Anderson 和 RJ Honicky 邀请 Dyno Therapeutics 的创始人 Adrian Veres 与 Sam Sinai，探讨人工智能如何优化基因药物的递送研究。",
+            "why_it_matters": "了解机器学习模型如何应用于生物医学递送挑战，对评估计算生物学的最新进展具有重要意义。",
+            "extended_analysis": "节目深入探讨了 Dyno Therapeutics 如何通过并行实验来优化基因疗法。联合创始人 Adrian Veres 和 Sam Sinai 分别讨论了实验室与 GPU 的类比，以及将实验室预测转化为患者实际疗效时面临的对齐问题。\n\n此外，访谈还涉及与 Anthropic 的合作、动物研究的局限性，以及科学代理在未来医疗中扮演的角色。",
+            "context": "计算生物学正借助机器学习加速药物发现，致力于解决基因治疗中的关键递送难题。",
+            "key_takeaways": [
+              "失败实验数据在模型优化中的重要价值。",
+              "将实验室比作 GPU 的并行实验理念。",
+              "将实验室预测与患者实际疗效相对齐的挑战。"
+            ],
+            "highlights": [
+              "嘉宾：Dyno Therapeutics 创始人 Adrian Veres 与 Sam Sinai。",
+              "主持：Brandon Anderson 与 RJ Honicky。"
+            ]
+          },
+          "de": {
+            "title": "Eine GPU für die Biologie: Adrian Veres und Sam Sinai",
+            "summary": "Brandon Anderson und RJ Honicky sprechen mit Adrian Veres und Sam Sinai von Dyno Therapeutics über den Einsatz von KI zur Bewältigung von Herausforderungen bei der Genmedizin.",
+            "why_it_matters": "Die Untersuchung, wie KI-Modelle biologische Forschung beschleunigen und Verabreichungsprobleme lösen, bietet wertvolle Einblicke in die moderne Biotechnologie.",
+            "extended_analysis": "Die Mitbegründer von Dyno Therapeutics, Adrian Veres und Sam Sinai, diskutieren über die Parallelen zwischen ihrem Labor und einer GPU sowie über das Alignment-Problem zwischen Laborergebnissen und Patientenreaktionen. Dabei wird beleuchtet, welchen Wert fehlgeschlagene Experimente für die Modellentwicklung haben.\n\nZudem werden Themen wie Tierstudien, die Anthropic-Kollaboration und die Bedeutung von Genetik für Patienten und deren Familien besprochen.",
+            "context": "Die Verbindung von maschinellem Lernen und Biotechnologie zielt darauf ab, die Entdeckung und Verabreichung neuartiger Therapien zu revolutionieren.",
+            "key_takeaways": [
+              "Die Bedeutung fehlgeschlagener Experimente für den Lernprozess von Modellen.",
+              "Die Analogie des Labors als parallele Recheneinheit (GPU).",
+              "Herausforderungen bei der Übertragung von Labordaten auf den menschlichen Organismus."
+            ],
+            "highlights": [
+              "Zu Gast sind Adrian Veres und Sam Sinai von Dyno Therapeutics.",
+              "Moderiert von Brandon Anderson und RJ Honicky."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 45,
+        "editor_pick_reason": ""
+      }
     },
     "cc41896e390f7538be73fb875d06feacdefa868ab6af54b0287247282fd52a0d": {
       "fingerprint": "7c1e772000c0d6900410cebf41179f57f9d02deef8182bec1af8e5f850dc07d9",
@@ -20364,7 +20453,7 @@
     },
     "b256eb9c9ebcf467e5ccec4770fe13511cdc391462e42e651340d966bb8892cf": {
       "fingerprint": "f7b43262ca882155673a079d75e502004ad09b7415f74265bdd1046c51c497b3",
-      "retry_after": "2026-12-24T14:52:58.655039+00:00"
+      "retry_after": "2026-12-24T22:30:45.648551+00:00"
     },
     "e8f2a594592178f04f2a716cfe14b265e14b97eb89978e467e289fcd11746b27": {
       "fingerprint": "8fcbdb5414f049a8ed02c8bb81f95da5683c1e7f41bc3781055389bce45cf52f",
@@ -20462,11 +20551,104 @@
     "654d34ad4d4de377653f6ac443d412168aca72d3dc40fd03b63ad61bd6b1442a": {
       "fingerprint": "82283dc90cf38a821cdf86b881383686b773a644f8278b87e3cdb453894bdf96",
       "retry_after": "2026-12-24T03:20:18.056177+00:00"
+    },
+    "2387c8857ccde354707e1afe8dadfc51632e2aa7655307625785511e05645ace": {
+      "fingerprint": "b3d3399c533b4102bddd90543030fbd83145c8531d65f8ea101a463f39f52bfd",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "OpenAI: aggiornamenti su ricerca, prodotti e sicurezza",
+            "summary": "La pagina ufficiale di OpenAI presenta una panoramica aggiornata delle iniziative di ricerca, sviluppo prodotto e sicurezza, evidenziando l'obiettivo a lungo termine di sviluppare sistemi in grado di risolvere problemi di livello umano.",
+            "why_it_matters": "Monitorare gli aggiornamenti ufficiali di OpenAI permette di osservare l'evoluzione dei prodotti commerciali e delle direzioni di ricerca nel campo dell'intelligenza artificiale.",
+            "extended_analysis": "La piattaforma mette in luce una vasta gamma di attività che spaziano dai modelli avanzati e dalle soluzioni aziendali fino alle pubblicazioni scientifiche e agli aggiornamenti sulla sicurezza.\n\nTali informazioni offrono una panoramica strutturata sullo stato attuale delle tecnologie e sulle aree prioritarie di sviluppo dell'organizzazione.",
+            "context": "OpenAI continua a sviluppare e distribuire modelli di intelligenza artificiale per svariati settori, bilanciando l'innovazione commerciale con la ricerca fondamentale sull'intelligenza generale.",
+            "key_takeaways": [
+              "Panoramica aggiornata dei prodotti e delle linee di ricerca di OpenAI.",
+              "Attenzione costante agli aspetti di sicurezza e all'allineamento dei modelli.",
+              "Applicazioni dell'intelligenza artificiale in ambito scientifico e aziendale."
+            ],
+            "highlights": [
+              "Presentazione di nuovi rilasci e aggiornamenti di ricerca.",
+              "Riferimenti alle iniziative di sicurezza e ai casi di studio aziendali."
+            ]
+          },
+          "en": {
+            "title": "OpenAI Research, Products, and Deployment Updates",
+            "summary": "OpenAI's official portal provides a comprehensive view of recent research releases, product updates, and safety alignment documentation, reflecting ongoing work toward human-level problem solving systems.",
+            "why_it_matters": "Tracking official releases helps industry observers understand the practical deployment trajectory and research priorities of a major AI developer.",
+            "extended_analysis": "The portal aggregates various developments ranging from specialized enterprise tools and model updates to academic research papers and safety governance announcements.\n\nThis broad index highlights how commercial applications and foundational science evolve concurrently within the organization.",
+            "context": "The organization continues to expand its ecosystem of models and business solutions while addressing technical and safety challenges in artificial intelligence.",
+            "key_takeaways": [
+              "Centralized index of recent product releases and research papers.",
+              "Ongoing emphasis on safety case methodologies and alignment.",
+              "Diverse enterprise and scientific use cases highlighted."
+            ],
+            "highlights": [
+              "Updated listings for research and product announcements.",
+              "Direct access to enterprise solutions and safety resources."
+            ]
+          },
+          "es": {
+            "title": "Actualizaciones de investigación, productos y despliegue de OpenAI",
+            "summary": "El portal oficial de OpenAI ofrece una visión general de las recientes publicaciones de investigación, actualizaciones de productos y documentos de seguridad, destacando su objetivo hacia sistemas con capacidad de nivel humano.",
+            "why_it_matters": "Seguir los canales oficiales permite comprender la dirección comercial y técnica de los principales desarrollos en inteligencia artificial.",
+            "extended_analysis": "La plataforma recopila múltiples iniciativas que van desde herramientas empresariales hasta investigaciones científicas y actualizaciones sobre seguridad y alineación.\n\nEsta estructura refleja el esfuerzo continuo por equilibrar el lanzamiento de productos con la investigación fundamental.",
+            "context": "OpenAI mantiene un desarrollo constante de tecnologías aplicadas a diversos sectores, combinando el despliegue comercial con la investigación teórica.",
+            "key_takeaways": [
+              "Acceso centralizado a las novedades de investigación y productos.",
+              "Enfoque continuo en la seguridad y las directrices de alineación.",
+              "Ejemplos de adopción y casos de uso en el ámbito empresarial."
+            ],
+            "highlights": [
+              "Nuevos anuncios sobre despliegues y proyectos de investigación.",
+              "Recursos y documentación sobre seguridad y gobernanza."
+            ]
+          },
+          "zh-CN": {
+            "title": "OpenAI 研究、产品与部署动态更新",
+            "summary": "OpenAI 官方页面展示了最新的研究成果、产品更新以及安全治理进展，重申了致力于实现可解决人类级别问题的人工智能系统的长期愿景。",
+            "why_it_matters": "关注官方动态有助于了解主流人工智能机构在产品落地与基础研究方面的最新进展和方向。",
+            "extended_analysis": "该平台汇总了从企业级产品、模型更新到学术研究和安全公告的各类信息，呈现了其技术生态的多样性。\n\n这些公开信息反映了商业化应用与前沿科学研究并行的发展格局。",
+            "context": "OpenAI 持续推进各类人工智能模型的研发与行业应用，同时在技术部署中注重安全性与对齐研究。",
+            "key_takeaways": [
+              "集中展示了最新的产品发布与研究论文。",
+              "持续强调安全治理与对齐方法论。",
+              "涵盖企业解决方案与科学研究应用。"
+            ],
+            "highlights": [
+              "更新了研发与产品发布的索引信息。",
+              "提供安全资源与企业应用案例支持。"
+            ]
+          },
+          "de": {
+            "title": "Aktualisierungen zu OpenAI-Forschung, Produkten und Bereitstellung",
+            "summary": "Das offizielle Portal von OpenAI bietet eine Übersicht aktueller Forschungsveröffentlichungen, Produktupdates und Sicherheitsdokumente, die den Weg zu Systemen für menschenähnliche Problemlösungen aufzeigen.",
+            "why_it_matters": "Die Verfolgung offizieller Updates hilft dabei, die kommerzielle Ausrichtung und die Forschungsschwerpunkte führender KI-Entwickler nachzuvollziehen.",
+            "extended_analysis": "Die Plattform bündelt verschiedene Entwicklungen von Unternehmensanwendungen und Modellupdates bis hin zu wissenschaftlichen Veröffentlichungen und Sicherheitsankündigungen.\n\nDiese Struktur verdeutlicht, wie technologische Neuerungen und grundlegende Forschung parallel vorangetrieben werden.",
+            "context": "OpenAI entwickelt kontinuierlich KI-Modelle und Geschäftslösungen weiter und adressiert dabei sowohl praktische Bereitstellungen als auch fundamentale Sicherheitsfragen.",
+            "key_takeaways": [
+              "Zentrale Übersicht aktueller Produktveröffentlichungen und Forschungsarbeiten.",
+              "Fortlaufender Schwerpunkt auf Sicherheitskonzepte und Modellausrichtung.",
+              "Einblicke in unternehmerische und wissenschaftliche Anwendungsbereiche."
+            ],
+            "highlights": [
+              "Aktualisierte Verzeichnisse für Forschungs- und Produktankündigungen.",
+              "Zugriff auf Sicherheitsressourcen und Unternehmenslösungen."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 35,
+        "editor_pick_reason": ""
+      }
     }
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 3,
+    "count": 6,
     "picks": 0
   }
 }
