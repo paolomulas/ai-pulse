@@ -18156,8 +18156,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "64cbe1c01896e1e4094898d78facc0d11780a69ab76525798c3731481344d4d8",
-      "retry_after": "2026-12-24T03:20:18.168649+00:00"
+      "fingerprint": "dce56f32f8d6f82f3c038a9e934c5e12b4c9e414e949b295a2436578e771024f",
+      "retry_after": "2026-12-24T07:57:00.911216+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -18658,7 +18658,7 @@
     },
     "b79e12ae96f93647a6cf1142254dee2dde0bb44005c708b7f63c272e540a2c6f": {
       "fingerprint": "566c88718bc204f98928452005812effd2e95610fc86a1dd87c246d15dd9b1d2",
-      "retry_after": "2026-12-23T21:49:33.070029+00:00"
+      "retry_after": "2026-12-24T07:57:00.689929+00:00"
     },
     "f8cad1ec7781743136944037ff655a1ff3dd4a96b0b0e021f3cc4a6bf3ca3447": {
       "fingerprint": "f80585d30a2e1028bfcb743f33617988fa8ff1378ffea3bc64e0e170b5ba0add",
@@ -20081,7 +20081,7 @@
     },
     "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8": {
       "fingerprint": "9fa340d3ec4fc06064ac23bfa65676a8c47df1bd0fc71a68a6e37697bdd2f35f",
-      "retry_after": "2026-12-20T05:34:21.264998+00:00"
+      "retry_after": "2026-12-24T07:57:00.840155+00:00"
     },
     "426d0015ac9915237d670771b8358e1381d0be7482963a410ca2abd077a2e9fd": {
       "fingerprint": "d66290c652840f2214586eeb72c2f956a9b926ae36073c9777148b4aae0e5c8a",
@@ -20097,7 +20097,7 @@
     },
     "b256eb9c9ebcf467e5ccec4770fe13511cdc391462e42e651340d966bb8892cf": {
       "fingerprint": "f7b43262ca882155673a079d75e502004ad09b7415f74265bdd1046c51c497b3",
-      "retry_after": "2026-12-23T21:49:33.124204+00:00"
+      "retry_after": "2026-12-24T07:57:00.773017+00:00"
     },
     "e8f2a594592178f04f2a716cfe14b265e14b97eb89978e467e289fcd11746b27": {
       "fingerprint": "8fcbdb5414f049a8ed02c8bb81f95da5683c1e7f41bc3781055389bce45cf52f",
@@ -20198,8 +20198,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-23",
-    "count": 2,
+    "date": "2026-12-24",
+    "count": 0,
     "picks": 0
   }
 }
