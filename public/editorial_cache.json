@@ -17957,8 +17957,8 @@
       "retry_after": "2026-12-01T05:43:53.659500+00:00"
     },
     "b19f62aeb044f9fe741a5195d380d89ec6f391918c8ccead6276282e8ac8936f": {
-      "fingerprint": "1e7764e8ff2c93adf9d63176ec5b8e9576187e3501788d33404084e7e47c5a0c",
-      "retry_after": "2026-12-01T18:16:51.432387+00:00"
+      "fingerprint": "262f5f32a95f91386dc36c8f621b925a2ff2406911556051e3455596c554eb35",
+      "retry_after": "2026-12-25T07:52:06.051342+00:00"
     },
     "f8fa148f77fbefe84c677d10ebd98eb81b72ce287a691d5b733311a5c05ba752": {
       "fingerprint": "cff2139c87bb689377792123427654dc54dc090d9aadaf93b8a6f0a47b727782",
@@ -18245,8 +18245,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "4ec552a5abbc3950383d34f2d08e9e9ecc4e707c1e2d125f3c393d4a601f0b72",
-      "retry_after": "2026-12-25T03:35:00.027108+00:00"
+      "fingerprint": "96950df2d6f1878682b716c2269e213efdb63df00c8a62d80e26e93ccf7703c4",
+      "retry_after": "2026-12-25T07:52:06.142866+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -20364,7 +20364,7 @@
     },
     "b256eb9c9ebcf467e5ccec4770fe13511cdc391462e42e651340d966bb8892cf": {
       "fingerprint": "f7b43262ca882155673a079d75e502004ad09b7415f74265bdd1046c51c497b3",
-      "retry_after": "2026-12-24T22:30:45.648551+00:00"
+      "retry_after": "2026-12-25T07:52:05.860942+00:00"
     },
     "e8f2a594592178f04f2a716cfe14b265e14b97eb89978e467e289fcd11746b27": {
       "fingerprint": "8fcbdb5414f049a8ed02c8bb81f95da5683c1e7f41bc3781055389bce45cf52f",
@@ -20563,11 +20563,15 @@
     "c9dcf326a7384121de6b84a74e6cc4542b74ae5662948d9889021fab6cc8401f": {
       "fingerprint": "0a28cf978fc9f42a8d80bc1d8c8e9cbb2f1b741376e1e604ec84bbb288686cb3",
       "retry_after": "2026-12-25T03:34:59.959261+00:00"
+    },
+    "0e22d903f4b1962074e08a4f68d0536d39019b467aa8bb2643e44e7fbb4ef3bc": {
+      "fingerprint": "97b5ff6a6d27ad1bbeab115ec74dbc4f41516bb45518f5a257845f3578d2a129",
+      "retry_after": "2026-12-25T07:52:05.976835+00:00"
     }
   },
   "daily": {
-    "date": "2026-12-24",
-    "count": 6,
+    "date": "2026-12-25",
+    "count": 0,
     "picks": 0
   }
 }
