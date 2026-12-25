@@ -18334,87 +18334,87 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "a455b1d0959fa8da9a82ee841f0d36dbfd45a105641481af18a3f061f20f9d2b",
+      "fingerprint": "b17c8641d036306964fa318bb68c8c0e5cb3008aeb7e45947624a87f9e243677",
       "editorial": {
         "editorial": {
           "it": {
-            "title": "LibreChat: la piattaforma AI open-source unificata",
-            "summary": "LibreChat è una piattaforma AI open-source e auto-ospitata che offre accesso unificato a modelli multipli tra cui OpenAI, Claude, Gemini, DeepSeek e modelli locali. Il progetto integra funzionalità avanzate come agenti, subagenti, MCP, interprete di codice e ricerca web.",
-            "why_it_matters": "Offrire un accesso centralizzato, sicuro e multi-utente a diverse tecnologie AI in un'unica interfaccia open-source semplifica l'adozione e la gestione dei modelli per sviluppatori e organizzazioni.",
-            "extended_analysis": "La piattaforma si posiziona come uno strumento versatile per chi desidera gestire l'interazione con l'intelligenza artificiale mantenendo il controllo sui propri dati grazie alla natura self-hosted. Le specifiche tecniche includono supporto multimodale, generazione di voce e immagini, oltre a funzionalità di memoria e chat programmate.\n\nIl progetto continua a raccogliere interesse nella community degli sviluppatori, superando le 48.500 stelle su GitHub. Nelle prossime fasi sarà fondamentale osservare l'evoluzione delle integrazioni e della sicurezza multi-utente.",
-            "context": "Nel panorama attuale delle tecnologie AI, la necessità di combinare modelli proprietari e open-source in ambienti controllati e sicuri è in costante crescita tra gli sviluppatori.",
+            "title": "LibreChat: la piattaforma AI open-source e self-hosted",
+            "summary": "LibreChat si conferma un punto di riferimento tra le piattaforme AI open-source e self-hosted, offrendo accesso unificato a OpenAI, Claude, Gemini, DeepSeek e modelli locali. Il progetto integra funzionalità avanzate tra cui agenti, subagenti, interprete di codice e ricerca web.",
+            "why_it_matters": "La piattaforma offre agli utenti e alle organizzazioni un controllo completo sui propri dati e un accesso flessibile a molteplici ecosistemi di intelligenza artificiale tramite un'unica interfaccia sicura.",
+            "extended_analysis": "Sviluppato in TypeScript e forte di un'ampia community su GitHub, LibreChat risponde alla crescente esigenza di soluzioni self-hosted nel panorama dell'intelligenza artificiale. La disponibilità di strumenti complessi come subagenti, memoria e canali dedicati consente di configurare flussi di lavoro articolati senza dipendere da un unico fornitore.\n\nNel contesto attuale, in cui la privacy e la sovranità dei dati aziendali sono prioritarie, l'approccio unificato della piattaforma riduce la frammentazione tecnologica. Gli sviluppatori e gli utenti avanzati possono combinare modelli commerciali e open-source locali a seconda delle specifiche necessità operative.\n\nSarà importante monitorare l'evoluzione delle integrazioni future, in particolare per quanto riguarda i protocolli di comunicazione degli agenti e la gestione delle capacità multimodali all'interno dell'ambiente self-hosted.",
+            "context": "Il panorama dei software open-source per l'intelligenza artificiale sta registrando una forte crescita, guidata dalla richiesta di alternative flessibili e orientate alla privacy rispetto ai servizi proprietari basati unicamente sul cloud.",
             "key_takeaways": [
-              "Piattaforma AI open-source e auto-ospitata.",
-              "Accesso unificato a OpenAI, Claude, Gemini, DeepSeek e modelli locali.",
-              "Include agenti, subagenti, MCP, Skills, Artifacts e interprete di codice."
+              "Accesso unificato a molteplici modelli commerciali e locali.",
+              "Architettura self-hosted orientata alla sicurezza e alla multi-utenza.",
+              "Inclusione di funzionalità avanzate come agenti, subagenti e interprete di codice."
             ],
             "highlights": [
-              "Sviluppato in TypeScript con oltre 48.500 stelle su GitHub.",
-              "Supporto per chat multimodale, generazione di voce e immagini."
+              "Piattaforma open-source sviluppata in TypeScript.",
+              "Supporta OpenAI, Claude, Gemini, DeepSeek e modelli locali."
             ]
           },
           "en": {
-            "title": "LibreChat: The Unified Open-Source AI Platform",
-            "summary": "LibreChat is an open-source, self-hosted AI platform providing unified access to OpenAI, Claude, Gemini, DeepSeek, local models, and more. It features advanced capabilities including agents, subagents, MCP, skills, artifacts, and a code interpreter.",
-            "why_it_matters": "Centralizing access to multiple AI models in a single, self-hosted environment gives users flexibility and control over their data, bridging proprietary and local technologies.",
-            "extended_analysis": "Designed for secure multi-user access, LibreChat incorporates extensive collaboration and productivity tools such as web search, memory, projects, scheduled chats, and agent channels. It also supports multimodal chat alongside voice and image generation.\n\nWith over 48,500 GitHub stars, the TypeScript-based project reflects strong community adoption. Observers should watch how its ecosystem of agents and protocol integrations evolves over time.",
-            "context": "As the AI ecosystem diversifies across proprietary APIs and open-source local models, developers increasingly seek flexible, unified interfaces that respect data privacy.",
+            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
+            "summary": "LibreChat provides a unified, self-hosted open-source AI platform featuring access to major models like OpenAI, Claude, Gemini, and DeepSeek, alongside local alternatives. It equips users with advanced tools including agents, subagents, MCP, skills, and code interpretation.",
+            "why_it_matters": "It gives individuals and organizations centralized control over multiple AI ecosystems while maintaining data privacy through a secure, self-hosted environment.",
+            "extended_analysis": "Built with TypeScript, LibreChat addresses the demand for modular and sovereign AI tooling by combining multiple vendor APIs and local models into a single interface. Features like web search, memory, artifacts, and multi-user access make it suitable for both individual power users and collaborative teams.\n\nAs organizations seek to avoid vendor lock-in and protect sensitive workflows, self-hosted orchestration layers have become increasingly critical. LibreChat bridges the gap between commercial model intelligence and local execution security.\n\nFuture developments will likely focus on expanding agentic capabilities and refining multi-model interactions within self-hosted architectures.",
+            "context": "The open-source AI ecosystem is expanding rapidly as developers look for transparent, customizable alternatives to proprietary cloud services.",
             "key_takeaways": [
-              "Open-source and self-hosted unified AI platform.",
-              "Unified integration for major frontier models and local alternatives.",
-              "Advanced feature set featuring agents, MCP, artifacts, and code interpreter."
+              "Centralized access to diverse commercial and local AI models.",
+              "Secure, self-hosted architecture supporting multiple users.",
+              "Rich feature set including agents, code execution, and web search."
             ],
             "highlights": [
-              "Built with TypeScript and hosted on GitHub.",
-              "Features secure multi-user access and multimodal capabilities."
+              "Open-source TypeScript repository.",
+              "Integrated support for agents, subagents, and memory."
             ]
           },
           "es": {
-            "title": "LibreChat: La plataforma de IA de código abierto unificada",
-            "summary": "LibreChat es una plataforma de IA de código abierto y autohospedada que ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales. Incluye agentes, subagentes, MCP, intérprete de código y funciones de búsqueda web.",
-            "why_it_matters": "Proporcionar una interfaz centralizada para múltiples tecnologías de IA bajo un control de autohospedaje ayuda a los usuarios a gestionar modelos heterogéneos de manera segura.",
-            "extended_analysis": "La herramienta integra capacidades avanzadas como artefactos, habilidades, canales de agentes, chat multimodal y generación de voz e imagen. Su arquitectura está pensada para ofrecer acceso multiusuario seguro.\n\nEl proyecto en TypeScript cuenta con más de 48.500 estrellas en GitHub, demostrando un sólido respaldo de la comunidad de desarrolladores. Conviene seguir de cerca la evolución de sus funciones y extensiones.",
-            "context": "La demanda de interfaces unificadas que permitan alternar entre modelos comerciales y locales sin comprometer la privacidad es una tendencia clave en el desarrollo de software actual.",
+            "title": "LibreChat: La plataforma de IA abierta y autohospedada",
+            "summary": "LibreChat ofrece una plataforma de inteligencia artificial de código abierto y autohospedada que unifica el acceso a OpenAI, Claude, Gemini, DeepSeek y modelos locales. La herramienta incluye agentes, subagentes, intérprete de código y funciones de búsqueda web.",
+            "why_it_matters": "Permite a los usuarios y equipos centralizar múltiples proveedores de IA bajo una interfaz segura y controlada de forma local, protegiendo la privacidad de los datos.",
+            "extended_analysis": "Desarrollado en TypeScript, este proyecto responde a la necesidad de contar con infraestructuras de IA flexibles y libres de ataduras a un único proveedor. Al integrar memoria, artefactos y capacidades de ejecución de código, amplía las posibilidades de uso más allá de un simple chat conversacional.\n\nEn un entorno donde la soberanía tecnológica cobra relevancia, las soluciones autohospedadas facilitan la adopción de tecnologías avanzadas manteniendo el control total de la infraestructura.\n\nConviene seguir de cerca la evolución de sus capacidades orientadas a agentes y la integración de nuevos modelos en el ecosistema.",
+            "context": "El interés por las herramientas de IA autohospedadas y de código abierto crece a medida que aumentan las exigencias de privacidad y personalización en el desarrollo tecnológico.",
             "key_takeaways": [
-              "Plataforma de IA de código abierto y autohospedada.",
-              "Acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales.",
-              "Soporte para agentes, subagentes, MCP e intérprete de código."
+              "Acceso unificado a modelos comerciales y locales.",
+              "Entorno autohospedado con soporte multiusuario seguro.",
+              "Incorporación de agentes, subagentes y herramientas de desarrollo."
             ],
             "highlights": [
-              "Desarrollado en TypeScript con más de 48.500 estrellas en GitHub.",
-              "Incluye acceso multiusuario seguro y funciones multimodales."
+              "Plataforma de código abierto basada en TypeScript.",
+              "Compatible con OpenAI, Claude, Gemini y DeepSeek."
             ]
           },
           "zh-CN": {
-            "title": "LibreChat：统一的开源自托管AI平台",
-            "summary": "LibreChat 是一个开源且可自托管的 AI 平台，提供对 OpenAI、Claude、Gemini、DeepSeek 及本地模型的统一访问。它集成了智能体、子智能体、MCP、代码解释器和网页搜索等先进功能。",
-            "why_it_matters": "通过单一的自托管界面集中访问多种 AI 模型，使用户能够在保持数据控制的同时灵活切换专有模型与本地模型。",
-            "extended_analysis": "该平台支持多模态聊天、语音及图像生成，并具备安全的多用户访问权限、记忆功能、项目管理和计划聊天。它旨在满足开发者在多样化 AI 环境中的协作与集成需求。\n\n该项目基于 TypeScript 开发，在 GitHub 上已获得超过 48,500 颗星。未来可持续关注其智能体生态和功能扩展的表现。",
-            "context": "在当前的 AI 技术环境中，开发人员和组织越来越需要灵活且统一的界面来管理和部署来自不同来源的模型。",
+            "title": "LibreChat：开源且支持自托管的AI平台",
+            "summary": "LibreChat 是一个开源且支持自托管的AI平台，为用户提供统一访问 OpenAI、Claude、Gemini、DeepSeek 及本地模型的通道。平台集成代理、子代理、代码解释器和网页搜索等丰富功能。",
+            "why_it_matters": "它为个人和组织提供了一个安全、可控的自托管环境，能够在单一界面中灵活管理多种主流及本地人工智能模型。",
+            "extended_analysis": "该项目使用 TypeScript 开发，旨在满足开发者对模块化和自主可控AI工具的需求。通过将多厂商API与本地模型整合，并提供网页搜索、记忆机制和多用户访问权限，它兼顾了灵活性与数据隐私。\n\n在当前注重数据安全与技术自主的背景下，自托管的AI平台为减少对单一云端服务的依赖提供了有效途径。开发者能够根据实际需求自由组合不同能力。\n\n未来值得关注其在智能代理协作以及本地多模态处理方面的持续演进。",
+            "context": "随着市场对数据隐私和定制化需求的提升，开源AI工具正成为连接商业模型与本地部署的重要桥梁。",
             "key_takeaways": [
-              "开源且可自托管的统一 AI 平台。",
-              "统一访问 OpenAI、Claude、Gemini、DeepSeek 及本地模型。",
-              "内置智能体、MCP、代码解释器和工件功能。"
+              "统一接入多个商业与本地AI模型。",
+              "面向多用户的安全自托管架构。",
+              "内置代理、代码执行和网页搜索等高级功能。"
             ],
             "highlights": [
-              "使用 TypeScript 编写，在 GitHub 拥有超过 48,500 星标。",
-              "支持多用户安全访问及多模态交互。"
+              "基于 TypeScript 开发的开源项目。",
+              "支持代理、子代理及多模态聊天功能。"
             ]
           },
           "de": {
-            "title": "LibreChat: Die vereinheitlichte Open-Source-AI-Plattform",
-            "summary": "LibreChat ist eine Open-Source- und selbst gehostete KI-Plattform, die einen einheitlichen Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle bietet. Sie umfasst Agenten, Subagenten, MCP, Code-Interpreter und Websuche.",
-            "why_it_matters": "Die Zentralisierung des Zugriffs auf verschiedene KI-Modelle in einer sicheren, selbst gehosteten Umgebung gibt Entwicklern die volle Kontrolle über ihre Daten und Workflows.",
-            "extended_analysis": "Die Plattform unterstützt multimodalen Chat, Sprach- und Bildgenerierung sowie Funktionen wie Artefakte, Fähigkeiten, geplante Chats und sicheren Mehrbenutzerzugriff. Damit positioniert sie sich als umfassende Lösung für die moderne KI-Interaktion.\n\nDas in TypeScript geschriebene Projekt verzeichnet über 48.500 GitHub-Sterne. Es lohnt sich, die Weiterentwicklung der Protokollintegrationen und Agentenfunktionen im Auge zu behalten.",
-            "context": "Angesichts der Vielzahl verfügbarer proprietärer und lokaler KI-Modelle wächst der Bedarf an flexiblen, vereinheitlichten Benutzeroberflächen im Open-Source-Bereich.",
+            "title": "LibreChat: Die Open-Source- und Self-Hosted-KI-Plattform",
+            "summary": "LibreChat bietet eine einheitliche, selbst gehostete Open-Source-KI-Plattform mit Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle. Die Software umfasst Agenten, Subagenten, Code-Interpreter, Websuche und eine sichere Mehrbenutzerverwaltung.",
+            "why_it_matters": "Die Plattform ermöglicht Organisationen und Anwendern die zentrale Steuerung verschiedener KI-Ökosysteme bei gleichzeitiger Wahrung der Datensouveränität durch eine selbst gehostete Umgebung.",
+            "extended_analysis": "Das in TypeScript entwickelte Projekt adressiert die Nachfrage nach flexibler und datenschutzkonformer KI-Infrastruktur. Durch die Kombination verschiedener Modell-APIs und lokaler Alternativen in einer Oberfläche entfällt die Fragmentierung bei der Nutzung unterschiedlicher Anbieter.\n\nIn einer Zeit, in der die Kontrolle über sensible Daten und Workflows an Bedeutung gewinnt, bieten selbst gehostete Plattformen eine wichtige Alternative zu reinen Cloud-Diensten.\n\nEs bleibt zu beobachten, wie sich die agentenbasierten Funktionen und die Integration weiterer lokaler Modelle in zukünftigen Updates entwickeln.",
+            "context": "Das Segment der Open-Source-KI-Software wächst kontinuierlich, da Entwickler nach transparenten, anpassbaren Alternativen zu proprietären Cloud-Diensten suchen.",
             "key_takeaways": [
-              "Open-Source und selbst gehostete KI-Plattform.",
-              "Einheitlicher Zugriff auf führende und lokale Sprachmodelle.",
-              "Erweiterter Funktionsumfang mit Agenten, MCP und Code-Interpreter."
+              "Zentraler Zugriff auf kommerzielle und lokale KI-Modelle.",
+              "Sichere Self-Hosting-Architektur mit Mehrbenutzerunterstützung.",
+              "Erweiterte Funktionen wie Agenten, Websuche und Code-Ausführung."
             ],
             "highlights": [
-              "Entwickelt mit TypeScript und auf GitHub gehostet.",
-              "Bietet sicheren Mehrbenutzerzugriff und multimodale Unterstützung."
+              "Open-Source-Repository in TypeScript.",
+              "Unterstützt OpenAI, Claude, Gemini, DeepSeek und lokale Modelle."
             ]
           }
         },
@@ -18422,7 +18422,7 @@
         "editorial_status": "verified",
         "editorial_model": "gemini-3.5-flash-lite",
         "editorial_version": 4,
-        "relevance_score": 65,
+        "relevance_score": 75,
         "editor_pick_reason": ""
       }
     },
@@ -20336,7 +20336,7 @@
     },
     "bf2ba4383ffb375e21ac806cae47a74abf6853b7212a93b9bcce6eda2107f28e": {
       "fingerprint": "12db382ce65e36ac2e1946edaee7678564a74e0b3d05841947e27dc4efb41d9e",
-      "retry_after": "2026-12-25T03:34:59.995899+00:00"
+      "retry_after": "2026-12-25T22:36:36.964199+00:00"
     },
     "050531955e6e3c091bb9e2093e4002c8cec62b2c54de2c82d61a738e44a25eb0": {
       "fingerprint": "d809ce8d31be8e4f9c01844e8cc7f54cd27d673279325cc577a0963d98d687b1",
@@ -20542,7 +20542,96 @@
     },
     "b256eb9c9ebcf467e5ccec4770fe13511cdc391462e42e651340d966bb8892cf": {
       "fingerprint": "f7b43262ca882155673a079d75e502004ad09b7415f74265bdd1046c51c497b3",
-      "retry_after": "2026-12-25T07:52:05.860942+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Valutazioni multi-agente in tempo reale con Kemal El Moujahid",
+            "summary": "In questo episodio esploriamo la valutazione dei modelli di intelligenza artificiale di frontiera in mondi multi-agente in tempo reale. Ospite della puntata è Kemal El Moujahid, co-fondatore e CEO di Kradle.",
+            "why_it_matters": "Comprendere come valutare e far crescere intelligenze artificiali indipendenti in ambienti complessi e dinamici è cruciale per il futuro dello sviluppo dei modelli di frontiera.",
+            "extended_analysis": "Il podcast The Cognitive Revolution ospita Kemal El Moujahid per discutere di Kradle, una public benefit corporation focalizzata sulla valutazione delle IA in ambienti multi-agente in tempo reale. L'episodio esamina il lancio recente del benchmark KradleBench.\n\nL'analisi si concentra sulle sfide legate alla misurazione delle capacità dei sistemi avanzati quando operano in contesti interattivi e dinamici, offrendo uno sguardo sulle metodologie emergenti per lo sviluppo di intelligenze artificiali indipendenti.",
+            "context": "Il panorama dell'intelligenza artificiale richiede strumenti di valutazione sempre più sofisticati per i modelli di frontiera, superando i test tradizionali verso simulazioni interattive e multi-agente.",
+            "key_takeaways": [
+              "Esame delle valutazioni multi-agente in tempo reale con Kemal El Moujahid.",
+              "Presentazione del benchmark KradleBench per i modelli di frontiera.",
+              "Discussione sullo sviluppo e la valutazione di intelligenze artificiali indipendenti."
+            ],
+            "highlights": [
+              "Ospite Kemal El Moujahid, co-fondatore e CEO di Kradle.",
+              "Discussione sul lancio del benchmark KradleBench."
+            ]
+          },
+          "en": {
+            "title": "Multi-Agent Real-Time Evals & Independent AIs with Kemal El Moujahid",
+            "summary": "This episode explores frontier AI model evaluation in multi-agent real-time environments. The host speaks with Kemal El Moujahid, co-founder and CEO of Kradle.",
+            "why_it_matters": "Understanding how to evaluate and raise independent AIs in complex, dynamic multi-agent worlds is vital for the advancement of frontier models.",
+            "extended_analysis": "The Cognitive Revolution features Kemal El Moujahid discussing Kradle, a public benefit corporation evaluating frontier AI models in multi-agent real-time worlds. The conversation covers the recent launch of KradleBench.\n\nThe episode provides insights into the methodologies required to test advanced AI systems as they operate in interactive environments, highlighting current industry approaches to independent artificial intelligence.",
+            "context": "As AI models advance, traditional static benchmarks are increasingly complemented by dynamic, multi-agent evaluations that test real-world interactive capabilities.",
+            "key_takeaways": [
+              "Insights into multi-agent real-time evaluations from Kradle CEO Kemal El Moujahid.",
+              "Overview of the newly launched KradleBench benchmark for frontier models.",
+              "Discussion on raising independent artificial intelligence systems."
+            ],
+            "highlights": [
+              "Features guest Kemal El Moujahid, co-founder and CEO of Kradle.",
+              "Explores the KradleBench benchmark highlighting frontier models."
+            ]
+          },
+          "es": {
+            "title": "Evaluaciones multiagente en tiempo real con Kemal El Moujahid",
+            "summary": "Este episodio explora la evaluación de modelos de IA de frontera en entornos multiagente en tiempo real. El invitado es Kemal El Moujahid, cofundador y CEO de Kradle.",
+            "why_it_matters": "Comprender cómo evaluar y criar IA independientes en mundos complejos y dinámicos es fundamental para el avance de los modelos de frontera.",
+            "extended_analysis": "El podcast The Cognitive Revolution entrevista a Kemal El Moujahid para debatir sobre Kradle, una corporación de beneficio público centrada en evaluar modelos de IA de frontera en mundos multiagente en tiempo real. La charla aborda el lanzamiento de KradleBench.\n\nEl episodio ofrece una perspectiva sobre los desafíos de medir las capacidades de los sistemas avanzados en escenarios interactivos dinámicos.",
+            "context": "El desarrollo de la inteligencia artificial exige metodologías de evaluación más complejas que vayan más allá de las pruebas estáticas tradicionales hacia entornos interactivos.",
+            "key_takeaways": [
+              "Análisis de las evaluaciones multiagente en tiempo real con Kemal El Moujahid.",
+              "Presentación del benchmark KradleBench para modelos de frontera.",
+              "Debate sobre la evolución y evaluación de sistemas de IA independientes."
+            ],
+            "highlights": [
+              "Invitado Kemal El Moujahid, cofundador y CEO de Kradle.",
+              "Debate sobre el lanzamiento de KradleBench."
+            ]
+          },
+          "zh-CN": {
+            "title": "多智能体实时评估与独立人工智能：对话 Kemal El Moujahid",
+            "summary": "本期节目探讨了前沿人工智能模型在多智能体实时环境中的评估方法。节目邀请了 Kradle 联合创始人兼首席执行官 Kemal El Moujahid 做客。",
+            "why_it_matters": "了解如何在复杂动态的多智能体世界中评估和培育独立人工智能，对于前沿模型的进一步发展至关重要。",
+            "extended_analysis": "播客《The Cognitive Revolution》邀请 Kemal El Moujahid 讨论了 Kradle，这是一家致力于在多智能体实时环境中评估前沿人工智能模型的公益公司。对话重点探讨了 KradleBench 基准测试的近期发布。\n\n本期内容揭示了在交互式场景中测试先进 AI 系统所需的评估方法，为理解独立人工智能的发展提供了行业视角。",
+            "context": "随着人工智能模型的不断进步，传统的静态基准测试正逐渐转向能够测试真实交互能力的多智能体动态评估。",
+            "key_takeaways": [
+              "探讨多智能体实时评估与独立人工智能的发展。",
+              "介绍针对前沿模型的 KradleBench 基准测试。",
+              "听取 Kradle 创始人关于行业评估方法的见解。"
+            ],
+            "highlights": [
+              "特邀嘉宾为 Kradle 联合创始人兼 CEO Kemal El Moujahid。",
+              "讨论了 KradleBench 基准测试的发布。"
+            ]
+          },
+          "de": {
+            "title": "Echtzeit-Multi-Agenten-Evaluierungen mit Kemal El Moujahid",
+            "summary": "Diese Episode beleuchtet die Evaluierung von KI-Grenzmodellen in Echtzeit-Multi-Agenten-Welten. Zu Gast ist Kemal El Moujahid, Mitgründer und CEO von Kradle.",
+            "why_it_matters": "Zu verstehen, wie man unabhängige KIs in komplexen, dynamischen Umgebungen bewertet und fördert, ist entscheidend für die Weiterentwicklung von Grenzmodellen.",
+            "extended_analysis": "Der Podcast The Cognitive Revolution spricht mit Kemal El Moujahid über Kradle, ein gemeinnütziges Unternehmen, das KI-Grenzmodelle in Multi-Agenten-Echtzeitwelten evaluiert. Im Mittelpunkt steht das neu eingeführte KradleBench-Benchmark.\n\nDie Episode gibt Einblicke in die Methoden zur Messung der Fähigkeiten moderner KI-Systeme in interaktiven Szenarien und beleuchtet aktuelle Ansätze zur Entwicklung unabhängiger Künstlicher Intelligenz.",
+            "context": "Die rasante Entwicklung von KI-Modellen erfordert fortschrittliche Evaluierungsmethoden, die über statische Tests hinausgehen und dynamische, interaktive Umgebungen einbeziehen.",
+            "key_takeaways": [
+              "Einblicke in Multi-Agenten-Echtzeittests mit Kemal El Moujahid.",
+              "Überblick über das neu gestartete KradleBench-Benchmark.",
+              "Diskussion über die Entwicklung und Evaluierung unabhängiger KIs."
+            ],
+            "highlights": [
+              "Gast ist Kemal El Moujahid, Mitgründer und CEO von Kradle.",
+              "Besprechung des KradleBench-Benchmarks für Grenzmodelle."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 35,
+        "editor_pick_reason": ""
+      }
     },
     "e8f2a594592178f04f2a716cfe14b265e14b97eb89978e467e289fcd11746b27": {
       "fingerprint": "8fcbdb5414f049a8ed02c8bb81f95da5683c1e7f41bc3781055389bce45cf52f",
@@ -20829,7 +20918,7 @@
     },
     "c9dcf326a7384121de6b84a74e6cc4542b74ae5662948d9889021fab6cc8401f": {
       "fingerprint": "0a28cf978fc9f42a8d80bc1d8c8e9cbb2f1b741376e1e604ec84bbb288686cb3",
-      "retry_after": "2026-12-25T15:01:51.807369+00:00"
+      "retry_after": "2026-12-25T22:36:23.579879+00:00"
     },
     "0e22d903f4b1962074e08a4f68d0536d39019b467aa8bb2643e44e7fbb4ef3bc": {
       "fingerprint": "97b5ff6a6d27ad1bbeab115ec74dbc4f41516bb45518f5a257845f3578d2a129",
@@ -20838,7 +20927,7 @@
   },
   "daily": {
     "date": "2026-12-25",
-    "count": 3,
+    "count": 5,
     "picks": 1
   }
 }
