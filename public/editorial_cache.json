@@ -16790,7 +16790,96 @@
     },
     "e19fbb75eb44457e4dbe61ac0c57dd698fc70ccefdd1c171e2f4db8584de6c3d": {
       "fingerprint": "1611fe0fa53e4d0fc8d47eb056ea79ccd5fdb5fcec2f26c2c6c7067f149353b2",
-      "retry_after": "2026-12-18T23:59:22.051077+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "OpenAI annuncia GPT-5.6: la nuova famiglia di modelli di frontiera",
+            "summary": "OpenAI ha lanciato ufficialmente la famiglia di modelli GPT-5.6, introducendo il modello di punta Sol, il bilanciato Terra e l'economico Luna. L'annuncio promette maggiore intelligenza per ogni token e un miglior rapporto prestazioni-prezzo per carichi di lavoro complessi.",
+            "why_it_matters": "La serie GPT-5.6 introduce nuove opzioni come l'impostazione ultra per coordinare agenti multipli e punta a migliorare l'efficienza economica e le prestazioni in programmazione, scienza e sicurezza.",
+            "extended_analysis": "La nuova famiglia di modelli comprende varianti ottimizzate per diversi livelli di costo e complessità, tra cui Luna e Terra, oltre al modello di punta Sol. Secondo quanto dichiarato, Sol offre risultati avanzati nella programmazione e nel lavoro di conoscenza, superando precedenti valutazioni con un minore consumo di token.\n\nL'aggiornamento include anche modifiche successive ai listini API e riduzioni di prezzo comunicate nell'estate 2026. L'attenzione si sposta ora sulla verifica pratica di queste prestazioni e sull'adozione effettiva da parte degli sviluppatori nei flussi di lavoro aziendali.",
+            "context": "Il rilascio riflette la continua evoluzione dei modelli linguistici di grandi dimensioni verso un'maggiore efficienza economica e capacità di esecuzione autonoma tramite agenti in svariati settori industriali.",
+            "key_takeaways": [
+              "Lancio della famiglia GPT-5.6 con i modelli Sol, Terra e Luna.",
+              "Introduzione della modalità ultra per coordinare agenti paralleli.",
+              "Riduzioni di prezzo e adeguamenti dei listini API annunciati successivamente al lancio."
+            ],
+            "highlights": [
+              "GPT-5.6 Sol è il nuovo modello di punta per compiti complessi.",
+              "Il sistema integra protezioni e controlli di sicurezza avanzati."
+            ]
+          },
+          "en": {
+            "title": "OpenAI Introduces GPT-5.6: Frontier Intelligence and Efficiency",
+            "summary": "OpenAI has launched the GPT-5.6 model family into general availability, featuring the flagship Sol model alongside Terra and Luna. The release focuses on delivering more intelligence per token and stronger performance across coding, science, and knowledge work.",
+            "why_it_matters": "GPT-5.6 aims to lower total operating costs while offering advanced reasoning and multi-agent coordination capabilities for demanding professional workflows.",
+            "extended_analysis": "The GPT-5.6 lineup introduces specific variants designed to balance capability and cost, ranging from the highly efficient Luna to the robust Sol flagship. OpenAI also highlighted an 'ultra' setting meant to orchestrate multiple agents across parallel workstreams for complex tasks.\n\nSubsequent pricing updates in mid-2026 reduced costs for several variants in the lineup. Developers and enterprises will now evaluate how these models perform in production environments compared to existing alternatives.",
+            "context": "The release highlights the industry-wide push toward balancing frontier-level model intelligence with strict cost controls and improved execution speeds for automated agent tasks.",
+            "key_takeaways": [
+              "General availability of GPT-5.6 featuring Sol, Terra, and Luna.",
+              "Introduction of the ultra setting for multi-agent parallel workflows.",
+              "API and credit pricing adjustments implemented following the launch."
+            ],
+            "highlights": [
+              "Sol achieves strong benchmark scores while utilizing fewer tokens.",
+              "Enhanced safety guardrails tested through human red teaming and automated evaluations."
+            ]
+          },
+          "es": {
+            "title": "OpenAI presenta GPT-5.6: Inteligencia de frontera y eficiencia",
+            "summary": "OpenAI ha lanzado oficialmente la familia de modelos GPT-5.6, que incluye el modelo principal Sol, junto con Terra y Luna. La propuesta busca ofrecer mayor inteligencia por token y un rendimiento optimizado para programación, ciencia y trabajo de conocimiento.",
+            "why_it_matters": "La nueva serie busca reducir los costes operativos generales al tiempo que introduce capacidades avanzadas de razonamiento y coordinación de agentes múltiples.",
+            "extended_analysis": "La gama GPT-5.6 incluye opciones adaptadas a diferentes necesidades de coste y rendimiento, desde el eficiente Luna hasta el modelo insignia Sol. OpenAI también ha incorporado una configuración 'ultra' orientada a coordinar múltiples agentes en paralelo para resolver tareas complejas.\n\nDurante los meses posteriores al lanzamiento inicial, se implementaron ajustes a la baja en los precios de las API para varios modelos de la familia. El foco se centra ahora en la adopción por parte de los desarrolladores y el rendimiento práctico en entornos reales.",
+            "context": "Este lanzamiento refleja la tendencia actual en la industria de la inteligencia artificial hacia modelos más económicos, rápidos y capaces de gestionar flujos de trabajo profesionales prolongados.",
+            "key_takeaways": [
+              "Lanzamiento general de la familia GPT-5.6: Sol, Terra y Luna.",
+              "Incorporación del modo ultra para flujos de trabajo con múltiples agentes.",
+              "Reducciones de precios en las API anunciadas tras el despliegue inicial."
+            ],
+            "highlights": [
+              "Sol destaca en tareas de programación y razonamiento técnico.",
+              "Se han integrado salvaguardas mejoradas contra usos no deseados."
+            ]
+          },
+          "zh-CN": {
+            "title": "OpenAI 发布 GPT-5.6：兼顾前沿智能与运行效率",
+            "summary": "OpenAI 正式推出了 GPT-5.6 模型家族，包含旗舰模型 Sol、均衡型模型 Terra 以及高性价比模型 Luna。该系列旨在通过更高的每令牌智能效率，为编程、科研和复杂知识工作提供更强性能。",
+            "why_it_matters": "GPT-5.6 旨在降低总体使用成本，同时引入多智能体并行协作等功能，以应对严苛的专业工作流。",
+            "extended_analysis": "GPT-5.6 系列针对不同的成本与性能需求进行了划分，从经济实用的 Luna 到定位旗舰的 Sol。OpenAI 还推出了最高能力设置 ultra，可协调多个智能体跨并行工作流处理复杂任务。\n\n在发布后数周内，官方对部分 API 价格进行了下调。开发者与企业用户接下来将关注这些模型在实际生产环境中的表现与经济性。\n\n背景信息：此次发布展现了人工智能行业在追求前沿性能的同时，对降低成本和提升多智能体任务执行效率的持续投入。",
+            "context": "此次发布展现了人工智能行业在追求前沿性能的同时，对降低成本和提升多智能体任务执行效率的持续投入。",
+            "key_takeaways": [
+              "GPT-5.6 系列全面上市，包含 Sol、Terra 和 Luna。",
+              "引入 ultra 设置以支持多智能体并行工作流。",
+              "发布后调整并降低了相关 API 的定价。"
+            ],
+            "highlights": [
+              "旗舰模型 Sol 在多项基准测试中表现优异。",
+              "配备了经红队测试与自动化评估的增强安全防护机制。"
+            ]
+          },
+          "de": {
+            "title": "OpenAI stellt GPT-5.6 vor: Spitzenintelligenz und Effizienz",
+            "summary": "OpenAI hat die Modellfamilie GPT-5.6 veröffentlicht, bestehend aus dem Flaggschiff Sol, dem ausgeglichenen Modell Terra und der kosteneffizienten Variante Luna. Der Fokus liegt auf mehr Intelligenz pro Token und optimierter Leistung für Programmierung und Wissensarbeit.",
+            "why_it_matters": "Die neue Modellserie zielt darauf ab, die Betriebskosten zu senken und gleichzeitig fortschrittliche Funktionen für komplexe, agentenbasierte Arbeitsabläufe bereitzustellen.",
+            "extended_analysis": "Die GPT-5.6-Reihe bietet verschiedene Optionen zur Balance von Kosten und Leistung, angeführt vom Flaggschiff Sol. Zudem wurde eine 'ultra'-Einstellung eingeführt, die mehrere Agenten in parallelen Workflows koordiniert, um anspruchsvolle Aufgaben zu beschleunigen.\n\nNach dem Start im Sommer 2026 folgten Preisanpassungen und Senkungen für die API-Nutzung. Anwender und Unternehmen prüfen nun, wie sich die Modelle in realen Produktionsumgebungen im Vergleich bewähren.\n\nKontext: Die Veröffentlichung unterstreicht den branchenweiten Trend, immer leistungsfähigere KI-Modelle wirtschaftlicher und für automatisierte Aufgaben zugänglicher zu machen.",
+            "context": "Die Veröffentlichung unterstreicht den branchenweiten Trend, immer leistungsfähigere KI-Modelle wirtschaftlicher und für automatisierte Aufgaben zugänglicher zu machen.",
+            "key_takeaways": [
+              "Verfügbarkeit der GPT-5.6-Modelle Sol, Terra und Luna.",
+              "Einführung des ultra-Modus für parallele Multi-Agenten-Workflows.",
+              "Preisnachlässe und Anpassungen der API-Tarife nach dem Start."
+            ],
+            "highlights": [
+              "Sol erzielt starke Ergebnisse in Programmierung und technischem Reasoning.",
+              "Umfangreiche Sicherheitsprüfungen und Schutzmechanismen wurden integriert."
+            ]
+          }
+        },
+        "editorial_level": "editors_pick",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 90,
+        "editor_pick_reason": "Rilascio di rilievo di una nuova famiglia di modelli di frontiera con ottimizzazioni di costo e architetturali."
+      }
     },
     "5341874158d4456a5c960451fe677bd04da960fbc11de657a14f586322700cd6": {
       "fingerprint": "648fb503b3d462655438c375b1ebe9016f9ec400db25230ea8ae7a5c80b0a6b8",
@@ -18245,8 +18334,97 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "96950df2d6f1878682b716c2269e213efdb63df00c8a62d80e26e93ccf7703c4",
-      "retry_after": "2026-12-25T07:52:06.142866+00:00"
+      "fingerprint": "a455b1d0959fa8da9a82ee841f0d36dbfd45a105641481af18a3f061f20f9d2b",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "LibreChat: la piattaforma AI open-source unificata",
+            "summary": "LibreChat è una piattaforma AI open-source e auto-ospitata che offre accesso unificato a modelli multipli tra cui OpenAI, Claude, Gemini, DeepSeek e modelli locali. Il progetto integra funzionalità avanzate come agenti, subagenti, MCP, interprete di codice e ricerca web.",
+            "why_it_matters": "Offrire un accesso centralizzato, sicuro e multi-utente a diverse tecnologie AI in un'unica interfaccia open-source semplifica l'adozione e la gestione dei modelli per sviluppatori e organizzazioni.",
+            "extended_analysis": "La piattaforma si posiziona come uno strumento versatile per chi desidera gestire l'interazione con l'intelligenza artificiale mantenendo il controllo sui propri dati grazie alla natura self-hosted. Le specifiche tecniche includono supporto multimodale, generazione di voce e immagini, oltre a funzionalità di memoria e chat programmate.\n\nIl progetto continua a raccogliere interesse nella community degli sviluppatori, superando le 48.500 stelle su GitHub. Nelle prossime fasi sarà fondamentale osservare l'evoluzione delle integrazioni e della sicurezza multi-utente.",
+            "context": "Nel panorama attuale delle tecnologie AI, la necessità di combinare modelli proprietari e open-source in ambienti controllati e sicuri è in costante crescita tra gli sviluppatori.",
+            "key_takeaways": [
+              "Piattaforma AI open-source e auto-ospitata.",
+              "Accesso unificato a OpenAI, Claude, Gemini, DeepSeek e modelli locali.",
+              "Include agenti, subagenti, MCP, Skills, Artifacts e interprete di codice."
+            ],
+            "highlights": [
+              "Sviluppato in TypeScript con oltre 48.500 stelle su GitHub.",
+              "Supporto per chat multimodale, generazione di voce e immagini."
+            ]
+          },
+          "en": {
+            "title": "LibreChat: The Unified Open-Source AI Platform",
+            "summary": "LibreChat is an open-source, self-hosted AI platform providing unified access to OpenAI, Claude, Gemini, DeepSeek, local models, and more. It features advanced capabilities including agents, subagents, MCP, skills, artifacts, and a code interpreter.",
+            "why_it_matters": "Centralizing access to multiple AI models in a single, self-hosted environment gives users flexibility and control over their data, bridging proprietary and local technologies.",
+            "extended_analysis": "Designed for secure multi-user access, LibreChat incorporates extensive collaboration and productivity tools such as web search, memory, projects, scheduled chats, and agent channels. It also supports multimodal chat alongside voice and image generation.\n\nWith over 48,500 GitHub stars, the TypeScript-based project reflects strong community adoption. Observers should watch how its ecosystem of agents and protocol integrations evolves over time.",
+            "context": "As the AI ecosystem diversifies across proprietary APIs and open-source local models, developers increasingly seek flexible, unified interfaces that respect data privacy.",
+            "key_takeaways": [
+              "Open-source and self-hosted unified AI platform.",
+              "Unified integration for major frontier models and local alternatives.",
+              "Advanced feature set featuring agents, MCP, artifacts, and code interpreter."
+            ],
+            "highlights": [
+              "Built with TypeScript and hosted on GitHub.",
+              "Features secure multi-user access and multimodal capabilities."
+            ]
+          },
+          "es": {
+            "title": "LibreChat: La plataforma de IA de código abierto unificada",
+            "summary": "LibreChat es una plataforma de IA de código abierto y autohospedada que ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales. Incluye agentes, subagentes, MCP, intérprete de código y funciones de búsqueda web.",
+            "why_it_matters": "Proporcionar una interfaz centralizada para múltiples tecnologías de IA bajo un control de autohospedaje ayuda a los usuarios a gestionar modelos heterogéneos de manera segura.",
+            "extended_analysis": "La herramienta integra capacidades avanzadas como artefactos, habilidades, canales de agentes, chat multimodal y generación de voz e imagen. Su arquitectura está pensada para ofrecer acceso multiusuario seguro.\n\nEl proyecto en TypeScript cuenta con más de 48.500 estrellas en GitHub, demostrando un sólido respaldo de la comunidad de desarrolladores. Conviene seguir de cerca la evolución de sus funciones y extensiones.",
+            "context": "La demanda de interfaces unificadas que permitan alternar entre modelos comerciales y locales sin comprometer la privacidad es una tendencia clave en el desarrollo de software actual.",
+            "key_takeaways": [
+              "Plataforma de IA de código abierto y autohospedada.",
+              "Acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales.",
+              "Soporte para agentes, subagentes, MCP e intérprete de código."
+            ],
+            "highlights": [
+              "Desarrollado en TypeScript con más de 48.500 estrellas en GitHub.",
+              "Incluye acceso multiusuario seguro y funciones multimodales."
+            ]
+          },
+          "zh-CN": {
+            "title": "LibreChat：统一的开源自托管AI平台",
+            "summary": "LibreChat 是一个开源且可自托管的 AI 平台，提供对 OpenAI、Claude、Gemini、DeepSeek 及本地模型的统一访问。它集成了智能体、子智能体、MCP、代码解释器和网页搜索等先进功能。",
+            "why_it_matters": "通过单一的自托管界面集中访问多种 AI 模型，使用户能够在保持数据控制的同时灵活切换专有模型与本地模型。",
+            "extended_analysis": "该平台支持多模态聊天、语音及图像生成，并具备安全的多用户访问权限、记忆功能、项目管理和计划聊天。它旨在满足开发者在多样化 AI 环境中的协作与集成需求。\n\n该项目基于 TypeScript 开发，在 GitHub 上已获得超过 48,500 颗星。未来可持续关注其智能体生态和功能扩展的表现。",
+            "context": "在当前的 AI 技术环境中，开发人员和组织越来越需要灵活且统一的界面来管理和部署来自不同来源的模型。",
+            "key_takeaways": [
+              "开源且可自托管的统一 AI 平台。",
+              "统一访问 OpenAI、Claude、Gemini、DeepSeek 及本地模型。",
+              "内置智能体、MCP、代码解释器和工件功能。"
+            ],
+            "highlights": [
+              "使用 TypeScript 编写，在 GitHub 拥有超过 48,500 星标。",
+              "支持多用户安全访问及多模态交互。"
+            ]
+          },
+          "de": {
+            "title": "LibreChat: Die vereinheitlichte Open-Source-AI-Plattform",
+            "summary": "LibreChat ist eine Open-Source- und selbst gehostete KI-Plattform, die einen einheitlichen Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle bietet. Sie umfasst Agenten, Subagenten, MCP, Code-Interpreter und Websuche.",
+            "why_it_matters": "Die Zentralisierung des Zugriffs auf verschiedene KI-Modelle in einer sicheren, selbst gehosteten Umgebung gibt Entwicklern die volle Kontrolle über ihre Daten und Workflows.",
+            "extended_analysis": "Die Plattform unterstützt multimodalen Chat, Sprach- und Bildgenerierung sowie Funktionen wie Artefakte, Fähigkeiten, geplante Chats und sicheren Mehrbenutzerzugriff. Damit positioniert sie sich als umfassende Lösung für die moderne KI-Interaktion.\n\nDas in TypeScript geschriebene Projekt verzeichnet über 48.500 GitHub-Sterne. Es lohnt sich, die Weiterentwicklung der Protokollintegrationen und Agentenfunktionen im Auge zu behalten.",
+            "context": "Angesichts der Vielzahl verfügbarer proprietärer und lokaler KI-Modelle wächst der Bedarf an flexiblen, vereinheitlichten Benutzeroberflächen im Open-Source-Bereich.",
+            "key_takeaways": [
+              "Open-Source und selbst gehostete KI-Plattform.",
+              "Einheitlicher Zugriff auf führende und lokale Sprachmodelle.",
+              "Erweiterter Funktionsumfang mit Agenten, MCP und Code-Interpreter."
+            ],
+            "highlights": [
+              "Entwickelt mit TypeScript und auf GitHub gehostet.",
+              "Bietet sicheren Mehrbenutzerzugriff und multimodale Unterstützung."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 65,
+        "editor_pick_reason": ""
+      }
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -20558,11 +20736,100 @@
     },
     "400c43012a8a70f13a0368cb7efc8a446e02c7d0960535987f0c55ecf979f9aa": {
       "fingerprint": "71d0222d9e86078c236a645c487c51e767395a442120911b1ca8f623b4a82900",
-      "retry_after": "2026-12-25T03:34:59.908312+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "AI Pulse: GPT-Ada, Anthropic e le idee di Rep. Liccardo",
+            "summary": "In questo episodio di AI Pulse esaminiamo le ultime novità del settore: il lancio di GPT-Ada da parte di OpenAI, descritto come una macchina di scoperta, i progressi di Anthropic verso la RSI e le proposte di regolamentazione del deputato Liccardo.",
+            "why_it_matters": "Comprendere le direzioni dei principali laboratori di IA e le riflessioni politiche aiuta a valutare l'evoluzione tecnologica e i suoi impatti futuri.",
+            "extended_analysis": "Il panorama dell'intelligenza artificiale continua a muoversi rapidamente con l'introduzione di nuovi modelli di frontiera come GPT-Ada di OpenAI. Secondo le segnalazioni interne, questo sistema si distingue per capacità che richiamano il concetto di macchina di scoperta, capace di superare precedenti benchmark ludici come il poker.\n\nParallelamente, l'attenzione si sposta sulle strategie di Anthropic in merito alla RSI e sulle richieste istituzionali, come quelle del deputato Liccardo, che sollecitano idee per gestire i ritmi di sviluppo dell'intelligenza artificiale. L'analisi di questi sviluppi offre uno sguardo chiaro sullo stato attuale della ricerca e sui dibattiti normativi in corso.",
+            "context": "Il podcast esplora i recenti annunci nel settore dell'intelligenza artificiale, mettendo in luce le dinamiche competitive tra i principali laboratori e la crescente attenzione dei legislatori verso la governance tecnologica.",
+            "key_takeaways": [
+              "OpenAI ha introdotto il nuovo modello di frontiera GPT-Ada.",
+              "Emergono osservazioni interne sulle capacità di scoperta e sulle prestazioni di gioco del sistema.",
+              "Si discute l'approccio di Anthropic alla RSI e le proposte politiche del deputato Liccardo."
+            ],
+            "highlights": [
+              "Lancio del modello GPT-Ada descritto come macchina di scoperta.",
+              "Discussione sulle politiche di pacing e RSI nel settore."
+            ]
+          },
+          "en": {
+            "title": "AI Pulse: GPT-Ada, Anthropic RSI & Rep. Liccardo's Pacing Ideas",
+            "summary": "This episode of AI Pulse covers OpenAI's new frontier model GPT-Ada, described as a discovery machine, alongside insights into Anthropic's RSI trajectory and Representative Liccardo's call for pacing ideas.",
+            "why_it_matters": "Tracking advancements from leading AI labs and legislative proposals is vital for understanding the trajectory of artificial intelligence governance and capability.",
+            "extended_analysis": "The fast-paced evolution of artificial intelligence brings new breakthroughs and governance challenges to the forefront. OpenAI's release of GPT-Ada marks another milestone, with insiders noting its potential as a discovery machine and its proficiency in complex tasks like poker.\n\nAt the same time, discussions surrounding Anthropic and recursive self-improvement (RSI), combined with policy perspectives from Representative Liccardo on pacing the technology, highlight the multifaceted nature of current AI development. Examining these themes provides essential context on where the industry is heading next.",
+            "context": "The episode captures key updates from top AI developers and policy discussions, reflecting the ongoing intersection between rapid technological capability and regulatory oversight.",
+            "key_takeaways": [
+              "OpenAI launches the GPT-Ada frontier model.",
+              "Reports indicate strong discovery capabilities and advanced game performance.",
+              "Anthropic's RSI and Rep. Liccardo's regulatory pacing ideas are examined."
+            ],
+            "highlights": [
+              "Introduction of OpenAI's GPT-Ada model.",
+              "Exploration of RSI trends and policy pacing concepts."
+            ]
+          },
+          "es": {
+            "title": "AI Pulse: GPT-Ada, Anthropic y las ideas de Liccardo",
+            "summary": "En este episodio de AI Pulse analizamos el lanzamiento de GPT-Ada por parte de OpenAI, presentado como una máquina de descubrimientos, los avances de Anthropic hacia la RSI y las propuestas de regulación del congresista Liccardo.",
+            "why_it_matters": "Analizar los movimientos de los principales laboratorios de IA y los debates normativos permite comprender mejor el ritmo de la innovación tecnológica y sus implicaciones.",
+            "extended_analysis": "El ecosistema de la inteligencia artificial avanza con el estreno de modelos de frontera como GPT-Ada de OpenAI. Fuentes internas sugieren que este sistema opera como una máquina de descubrimiento, destacando en pruebas estratégicas.\n\nPor otro lado, se abordan las dinámicas de Anthropic respecto a la RSI y las iniciativas del representante Liccardo para gestionar los tiempos de desarrollo tecnológico. Estos temas subrayan la necesidad de equilibrar el progreso técnico con una reflexión política adecuada.",
+            "context": "El episodio aborda las novedades más recientes del sector de la IA, conectando los avances técnicos de los principales laboratorios con las discusiones sobre la regulación y el ritmo de adopción.",
+            "key_takeaways": [
+              "OpenAI presenta el nuevo modelo de frontera GPT-Ada.",
+              "Se destacan capacidades avanzadas de descubrimiento y rendimiento en juegos.",
+              "Se examinan las posturas de Anthropic sobre RSI y las propuestas de Liccardo."
+            ],
+            "highlights": [
+              "Presentación del modelo GPT-Ada de OpenAI.",
+              "Discusión sobre la regulación del ritmo tecnológico y RSI."
+            ]
+          },
+          "zh-CN": {
+            "title": "AI Pulse: GPT-Ada、Anthropic与莉卡多议员的监管思路",
+            "summary": "本期AI Pulse探讨了OpenAI推出的全新前沿模型GPT-Ada（被视为发现机器）、Anthropic在RSI方面的进展，以及众議員莉卡多关于技术发展节奏的提案。",
+            "why_it_matters": "关注领先AI实验室的技术突破与政策讨论，有助于全面理解人工智能的未来走向及其实际治理挑战。",
+            "extended_analysis": "人工智能领域的快速发展持续带来技术革新与治理层面的讨论。OpenAI发布了全新前沿模型GPT-Ada，据内部反馈显示，该系统展现出类似“发现机器”的潜力，并在博弈任务中表现优异。\n\n与此同时，关于Anthropic在递归自我改进（RSI）方向的动态，以及莉卡多议员对技术发展节奏的关注，凸显了当前行业在技术狂飙与监管审慎之间的探索。深入了解这些内容有助于把握行业下一步的动向。",
+            "context": "本节目汇集了顶尖AI开发者的最新动态以及政策层面的讨论，反映出技术能力提升与监管监督之间的紧密交织。",
+            "key_takeaways": [
+              "OpenAI正式推出GPT-Ada前沿模型。",
+              "内部反馈指出其具备强大的发现能力与游戏表现。",
+              "探讨了Anthropic的RSI动态及莉卡多议员的节奏治理提案。"
+            ],
+            "highlights": [
+              "OpenAI发布GPT-Ada模型。",
+              "聚焦RSI趋势与政策节奏讨论。"
+            ]
+          },
+          "de": {
+            "title": "AI Pulse: GPT-Ada, Anthropic und Liccardos Regulierungsansätze",
+            "summary": "In dieser Episode von AI Pulse beleuchten wir OpenAIs neues Frontimodell GPT-Ada als Entdeckungsmaschine, Anthropic-Entwicklungen bezüglich RSI und die Pacing-Vorschläge von Abgeordnetem Liccardo.",
+            "why_it_matters": "Die Verfolgung von Fortschritten in führenden KI-Laboren und politischen Debatten ist entscheidend, um die Richtung der technologischen Entwicklung zu verstehen.",
+            "extended_analysis": "Die Dynamik in der künstlichen Intelligenz hält an, angetrieben durch die Veröffentlichung neuer Frontmodelle wie GPT-Ada von OpenAI. Interne Einschätzungen beschreiben das System als eine Art Entdeckungsmaschine, die bei komplexen Aufgaben starke Leistungen zeigt.\n\nGleichzeitig stehen die Entwicklungen bei Anthropic im Hinblick auf RSI sowie die Vorschläge des Abgeordneten Liccardo zur Steuerung des Entwicklungstempos im Fokus. Diese Themen verdeutlichen das Zusammenspiel von technologischer Innovation und politischer Diskussion.",
+            "context": "Der Podcast fasst aktuelle Updates von großen KI-Entwicklern und politische Debatten zusammen und beleuchtet die Herausforderungen an der Schnittstelle von Technologie und Regulierung.",
+            "key_takeaways": [
+              "OpenAI stellt das neue Frontimodell GPT-Ada vor.",
+              "Berichte heben starke Entdeckungsfähigkeiten und Spielleistungen hervor.",
+              "Die RSI-Entwicklungen von Anthropic und Liccardos Vorschläge werden analysiert."
+            ],
+            "highlights": [
+              "Einführung des GPT-Ada-Modells von OpenAI.",
+              "Diskussion über Entwicklungstempo und RSI-Trends."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 40,
+        "editor_pick_reason": ""
+      }
     },
     "c9dcf326a7384121de6b84a74e6cc4542b74ae5662948d9889021fab6cc8401f": {
       "fingerprint": "0a28cf978fc9f42a8d80bc1d8c8e9cbb2f1b741376e1e604ec84bbb288686cb3",
-      "retry_after": "2026-12-25T03:34:59.959261+00:00"
+      "retry_after": "2026-12-25T15:01:51.807369+00:00"
     },
     "0e22d903f4b1962074e08a4f68d0536d39019b467aa8bb2643e44e7fbb4ef3bc": {
       "fingerprint": "97b5ff6a6d27ad1bbeab115ec74dbc4f41516bb45518f5a257845f3578d2a129",
@@ -20571,7 +20838,7 @@
   },
   "daily": {
     "date": "2026-12-25",
-    "count": 0,
-    "picks": 0
+    "count": 3,
+    "picks": 1
   }
 }
