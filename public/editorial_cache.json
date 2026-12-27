@@ -18334,8 +18334,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "7c7e19cad3b47ad72d29504debbae6c29061905bdc5dc9d4c95c8fa8f609bce2",
-      "retry_after": "2026-12-27T08:34:59.385056+00:00"
+      "fingerprint": "ca793b40b82db1094a4b69f2de243535a9c1374906c7f0fa02545191e2b6fbde",
+      "retry_after": "2026-12-27T15:29:03.520003+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -20247,7 +20247,7 @@
     },
     "bf2ba4383ffb375e21ac806cae47a74abf6853b7212a93b9bcce6eda2107f28e": {
       "fingerprint": "12db382ce65e36ac2e1946edaee7678564a74e0b3d05841947e27dc4efb41d9e",
-      "retry_after": "2026-12-27T05:02:10.989877+00:00"
+      "retry_after": "2026-12-27T15:28:59.621037+00:00"
     },
     "050531955e6e3c091bb9e2093e4002c8cec62b2c54de2c82d61a738e44a25eb0": {
       "fingerprint": "d809ce8d31be8e4f9c01844e8cc7f54cd27d673279325cc577a0963d98d687b1",
@@ -20829,7 +20829,96 @@
     },
     "c9dcf326a7384121de6b84a74e6cc4542b74ae5662948d9889021fab6cc8401f": {
       "fingerprint": "0a28cf978fc9f42a8d80bc1d8c8e9cbb2f1b741376e1e604ec84bbb288686cb3",
-      "retry_after": "2026-12-27T05:02:10.873751+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "GPT-Ada, ricerca Anthropic e rallentamento dell'IA",
+            "summary": "In questo episodio esaminiamo il modello GPT-Ada di OpenAI, descritto come una macchina di scoperta, e il rapporto di Anthropic su Claude nell'A.I. interna. Il podcast include anche l'intervento di Carina Hong, CEO di Axiom Math.",
+            "why_it_matters": "L'episodio offre uno sguardo sulle novità di OpenAI e Anthropic, affrontando temi cruciali come la verifica formale e le prospettive di regolamentazione dell'intelligenza artificiale.",
+            "extended_analysis": "Il panorama dell'intelligenza artificiale continua a evolversi rapidamente con l'introduzione di nuovi strumenti e modelli avanzati. In questo episodio del podcast The Cognitive Revolution vengono analizzati il modello GPT-Ada di OpenAI e i progressi di Anthropic con Claude, affiancati dalle riflessioni di Carina Hong, CEO di Axiom Math, sulla verifica formale di una parte di OpenSSL.\n\nVengono inoltre toccate le questioni relative al ritmo dello sviluppo tecnologico, un tema caro al rappresentante Liccardo. L'analisi si concentra sugli sviluppi attuali basandosi unicamente sui dati forniti, offrendo una panoramica utile per comprendere lo stato dell'arte e le implicazioni future nel settore.",
+            "context": "Il podcast esplora i recenti annunci e report provenienti da aziende leader del settore come OpenAI e Anthropic. Le discussioni offrono un quadro delle direzioni intraprese nella ricerca e nello sviluppo dell'intelligenza artificiale.",
+            "key_takeaways": [
+              "Presentazione del modello GPT-Ada di OpenAI, definito macchina di scoperta.",
+              "Analisi del ruolo di Claude nella ricerca interna di Anthropic.",
+              "Intervento di Carina Hong sulla verifica formale di OpenSSL."
+            ],
+            "highlights": [
+              "Copertura del modello GPT-Ada su invito di OpenAI.",
+              "Coinvolgimento di Carina Hong, CEO di Axiom Math, come ospite."
+            ]
+          },
+          "en": {
+            "title": "GPT-Ada, Anthropic Research and AI Pacing Ideas",
+            "summary": "This episode covers OpenAI's invitation-only GPT-Ada model, described as a discovery machine, and Anthropic's report on Claude leading internal AI research. Guests feature Axiom Math CEO Carina Hong discussing the formal verification of OpenSSL.",
+            "why_it_matters": "The episode provides timely insights into frontier AI developments from OpenAI and Anthropic, alongside critical discussions on formal verification and regulatory pacing.",
+            "extended_analysis": "As the artificial intelligence landscape accelerates, understanding the latest architectural steps and internal research milestones becomes essential. This episode of The Cognitive Revolution delves into OpenAI's GPT-Ada and Anthropic's reported progress with Claude.\n\nListeners can expect a detailed look at industry advancements, supported by expert perspective from Axiom Math CEO Carina Hong regarding the formal verification of a portion of OpenSSL. The discussion also touches on policy pacing ideas from Representative Liccardo, grounding the technological shifts in broader societal contexts.",
+            "context": "The podcast captures recent industry disclosures from leading AI laboratories, highlighting shifts toward recursive self-improvement and advanced discovery capabilities alongside governance concerns.",
+            "key_takeaways": [
+              "Overview of OpenAI's invitation-only GPT-Ada model.",
+              "Insights into Anthropic's internal AI research trends.",
+              "Discussion on formal verification with guest Carina Hong."
+            ],
+            "highlights": [
+              "Exploration of GPT-Ada as a discovery machine.",
+              "Carina Hong details formal verification work on OpenSSL."
+            ]
+          },
+          "es": {
+            "title": "GPT-Ada, investigación de Anthropic y ritmo de la IA",
+            "summary": "Este episodio analiza el modelo GPT-Ada de OpenAI, descrito como una máquina de descubrimientos, y el informe de Anthropic sobre Claude. Como invitada participa Carina Hong, CEO de Axiom Math, hablando sobre OpenSSL.",
+            "why_it_matters": "El episodio ofrece una perspectiva relevante sobre los avances de OpenAI y Anthropic, abordando temas clave como la verificación formal y la regulación del ritmo tecnológico.",
+            "extended_analysis": "El desarrollo de la inteligencia artificial sigue marcando hitos importantes que requieren un análisis detallado de sus implicaciones técnicas y de gobernanza. En este episodio se examinan las capacidades del modelo GPT-Ada de OpenAI y el papel de Claude en la investigación de Anthropic.\n\nLa conversación también incorpora la perspectiva de Carina Hong, CEO de Axiom Math, sobre la verificación formal de OpenSSL, además de explorar las propuestas de ritmo tecnológico del representante Liccardo con base en la información disponible.",
+            "context": "El episodio contextualiza los anuncios recientes de los principales actores de la industria de la IA, conectando los avances técnicos con los debates sobre la regulación y el control.",
+            "key_takeaways": [
+              "Detalles sobre el modelo GPT-Ada de OpenAI.",
+              "Informe sobre el liderazgo de Claude en la investigación de Anthropic.",
+              "Entrevista a Carina Hong sobre verificación formal."
+            ],
+            "highlights": [
+              "Presentación de GPT-Ada como máquina de descubrimientos.",
+              "Declaraciones de Carina Hong sobre OpenSSL."
+            ]
+          },
+          "zh-CN": {
+            "title": "GPT-Ada、Anthropic研究与AI发展节奏",
+            "summary": "本期节目探讨了OpenAI的邀请制模型GPT-Ada（被称为发现机器）以及Anthropic关于Claude引领内部AI研究的报告。特邀嘉宾Axiom Math首席执行官Carina Hong讨论了OpenSSL的形式化验证。",
+            "why_it_matters": "节目深入剖析了前沿AI实验室的最新动态，并结合行业专家的观点，探讨了形式化验证与技术治理的重要议题。",
+            "extended_analysis": "随着人工智能技术的不断演进，了解顶尖实验室的最新进展对于把握行业方向至关重要。本期播客聚焦于OpenAI的GPT-Ada模型以及Anthropic在内部研究中应用Claude的最新报告。\n\n节目中还邀请了Axiom Math首席执行官Carina Hong，就OpenSSL部分代码的形式化验证分享了专业见解，并提及了关于监管与发展节奏的相关讨论，为听众呈现了一个多维度的行业观察视角。",
+            "context": "节目依托当前人工智能领域的最新发布与行业报告，探讨了模型能力提升与政策监管之间的多重联系。",
+            "key_takeaways": [
+              "了解OpenAI受邀制模型GPT-Ada的特点。",
+              "探讨Anthropic内部AI研究的进展。",
+              "聆听关于OpenSSL形式化验证的专业讨论。"
+            ],
+            "highlights": [
+              "介绍被称为发现机器的GPT-Ada。",
+              "嘉宾Carina Hong探讨形式化验证工作。"
+            ]
+          },
+          "de": {
+            "title": "GPT-Ada, Anthropic-Forschung und Regulierung der KI",
+            "summary": "Diese Episode behandelt das nur auf Einladung zugängliche GPT-Ada-Modell von OpenAI und den Bericht von Anthropic über Claude in der internen Forschung. Zu Gast ist Axiom Math CEO Carina Hong.",
+            "why_it_matters": "Die Episode beleuchtet aktuelle Entwicklungen bei führenden KI-Laboren und diskutiert wichtige Aspekte wie formale Verifikation und politische Regulierung.",
+            "extended_analysis": "Die Dynamik im Bereich der künstlichen Intelligenz wirft kontinuierlich neue Fragen zu technischer Machbarkeit und Kontrolle auf. Diese Podcast-Ausgabe widmet sich dem GPT-Ada-Modell von OpenAI und den Fortschritten von Anthropic im Bereich der internen Forschung.\n\nMit Carina Hong, CEO von Axiom Math, wird zudem die formale Verifikation von Teilen von OpenSSL beleuchtet. Ergänzend werden Ideen zur Regulierung des technologischen Tempos aufgegriffen, um die aktuellen Trends im Kontext zu verorten.",
+            "context": "Der Podcast fasst die jüngsten Veröffentlichungen und Berichte aus der KI-Branche zusammen und bietet Einblicke in technische Neuerungen und governance-bezogene Diskussionen.",
+            "key_takeaways": [
+              "Vorstellung von OpenAIs GPT-Ada als Entdeckungsmaschine.",
+              "Einblicke in Anthropics Claude-Forschungsberichte.",
+              "Diskussion über formale Verifikation mit Carina Hong."
+            ],
+            "highlights": [
+              "Berichterstattung über GPT-Ada von OpenAI.",
+              "Gastbeitrag von Carina Hong zu OpenSSL."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 0,
+        "editor_pick_reason": ""
+      }
     },
     "0e22d903f4b1962074e08a4f68d0536d39019b467aa8bb2643e44e7fbb4ef3bc": {
       "fingerprint": "97b5ff6a6d27ad1bbeab115ec74dbc4f41516bb45518f5a257845f3578d2a129",
@@ -20841,12 +20930,12 @@
     },
     "63ff82b1c011110db1a28c58c3b775bec5e5ccb1069fc09161e79f2f96147fb9": {
       "fingerprint": "32fa938b1198db87c6bcf9ee3a1d84bbc2c1f3bab4f1c8f34b9e50f539dcfd49",
-      "retry_after": "2026-12-27T08:34:59.260243+00:00"
+      "retry_after": "2026-12-27T15:28:58.516496+00:00"
     }
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 0,
+    "count": 1,
     "picks": 0
   }
 }
