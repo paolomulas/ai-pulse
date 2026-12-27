@@ -18334,8 +18334,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "ca793b40b82db1094a4b69f2de243535a9c1374906c7f0fa02545191e2b6fbde",
-      "retry_after": "2026-12-27T15:29:03.520003+00:00"
+      "fingerprint": "ad61613ea308487c1c61b19c91f153e0a298a6dca283dcb385081ba8195ea909",
+      "retry_after": "2026-12-27T22:39:45.883225+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -20247,7 +20247,96 @@
     },
     "bf2ba4383ffb375e21ac806cae47a74abf6853b7212a93b9bcce6eda2107f28e": {
       "fingerprint": "12db382ce65e36ac2e1946edaee7678564a74e0b3d05841947e27dc4efb41d9e",
-      "retry_after": "2026-12-27T15:28:59.621037+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "OpenAI presenta Skydive: ChatGPT vede e usa il Mac in tempo reale",
+            "summary": "Skydive è una nuova interfaccia per computer sviluppata da OpenAI che consente a ChatGPT di vedere e utilizzare lo schermo in tempo reale. Gli utenti possono impartire istruzioni scritte o vocali per compiere azioni sul desktop a velocità elevate.",
+            "why_it_matters": "Questo strumento trasforma il modo di interagire con il computer, permettendo all'intelligenza artificiale di eseguire operazioni complesse direttamente sul desktop tramite semplici comandi vocali o testuali.",
+            "extended_analysis": "Basato sui progressi della famiglia di modelli GPT-6, Skydive consente a ChatGPT di interagire con le applicazioni desktop facendo clic, digitando e navigando sullo schermo. L'infrastruttura include un sistema di sicurezza dedicato e funzionalità di feedback visivo in tempo reale, come annotazioni e disegni sullo schermo.\n\nAttualmente il servizio è disponibile per gli utenti Pro su macOS in alcune aree geografiche e per gli utenti Business Premium globali, con un aggiornamento che ne ha esteso la disponibilità anche all'app desktop di Windows.",
+            "context": "L'evoluzione degli assistenti basati su intelligenza artificiale si sta spostando verso il controllo diretto delle interfacce utente dei computer, superando la semplice generazione di testo per compiere azioni operative sul desktop.",
+            "key_takeaways": [
+              "Skydive permette a ChatGPT di visualizzare e usare il computer in tempo reale.",
+              "È possibile interagire tramite comandi vocali o testuali, guidando l'azione in corso.",
+              "Disponibile inizialmente per utenti Pro su macOS e Business Premium, con supporto per Windows."
+            ],
+            "highlights": [
+              "Azioni sul desktop a una velocità superiore rispetto alle precedenti funzioni di uso del computer.",
+              "Capacità di sovrapporre elementi grafici, disegni e annotazioni sullo schermo."
+            ]
+          },
+          "en": {
+            "title": "Introducing Skydive: ChatGPT can see and use your Mac",
+            "summary": "Skydive is a new computer interface from OpenAI that lets ChatGPT see and use your Mac in real time. Users can provide written or voice instructions to guide it as it performs tasks on the desktop.",
+            "why_it_matters": "It bridges conversational AI and direct desktop execution, allowing users to collaborate with AI naturally while it handles complex workflows on their computer screen.",
+            "extended_analysis": "Powered by advances in the GPT-6 model family, Skydive enables ChatGPT to click, type, and navigate across desktop applications at speeds significantly faster than previous computer-use capabilities. It supports interactive workflows where users can interrupt, redirect, or receive visual feedback through on-screen annotations.\n\nThe feature is rolling out to Pro users on macOS outside specific regions and to Business Premium users globally, with an update adding support for the Windows desktop app.",
+            "context": "The software industry is witnessing a shift towards agentic interfaces where AI models interact directly with operating system environments rather than operating within isolated chat windows.",
+            "key_takeaways": [
+              "Skydive enables real-time desktop interaction through voice and text instructions.",
+              "It features on-screen visual overlays, text, and annotations for interactive guidance.",
+              "Availability spans specific macOS Pro tiers and global Business Premium users."
+            ],
+            "highlights": [
+              "Performs complex desktop tasks at speeds over 10 times faster than prior capabilities.",
+              "Includes a redesigned security infrastructure built specifically for the interface."
+            ]
+          },
+          "es": {
+            "title": "Presentamos Skydive: ChatGPT puede ver y usar tu Mac",
+            "summary": "Skydive es una nueva interfaz de ordenador de OpenAI que permite a ChatGPT ver y usar tu Mac en tiempo real. Los usuarios pueden dar instrucciones escritas o por voz para guiarlo mientras trabaja en el escritorio.",
+            "why_it_matters": "Esta herramienta transforma la interacción con el ordenador, permitiendo que la inteligencia artificial ejecute tareas complejas directamente en el escritorio mediante comandos naturales.",
+            "extended_analysis": "Impulsado por los avances en velocidad y precisión de la familia de modelos GPT-6, Skydive permite hacer clics, escribir y navegar por las aplicaciones del escritorio. Los usuarios pueden supervisar el proceso, cambiar de dirección y recibir anotaciones visuales en pantalla.\n\nActualmente se encuentra disponible para usuarios Pro en macOS en determinadas regiones y para usuarios Business Premium a nivel mundial, además de contar con soporte para la aplicación de Windows.",
+            "context": "El desarrollo de asistentes virtuales avanza hacia la automatización de tareas en entornos de escritorio, integrando la inteligencia artificial de manera directa en los sistemas operativos.",
+            "key_takeaways": [
+              "Permite a ChatGPT interactuar de forma visual y operativa con el ordenador.",
+              "Soporta comandos de voz y texto intercambiables durante la misma sesión.",
+              "Disponible para usuarios Pro de macOS y Business Premium en todo el mundo."
+            ],
+            "highlights": [
+              "Velocidad de ejecución superior en comparación con funciones previas de uso del ordenador.",
+              "Superposición de elementos gráficos y anotaciones para facilitar la colaboración."
+            ]
+          },
+          "zh-CN": {
+            "title": "OpenAI发布Skydive：让ChatGPT实时操作Mac",
+            "summary": "Skydive是OpenAI推出的全新电脑界面，让ChatGPT能够实时查看并使用你的Mac。用户可以通过文字或语音指令，指导其在桌面上执行各种任务。",
+            "why_it_matters": "该功能将对话式人工智能与桌面操作直接结合，使用户能够通过自然语言指引AI完成复杂的桌面工作流程。",
+            "extended_analysis": "基于GPT-6模型系列的最新进展，Skydive能够以极高的速度点击、输入并穿梭于桌面应用程序之间。它支持屏幕图形叠加、注释以及实时的双向反馈，让用户可以随时介入并调整任务方向。\n\n目前该功能已向部分地区的macOS Pro用户及全球Business Premium用户推出，并已更新支持Windows桌面应用。",
+            "context": "AI技术正从单一的文本生成向能够直接操纵操作系统界面的具象化代理方向演进，改变传统的人机交互模式。",
+            "key_takeaways": [
+              "Skydive使ChatGPT具备实时查看和操作电脑的能力。",
+              "支持无缝切换文本与语音交互，并提供屏幕绘图与注释反馈。",
+              "目前面向部分macOS Pro用户及全球企业高级版用户开放。"
+            ],
+            "highlights": [
+              "能够以极快速度处理复杂的电脑端任务。",
+              "为保障安全构建了专门的底层基础设施。"
+            ]
+          },
+          "de": {
+            "title": "Wir stellen Skydive vor: ChatGPT sieht und bedient den Mac",
+            "summary": "Skydive ist eine neue Computerschnittstelle von OpenAI, mit der ChatGPT deinen Mac in Echtzeit sehen und bedienen kann. Per Sprach- oder Textbefehl lässt sich das System bei der Arbeit auf dem Desktop anleiten.",
+            "why_it_matters": "Diese Entwicklung verbindet künstliche Intelligenz direkt mit der Bedienung des Betriebssystems, wodurch komplexe Arbeitsabläufe auf dem Desktop per natürlicher Sprache gesteuert werden können.",
+            "extended_analysis": "Dank Fortschritten bei Geschwindigkeit und Präzision der GPT-6-Modellfamilie kann Skydive klicken, tippen und durch Desktop-Anwendungen navigieren. Nutzer können den Prozess jederzeit unterbrechen, steuern oder visuelle Anleitungen auf dem Bildschirm erhalten.\n\nDas Feature ist für Pro-Nutzer unter macOS in bestimmten Regionen sowie weltweit für Business Premium-Anwender verfügbar, wobei eine Aktualisierung auch die Unterstützung für Windows brachte.",
+            "context": "Die Integration von KI in Betriebssysteme verschiebt den Fokus von reinen Chat-Oberflächen hin zu aktiven Agenten, die direkt mit Desktop-Anwendungen und Benutzeroberflächen interagieren.",
+            "key_takeaways": [
+              "Skydive ermöglicht ChatGPT die Echtzeit-Bedienung des Computers.",
+              "Steuerung erfolgt flexibel über Sprache oder Text mit visuellen Rückmeldungen.",
+              "Verfügbar für macOS Pro-Anwender in ausgewählten Regionen und weltweite Business-Nutzer."
+            ],
+            "highlights": [
+              "Ausführung komplexer Desktop-Aufgaben mit hoher Geschwindigkeit.",
+              "Unterstützung für bildschirmbezogene Annotationen und grafische Overlays."
+            ]
+          }
+        },
+        "editorial_level": "editors_pick",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 90,
+        "editor_pick_reason": "Introduzione di un'interfaccia avanzata per il controllo in tempo reale del computer tramite ChatGPT."
+      }
     },
     "050531955e6e3c091bb9e2093e4002c8cec62b2c54de2c82d61a738e44a25eb0": {
       "fingerprint": "d809ce8d31be8e4f9c01844e8cc7f54cd27d673279325cc577a0963d98d687b1",
@@ -20922,7 +21011,96 @@
     },
     "0e22d903f4b1962074e08a4f68d0536d39019b467aa8bb2643e44e7fbb4ef3bc": {
       "fingerprint": "97b5ff6a6d27ad1bbeab115ec74dbc4f41516bb45518f5a257845f3578d2a129",
-      "retry_after": "2026-12-27T05:02:10.926784+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "La fine della code review umana? Con Daksh Gupta di Greptile",
+            "summary": "In questo episodio ospitiamo Daksh Gupta, cofondatore e CEO di Greptile, per discutere dell'automazione delle revisioni del codice. Analizziamo come i clienti abbiano iniziato a concedere ai bot il permesso di unire i pull request e l'evoluzione dei flussi di lavoro autonomi.",
+            "why_it_matters": "L'adozione di bot di revisione automatica e il loro inserimento in cicli di correzione con agenti di codifica stanno ridefinendo i processi di sviluppo software.",
+            "extended_analysis": "L'episodio esplora l'evoluzione di Greptile, partendo dall'uso iniziale della sua API da parte di un'azienda medtech di Londra nell'estate del 2024 fino alla creazione di Grep Loop. Si discute di metriche come precisione, richiamo e indipendenza nella valutazione del codice, evidenziando le differenze tra l'interazione umana e quella tra agenti.\n\nVengono inoltre menzionati i dati riportati da Greptile sulla versione v6 e sul relativo Validation Bench, offrendo spunti sul costo e sull'efficacia economica dei controlli automatizzati. Un'analisi approfondita per capire come cambiano gli standard di sicurezza e manutenzione del software.",
+            "context": "Il panorama dello sviluppo software sta integrando sempre più strumenti basati su intelligenza artificiale non solo per scrivere codice, ma anche per verificarlo e correggerlo autonomamente.",
+            "key_takeaways": [
+              "I clienti di Greptile hanno iniziato a far unire i pull request ai bot prima che l'azienda stessa lo autorizzasse formalmente.",
+              "Il passaggio dai revisori umani ai cicli autonomi tra agenti solleva nuove sfide legate a precisione, richiamo e costi.",
+              "Greptile ha successivamente rilasciato la versione v6, con metriche di rilevamento dei bug basate sul proprio Validation Bench."
+            ],
+            "highlights": [
+              "Intervista a Daksh Gupta, cofondatore e CEO di Greptile.",
+              "Origini del progetto di revisione tramite API presso un'azienda medtech di Londra nell'estate 2024."
+            ]
+          },
+          "en": {
+            "title": "The Death of Human Code Review? With Greptile CEO Daksh Gupta",
+            "summary": "We sit down with Greptile cofounder and CEO Daksh Gupta to explore the automation of code reviews. Discover how customers began letting bots merge pull requests and how automated loops between agents and reviewers are reshaping software development.",
+            "why_it_matters": "As coding agents and review bots wire together to automatically flag and fix bugs, traditional software engineering workflows are undergoing a fundamental shift.",
+            "extended_analysis": "The episode traces Greptile's journey from a medtech developer using their API for pull request reviews in the summer of 2024 to the creation of Grep Loop. We examine how treating agents differently from humans changes evaluation metrics like precision, recall, and independence, especially when balancing API costs against bug detection.\n\nAdditionally, the conversation touches on subsequent releases like version 6 and its Validation Bench figures. It provides an insightful look into the practical realities, economic tradeoffs, and future trajectory of automated code review systems.",
+            "context": "The software engineering sector is rapidly experimenting with AI-driven workflows where automated agents handle end-to-end tasks, shifting the burden of verification to machine reviewers.",
+            "key_takeaways": [
+              "Greptile customers pioneered letting bots merge pull requests before the company officially shipped the capability.",
+              "Automated feedback loops allow coding agents to fix bugs flagged by review bots independently.",
+              "Evaluation metrics like precision and recall are critical when adjusting review depth against operational costs."
+            ],
+            "highlights": [
+              "Feature interview with Daksh Gupta, cofounder and CEO of Greptile.",
+              "Discussion on how a London medtech company's API usage sparked the development of automated review loops."
+            ]
+          },
+          "es": {
+            "title": "¿El fin de la revisión de código humana? Con Daksh Gupta de Greptile",
+            "summary": "Conversamos con Daksh Gupta, cofundador y CEO de Greptile, sobre la automatización de las revisiones de código. Analizamos cómo los clientes empezaron a permitir que los bots fusionaran solicitudes de extracción y cómo evolucionan los flujos de trabajo autónomos.",
+            "why_it_matters": "La integración de bots de revisión con agentes de programación está transformando la forma en que se detectan y corrigen los errores en el desarrollo de software.",
+            "extended_analysis": "El episodio explora el crecimiento de Greptile, desde el uso inicial de su API por parte de una empresa de tecnología médica en el verano de 2024 hasta el lanzamiento de Grep Loop. Se examinan los desafíos de evaluar a los agentes frente a los humanos, incluyendo la precisión, el nivel de recuerdo y la independencia de las revisiones.\n\nTambién se discuten los datos de rendimiento de la versión v6 y su banco de pruebas de validación. Una mirada detallada a las compensaciones económicas y operativas de delegar el control de calidad del código en la inteligencia artificial.",
+            "context": "La industria del software explora nuevas fronteras donde la inteligencia artificial no solo genera código, sino que también asume la responsabilidad de validarlo y depurarlo.",
+            "key_takeaways": [
+              "Los clientes de Greptile comenzaron a dar permisos a los bots para fusionar código antes de que la propia empresa lo implementara.",
+              "Los bucles automatizados permiten que un agente de codificación corrija los errores señalados por el bot de revisión de forma consecutiva.",
+              "La reducción de costes en las revisiones puede afectar el rendimiento en la detección de errores críticos."
+            ],
+            "highlights": [
+              "Entrevista a fondo con Daksh Gupta, CEO de Greptile.",
+              "Contexto sobre el origen de los bots de revisión en un proyecto de cliente en 2024."
+            ]
+          },
+          "zh-CN": {
+            "title": "人类代码审查的终结？对话 Greptile 创始人 Daksh Gupta",
+            "summary": "本期节目邀请了 Greptile 联合创始人兼 CEO Daksh Gupta，探讨代码审查自动化的现状与未来。我们将了解客户如何让机器人自主合并拉取请求，以及智能体与审查工具之间自动循环的工作流。",
+            "why_it_matters": "随着代码编写智能体与审查机器人紧密结合以自动发现并修复漏洞，传统软件工程的验证流程正在发生深刻变革。",
+            "extended_analysis": "节目回顾了 Greptile 的发展历程，从 2024 年夏季伦敦一家医疗科技公司的开发者利用其 API 进行 PR 审查，到最终催生出 Grep Loop。我们探讨了评估审查工具时精确度、召回率和独立性的重要性，特别是在平衡 API 成本与漏洞检出率时的权衡。\n\n此外，对话还涉及了 v6 版本及其验证基准测试的相关数据。这为希望了解自动化代码审查系统实际落地与经济成本的开发者提供了宝贵的行业视角。",
+            "context": "软件开发领域正快速推进由人工智能驱动的工作流，将越来越多的代码验证与质量控制任务交由机器处理。",
+            "key_takeaways": [
+              "Greptile 的客户在公司正式推出前，就已授权机器人自主合并拉取请求。",
+              "自动化循环机制允许编码智能体根据审查机器人的反馈直接进行修复。",
+              "在降低审查成本的同时，维持对严重漏洞的高检出率是一项核心挑战。"
+            ],
+            "highlights": [
+              "专访 Greptile 联合创始人兼 CEO Daksh Gupta。",
+              "探讨了 2024 年夏季由客户 API 项目催生出代码审查机器人的过程。"
+            ]
+          },
+          "de": {
+            "title": "Das Ende des menschlichen Code-Reviews? Mit Greptile-CEO Daksh Gupta",
+            "summary": "Wir sprechen mit Greptile-Mitgründer und CEO Daksh Gupta über die Automatisierung von Code-Reviews. Erfahren Sie, wie Kunden begannen, Bots Pull Requests mergen zu lassen, und wie automatisierte Arbeitsabläufe die Softwareentwicklung verändern.",
+            "why_it_matters": "Die Verknüpfung von Coding-Agenten und Review-Bots zur automatischen Fehlererkennung und -behebung lädt zu einem grundlegenden Wandel in der Softwareentwicklung ein.",
+            "extended_analysis": "Die Episode beleuchtet Greptiles Weg – von der Nutzung ihrer API durch ein Londoner Medtech-Unternehmen im Sommer 2024 bis hin zur Entwicklung von Grep Loop. Wir untersuchen, wie sich Bewertungsmetriken wie Präzision, Recall und Unabhängigkeit verändern, wenn man Agenten statt Menschen evaluiert.\n\nZudem werden spätere Veröffentlichungen wie Version 6 und deren Validierungsbenchmarks besprochen. Ein tiefer Einblick in die wirtschaftlichen Abwägungen und praktischen Realitäten automatisierter Code-Prüfsysteme.",
+            "context": "Die Softwarebranche experimentiert zunehmend mit KI-gestützten Workflows, bei denen automatisierte Agenten Routine- und Prüfaufgaben übernehmen.",
+            "key_takeaways": [
+              "Greptile-Kunden erlaubten Bots das Mergen von Pull Requests, bevor das Unternehmen diese Funktion offiziell anbot.",
+              "Automatisierte Feedbackschleifen ermöglichen es Coding-Agenten, gemeldete Fehler eigenständig zu beheben.",
+              "Die Balance zwischen API-Kosten und der Erkennungsquote kritischer Fehler erfordert sorgfältige Evaluierungsmetriken."
+            ],
+            "highlights": [
+              "Ausführliches Interview mit Greptile-CEO Daksh Gupta.",
+              "Hintergrund darüber, wie ein Kundenprojekt im Sommer 2024 den Anstoß für Review-Bots gab."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 35,
+        "editor_pick_reason": ""
+      }
     },
     "e6b31fe8b000c0a827db420ae39b7d0362ac0e29f3b0ee7e219419eb092f01a2": {
       "fingerprint": "7af24183f1b990348e3ce539b7bbfc5631a2c933b91538ca141af4ad8ee818ed",
@@ -20930,12 +21108,12 @@
     },
     "63ff82b1c011110db1a28c58c3b775bec5e5ccb1069fc09161e79f2f96147fb9": {
       "fingerprint": "32fa938b1198db87c6bcf9ee3a1d84bbc2c1f3bab4f1c8f34b9e50f539dcfd49",
-      "retry_after": "2026-12-27T15:28:58.516496+00:00"
+      "retry_after": "2026-12-27T22:39:30.987783+00:00"
     }
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 1,
-    "picks": 0
+    "count": 3,
+    "picks": 1
   }
 }
