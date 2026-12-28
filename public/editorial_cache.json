@@ -18047,7 +18047,96 @@
     },
     "b19f62aeb044f9fe741a5195d380d89ec6f391918c8ccead6276282e8ac8936f": {
       "fingerprint": "262f5f32a95f91386dc36c8f621b925a2ff2406911556051e3455596c554eb35",
-      "retry_after": "2026-12-28T14:06:45.216856+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Anthropic presenta Claude Opus 5.6 e Claude Sonnet 5.6",
+            "summary": "Anthropic ha annunciato il lancio dei nuovi modelli Claude Opus 5.6 e Claude Sonnet 5.6, progettati per offrire maggiore intelligenza in ambiti quali programmazione, analisi e lavori visivi. L'aggiornamento introduce capacità avanzate per attività complesse e compiti quotidiani.",
+            "why_it_matters": "Questi nuovi modelli mirano a migliorare l'efficienza e la qualità dei flussi di lavoro tecnici e di analisi, offrendo soluzioni più affidabili per sviluppatori e professionisti.",
+            "extended_analysis": "Il panorama dell'intelligenza artificiale continua a evolversi con l'introduzione di versioni aggiornate dei modelli linguistici, focalizzate su precisione e versatilità.\n\nLe specifiche annunciate evidenziano miglioramenti mirati sia per compiti complessi come la programmazione avanzata, sia per attività quotidiane di revisione e analisi dati.\n\nSarà importante osservare l'adozione pratica di questi sistemi nei diversi contesti lavorativi e di ricerca.",
+            "context": "Anthropic opera come società di ricerca e sicurezza sull'intelligenza artificiale, focalizzandosi sullo sviluppo di sistemi affidabili e interpretabili nel quadro del suo impegno come public benefit corporation.",
+            "key_takeaways": [
+              "Presentazione di Claude Opus 5.6 e Claude Sonnet 5.6.",
+              "Maggiore intelligenza per programmazione, analisi e lavori visivi.",
+              "Disponibili dettagli sui modelli e system card dedicate."
+            ],
+            "highlights": [
+              "Claude Opus 5.6 migliora programmazione complessa e artefatti interattivi.",
+              "Claude Sonnet 5.6 offre maggiore qualità per report e correzione di bug."
+            ]
+          },
+          "en": {
+            "title": "Anthropic Announces Claude Opus 5.6 and Claude Sonnet 5.6",
+            "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, bringing enhanced intelligence for coding, analysis, and visual work. The release focuses on deeper capabilities for complex knowledge tasks and improved quality for everyday professional workflows.",
+            "why_it_matters": "These model updates aim to deliver higher precision and capability for technical work, directly impacting how developers and analysts interact with AI systems.",
+            "extended_analysis": "As advanced artificial intelligence systems evolve, developers are increasingly focusing on specialized improvements for both high-level reasoning and routine tasks.\n\nThe newly announced models highlight specific enhancements in coding depth, knowledge work, and visual processing capabilities.\n\nObservers will monitor how these tools integrate into enterprise environments and academic research.",
+            "context": "Anthropic is an AI safety and research company structured as a public benefit corporation, dedicated to building reliable and interpretable AI systems while managing potential risks.",
+            "key_takeaways": [
+              "Introduction of Claude Opus 5.6 and Claude Sonnet 5.6.",
+              "Optimized for coding, analysis, and visual tasks.",
+              "Accompanying system cards and announcements provided."
+            ],
+            "highlights": [
+              "Opus 5.6 targets complex coding and interactive artifacts.",
+              "Sonnet 5.6 focuses on everyday reports, reviews, and bug fixes."
+            ]
+          },
+          "es": {
+            "title": "Anthropic presenta Claude Opus 5.6 y Claude Sonnet 5.6",
+            "summary": "Anthropic ha anunciado el lanzamiento de Claude Opus 5.6 y Claude Sonnet 5.6, ofreciendo modelos más inteligentes para programación, análisis y trabajo visual. Las nuevas versiones buscan mejorar el rendimiento en tareas técnicas complejas y flujos de trabajo cotidianos.",
+            "why_it_matters": "Estas actualizaciones buscan proporcionar mayor precisión y fiabilidad en tareas técnicas y analíticas, ampliando las opciones disponibles para desarrolladores y profesionales.",
+            "extended_analysis": "El desarrollo de modelos de inteligencia artificial avanzados continúa centrando la atención en la mejora de capacidades específicas para el razonamiento técnico y el análisis.\n\nLos nuevos sistemas anunciados buscan atender tanto las necesidades de programación compleja como las revisiones cotidianas y el trabajo con artefactos interactivos.\n\nEl impacto de estas herramientas dependerá de su desempeño en aplicaciones prácticas del mundo real.",
+            "context": "Anthropic desarrolla sistemas de inteligencia artificial bajo un enfoque de seguridad e interpretabilidad, operando como una corporación de beneficio público.",
+            "key_takeaways": [
+              "Lanzamiento de Claude Opus 5.6 y Claude Sonnet 5.6.",
+              "Enfoque en programación, análisis y tareas visuales.",
+              "Disponibilidad de detalles técnicos y tarjetas del sistema."
+            ],
+            "highlights": [
+              "Opus 5.6 aporta profundidad a la programación compleja.",
+              "Sonnet 5.6 mejora reportes y corrección de errores cotidianos."
+            ]
+          },
+          "zh-CN": {
+            "title": "Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6",
+            "summary": "Anthropic 推出了全新的 Claude Opus 5.6 和 Claude Sonnet 5.6 模型，旨在为编程、分析和视觉工作提供更高智能水平。新版本针对复杂知识工作与日常报告优化了性能表现。",
+            "why_it_matters": "这些模型更新致力于提升技术和分析任务的质量与效率，为开发者及专业人士提供更强劲的工具支持。",
+            "extended_analysis": "随着人工智能技术的持续演进，开发重点正转向提升模型在专业领域和日常任务中的精确度与实用性。\n\n此次发布的模型着重强化了复杂编程、交互式工件处理以及日常代码修复与报告审查的能力。\n\n未来需要关注这些模型在实际开发环境中的应用效果与反馈。",
+            "context": "Anthropic 是一家专注于人工智能安全与研究的公众利益公司，致力于构建可靠、可解释且可控的AI系统。",
+            "key_takeaways": [
+              "发布 Claude Opus 5.6 与 Claude Sonnet 5.6。",
+              "优化编程、分析及视觉任务处理能力。",
+              "提供相关的系统卡片与详细公告。"
+            ],
+            "highlights": [
+              "Opus 5.6 增强了复杂编程和交互工件的处理深度。",
+              "Sonnet 5.6 提高了日常报告审查和代码修复的质量。"
+            ]
+          },
+          "de": {
+            "title": "Anthropic kündigt Claude Opus 5.6 und Claude Sonnet 5.6 an",
+            "summary": "Anthropic hat die neuen Modelle Claude Opus 5.6 und Claude Sonnet 5.6 vorgestellt, die mehr Intelligenz für Programmierung, Analysen und visuelle Aufgaben bieten. Die Updates zielen darauf ab, sowohl komplexe Wissensarbeiten als auch alltägliche Berichte zu verbessern.",
+            "why_it_matters": "Diese Modellaktualisierungen sollen die Leistungsfähigkeit bei technischen und analytischen Aufgaben steigern und Entwicklern präzisere Werkzeuge an die Hand geben.",
+            "extended_analysis": "Die Weiterentwicklung von KI-Modellen konzentriert sich zunehmend auf spezifische Verbesserungen bei komplexem logischem Denken und praktischen Routineanwendungen.\n\nDie angekündigten Versionen adressieren sowohl die Anforderungen anspruchsvoller Programmierung als auch die Qualität alltäglicher Analysen und Fehlerbehebungen.\n\nDie praktische Integration dieser Systeme in bestehende Arbeitsabläufe bleibt ein zentraler Beobachtungspunkt.",
+            "context": "Anthropic ist ein auf KI-Sicherheit und -Forschung ausgerichtetes Unternehmen, das als Public Benefit Corporation die Entwicklung zuverlässiger und interpretierbarer KI-Systeme verfolgt.",
+            "key_takeaways": [
+              "Einführung von Claude Opus 5.6 und Claude Sonnet 5.6.",
+              "Fokus auf Programmierung, Analyse und visuelle Arbeiten.",
+              "Systemkarten und Ankündigungen bereitgestellt."
+            ],
+            "highlights": [
+              "Opus 5.6 bringt neue Tiefe in komplexe Programmieraufgaben.",
+              "Sonnet 5.6 liefert höhere Qualität bei Berichten und Bugfixes."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     },
     "f8fa148f77fbefe84c677d10ebd98eb81b72ce287a691d5b733311a5c05ba752": {
       "fingerprint": "cff2139c87bb689377792123427654dc54dc090d9aadaf93b8a6f0a47b727782",
@@ -18334,8 +18423,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "094ecf3b7e8407747d3993396e6092252a99fec65d5f17dc98ed6fd8cb442b9d",
-      "retry_after": "2026-12-28T14:06:45.326694+00:00"
+      "fingerprint": "b7f5f3480081d2aa31161b6a627fc7ca44ba0477f19e08d74f67c5a7307f2595",
+      "retry_after": "2026-12-29T01:01:33.206016+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -20728,7 +20817,7 @@
     },
     "654d34ad4d4de377653f6ac443d412168aca72d3dc40fd03b63ad61bd6b1442a": {
       "fingerprint": "82283dc90cf38a821cdf86b881383686b773a644f8278b87e3cdb453894bdf96",
-      "retry_after": "2026-12-28T14:06:45.103020+00:00"
+      "retry_after": "2026-12-29T01:01:26.844245+00:00"
     },
     "2387c8857ccde354707e1afe8dadfc51632e2aa7655307625785511e05645ace": {
       "fingerprint": "b3d3399c533b4102bddd90543030fbd83145c8531d65f8ea101a463f39f52bfd",
@@ -21108,7 +21197,7 @@
     },
     "63ff82b1c011110db1a28c58c3b775bec5e5ccb1069fc09161e79f2f96147fb9": {
       "fingerprint": "db0c4c4c4a24f2f1d119e16c0363215a348fa8d410f102d16c1fad19c41f8370",
-      "retry_after": "2026-12-28T14:06:45.025989+00:00"
+      "retry_after": "2026-12-29T01:01:24.558134+00:00"
     },
     "7eca088c428ad4edb36b209f6e3db00c62358a710e695e2a27dce4439bb21e1e": {
       "fingerprint": "c88c919100b6c10c9c9bb8f9cf637c25ea91f56944ef2961f63e45d5c26197db",
@@ -21206,7 +21295,7 @@
   },
   "daily": {
     "date": "2026-12-28",
-    "count": 2,
+    "count": 3,
     "picks": 0
   }
 }
