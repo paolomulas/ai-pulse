@@ -18423,8 +18423,97 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "2a55577670475d94ca66b0f3487ff291920381b0128cef3bfdf355eb2a22fca9",
-      "retry_after": "2026-12-29T16:02:34.025889+00:00"
+      "fingerprint": "ac4be12b40a1f213513d8984fc890b9f5159f509d3beda5df12883fc06e0bcc8",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "LibreChat: Piattaforma IA Open Source e Self-Hosted",
+            "summary": "LibreChat è una piattaforma di intelligenza artificiale open source e self-hosted progettata per offrire un accesso unificato a molteplici modelli, tra cui OpenAI, Claude, Gemini, DeepSeek e modelli locali. Il progetto integra funzionalità avanzate come agenti, subagenti, MCP e interpretazione del codice.",
+            "why_it_matters": "La piattaforma unifica l'accesso a diversi ecosistemi di IA sotto un unico tetto, garantendo al contempo un controllo sicuro e multi-utente tramite un'infrastruttura auto-ospitata.",
+            "extended_analysis": "Sviluppato in TypeScript e con una notevole popolarità su GitHub con oltre 48.000 stelle, LibreChat risponde alla crescente esigenza di flessibilità e privacy nel panorama dell'intelligenza artificiale. Consente agli utenti di gestire strumenti complessi come la generazione di immagini e voce, la ricerca sul web e la memoria persistente.\n\nDal punto di vista operativo, la natura open source e self-hosted permette alle organizzazioni di mantenere il controllo sui dati e di personalizzare l'esperienza utente attraverso agenti specializzati e canali dedicati.",
+            "context": "Nel panorama attuale dell'IA, la gestione frammentata di diversi provider commerciali e modelli locali rappresenta una sfida costante per sviluppatori e aziende in termini di sicurezza e costi.",
+            "key_takeaways": [
+              "Accesso unificato a OpenAI, Claude, Gemini, DeepSeek e modelli locali.",
+              "Piattaforma completamente open source e self-hosted scritta in TypeScript.",
+              "Inclusione di funzionalità avanzate come agenti, subagenti, MCP e interprete di codice."
+            ],
+            "highlights": [
+              "Oltre 48.700 stelle su GitHub.",
+              "Supporto per accesso multi-utente sicuro, voce e generazione di immagini."
+            ]
+          },
+          "en": {
+            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
+            "summary": "LibreChat is an open-source, self-hosted AI platform that delivers unified access to leading models like OpenAI, Claude, Gemini, DeepSeek, and local alternatives. It features advanced capabilities including agents, subagents, MCP, skills, artifacts, and secure multi-user access.",
+            "why_it_matters": "It bridges multiple AI providers into a single, cohesive interface while giving organizations complete self-hosted control over their infrastructure and data privacy.",
+            "extended_analysis": "Written in TypeScript and boasting over 48,000 stars on GitHub, LibreChat addresses the fragmentation in modern AI tooling. By combining features such as a code interpreter, web search, memory, and voice or image generation, it acts as a comprehensive workspace for diverse artificial intelligence needs.\n\nThe project emphasizes customizability and security, making it suitable for teams looking to deploy flexible AI interfaces without relying strictly on third-party cloud wrappers.",
+            "context": "Organizations increasingly seek unified interfaces that bridge proprietary frontier models and open-weight local alternatives without compromising data sovereignty.",
+            "key_takeaways": [
+              "Unified access to major commercial and local AI models.",
+              "Self-hosted, open-source architecture built with TypeScript.",
+              "Advanced feature set including agents, subagents, MCP, and code execution."
+            ],
+            "highlights": [
+              "Over 48,700 GitHub stars.",
+              "Secure multi-user access with multimodal chat and memory."
+            ]
+          },
+          "es": {
+            "title": "LibreChat: Plataforma de IA de Código Abierto y Autohospedada",
+            "summary": "LibreChat es una plataforma de inteligencia artificial de código abierto y autohospedada que ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales. Incluye características avanzadas como agentes, subagentes, MCP, habilidades e intérprete de código.",
+            "why_it_matters": "Permite a los usuarios y organizaciones consolidar múltiples proveedores de IA en una sola interfaz segura y autohospedada, mejorando el control y la privacidad.",
+            "extended_analysis": "Desarrollado en TypeScript y con más de 48,000 estrellas en GitHub, este proyecto satisface la demanda de herramientas de IA flexibles e integrales. Reúne funciones complejas como búsqueda web, memoria, generación de voz e imagen, y acceso multiusuario seguro.\n\nSu enfoque abierto facilita la adaptación a flujos de trabajo específicos mediante agentes especializados y canales dedicados, reduciendo la dependencia de soluciones fragmentadas.",
+            "context": "El ecosistema de la IA requiere cada vez más soluciones que integren modelos comerciales y locales bajo una infraestructura controlada y privada.",
+            "key_takeaways": [
+              "Acceso unificado a modelos comerciales y locales.",
+              "Arquitectura autohospedada de código abierto en TypeScript.",
+              "Soporte para agentes, subagentes, MCP e intérprete de código."
+            ],
+            "highlights": [
+              "Más de 48,700 estrellas en GitHub.",
+              "Acceso multiusuario seguro y capacidades multimodales."
+            ]
+          },
+          "zh-CN": {
+            "title": "LibreChat：开源自 托管的 AI 平台",
+            "summary": "LibreChat 是一个开源且可自托管的 AI 平台，提供对 OpenAI、Claude、Gemini、DeepSeek 及本地模型的统一访问。它集成了智能体、子智能体、MCP、代码解释器和多用户安全访问等高级功能。",
+            "why_it_matters": "它将多种领先的 AI 模型整合至统一界面中，并通过自托管架构确保了组织对数据和基础设施的完全控制。",
+            "extended_analysis": "该项目使用 TypeScript 编写，在 GitHub 上获得了超过 48,000 颗星标，有效应对了当前 AI 工具碎片化的挑战。通过提供网页搜索、记忆、语音与图像生成以及代码解释器，它满足了多样化的生产力需求。\n\n其开源和多用户友好的特性使其成为需要灵活性与隐私保护的技术团队的理想选择。",
+            "context": "随着大模型种类的激增，开发人员和企业越来越需要能够同时接入专有模型与本地开源模型的统一交互界面。",
+            "key_takeaways": [
+              "支持统一访问主流商业模型与本地模型。",
+              "基于 TypeScript 的开源与自托管架构。",
+              "内置智能体、子智能体、MCP 及代码执行功能。"
+            ],
+            "highlights": [
+              "GitHub 星标超过 48,700 个。",
+              "具备安全的多用户访问与多模态聊天功能。"
+            ]
+          },
+          "de": {
+            "title": "LibreChat: Die Open-Source- und Self-Hosted-KI-Plattform",
+            "summary": "LibreChat ist eine Open-Source- und Self-Hosted-KI-Plattform, die einen einheitlichen Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle ermöglicht. Sie bietet erweiterte Funktionen wie Agenten, Subagenten, MCP, Code-Interpreter und sicheren Multi-User-Zugriff.",
+            "why_it_matters": "Die Plattform bündelt verschiedene KI-Ökosysteme in einer einzigen Schnittstelle und gibt Unternehmen durch die Selbstorchestrierung volle Kontrolle über ihre Daten.",
+            "extended_analysis": "Das in TypeScript geschriebene Projekt verzeichnet über 48.700 Sterne auf GitHub und reagiert auf den Bedarf nach flexiblen und datenschutzfreundlichen KI-Werkzeugen. Es vereint Funktionen wie Websuche, persistentes Gedächtnis, Bild- und Sprachgenerierung sowie Code-Ausführung.\n\nDurch die Open-Source-Natur können Teams die Plattform an ihre spezifischen Anforderungen anpassen und gleichzeitig proprietäre sowie lokale Modelle nahtlos nutzen.",
+            "context": "In der modernen Technologielandschaft ist die Verwaltung zahlreicher unterschiedlicher KI-Anbieter und lokaler Modelle eine wachsende Herausforderung für Infrastruktur und Datenschutz.",
+            "key_takeaways": [
+              "Einheitlicher Zugriff auf kommerzielle und lokale KI-Modelle.",
+              "Open-Source- und Self-Hosted-Architektur auf Basis von TypeScript.",
+              "Erweiterter Funktionsumfang mit Agenten, Subagenten und MCP."
+            ],
+            "highlights": [
+              "Über 48.700 GitHub-Sterne.",
+              "Sicherer Multi-User-Zugriff mit multimodalen Chat-Optionen."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 75,
+        "editor_pick_reason": ""
+      }
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -20906,7 +20995,7 @@
     },
     "654d34ad4d4de377653f6ac443d412168aca72d3dc40fd03b63ad61bd6b1442a": {
       "fingerprint": "82283dc90cf38a821cdf86b881383686b773a644f8278b87e3cdb453894bdf96",
-      "retry_after": "2026-12-29T16:02:33.878727+00:00"
+      "retry_after": "2026-12-30T00:05:16.878615+00:00"
     },
     "2387c8857ccde354707e1afe8dadfc51632e2aa7655307625785511e05645ace": {
       "fingerprint": "b3d3399c533b4102bddd90543030fbd83145c8531d65f8ea101a463f39f52bfd",
@@ -21286,7 +21375,7 @@
     },
     "63ff82b1c011110db1a28c58c3b775bec5e5ccb1069fc09161e79f2f96147fb9": {
       "fingerprint": "db0c4c4c4a24f2f1d119e16c0363215a348fa8d410f102d16c1fad19c41f8370",
-      "retry_after": "2026-12-29T16:02:33.806873+00:00"
+      "retry_after": "2026-12-30T00:05:02.398345+00:00"
     },
     "7eca088c428ad4edb36b209f6e3db00c62358a710e695e2a27dce4439bb21e1e": {
       "fingerprint": "c88c919100b6c10c9c9bb8f9cf637c25ea91f56944ef2961f63e45d5c26197db",
@@ -21384,11 +21473,104 @@
     "7c1188c37cd6b1c4808892675958e6188d6429d2f892713eb00233fdcaac54eb": {
       "fingerprint": "0da24b1914afe8531287768ab74096d657d6c31043c37965e2ba1eecd647af73",
       "retry_after": "2026-12-29T16:02:33.950164+00:00"
+    },
+    "110fd8b08e877c356e9a0442d4f0d40f128493a019a9a806d4b0c9831951af5f": {
+      "fingerprint": "88eb4962d3857f69da86d13f605e5cea3e28b6912ef58dd96437a7e9bc532216",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Spettroscopia JWST rivela abbondanza di H2O nell'atmosfera di WASP-17 b",
+            "summary": "Ricercatori hanno presentato il primo spettro di emissione del pianeta WASP-17 b tramite osservazioni in eclissi del JWST. L'analisi mostra una forte rilevazione di acqua nell'atmosfera e profili termici specifici.",
+            "why_it_matters": "Lo studio approfondisce la comprensione delle atmosfere degli esopianeti giganti gassosi e testa la sensibilità dei modelli di spettroscopia del telescopio.",
+            "extended_analysis": "Il team ha analizzato i dati ottenuti coprendo una gamma di lunghezze d'onda da 0,6 a 2,8 micron. L'indagine indica un'abbondanza di acqua superiore a quella solare e un profilo di temperatura non invertito. Rimangono inoltre aspetti legati alla temperatura interna stimata e alla luce riflessa.",
+            "context": "Il lavoro rientra nelle attività del JWST Telescope Scientist Team tramite il programma DREAMS per l'analisi delle atmosfere esoplanetarie.",
+            "key_takeaways": [
+              "Presentato il primo spettro di emissione di WASP-17 b con il JWST.",
+              "Rilevazione di H2O nell'atmosfera diurna con forte significatività statistica.",
+              "Evidenziata la sensibilità dei risultati alle scelte di parametrizzazione."
+            ],
+            "highlights": [
+              "Copertura spettrale da 0,6 a 2,8 micron.",
+              "Rilevazione di H2O a 6,4 sigma."
+            ]
+          },
+          "en": {
+            "title": "JWST Spectroscopy Reveals Water Abundance in WASP-17 b Atmosphere",
+            "summary": "Researchers present the first emission spectrum of hot Jupiter WASP-17 b using JWST eclipse observations. The retrieval analysis reveals a strong detection of H2O and specific temperature characteristics.",
+            "why_it_matters": "This research enhances our knowledge of gas giant exoplanet atmospheres while demonstrating methodological sensitivities in telescope data retrieval.",
+            "extended_analysis": "Covering a wavelength range from 0.6 to 2.8 microns, the analysis favors a super-solar water abundance and a non-inverted temperature-pressure profile. Brightness temperature examination further suggests potential high internal temperatures or reflected light contributions.",
+            "context": "This study is part of the JWST Telescope Scientist Team series utilizing Guaranteed Time Observations for exoplanet atmospheric reconnaissance.",
+            "key_takeaways": [
+              "First emission spectrum of WASP-17 b using NIRISS SOSS mode.",
+              "Strong detection of water vapor in the dayside atmosphere.",
+              "Insights into model sensitivities during light curve fitting."
+            ],
+            "highlights": [
+              "Wavelength range covering 0.6 to 2.8 microns.",
+              "H2O detection achieved at a 6.4 sigma level."
+            ]
+          },
+          "es": {
+            "title": "Espectroscopía del JWST detecta abundante agua en WASP-17 b",
+            "summary": "Investigadores presentan el primer espectro de emisión del gigante gaseoso WASP-17 b utilizando observaciones de eclipse del telescopio JWST. El análisis revela una fuerte presencia de agua.",
+            "why_it_matters": "El estudio amplía el conocimiento sobre la composición atmosférica de los exoplanetas y evalúa la precisión de los modelos espectroscópicos.",
+            "extended_analysis": "Mediante el rango de longitud de onda de 0,6 a 2,8 micras, el análisis muestra una abundancia de H2O superior a la solar y perfiles térmicos específicos. Los datos también sugieren posibles efectos de temperatura interna elevada.",
+            "context": "El trabajo forma parte de las investigaciones del equipo de científicos del JWST enfocadas en el estudio de atmósferas exoplanetarias.",
+            "key_takeaways": [
+              "Primer espectro de emisión obtenido para WASP-17 b.",
+              "Fuerte detección de vapor de agua en la atmósfera diurna.",
+              "Identificación de sensibilidades en los parámetros del modelo."
+            ],
+            "highlights": [
+              "Observación en el rango de 0,6 a 2,8 micras.",
+              "Detección de H2O con una significancia diurna de 6,4 sigma."
+            ]
+          },
+          "zh-CN": {
+            "title": "JWST光谱揭示WASP-17 b大气中富含水蒸气",
+            "summary": "研究人员利用JWST的日食观测数据，展示了热木星WASP-17 b的首个发射光谱。分析结果显示其日侧大气中检测到了强烈的水汽信号。",
+            "why_it_matters": "这项研究深化了对外气行星大气成分 and 结构特征的理解，同时指出了光谱反演模型对参数设定的敏感性。",
+            "extended_analysis": "该研究覆盖0.6至2.8微米的波长范围，反演分析倾向于超太阳丰度的大气水蒸气含量以及未反转的温压剖面。亮温检查还表明可能存在较高的内部温度或反射光贡献。",
+            "context": "该工作是JWST望远镜科学家团队利用保证时间观测进行系外行星大气 reconnaissance 系列研究的一部分。",
+            "key_takeaways": [
+              "首次获得WASP-17 b的红外发射光谱。",
+              "在日侧大气中以高置信度检测到水蒸气。",
+              "强调了光变曲线拟合中对参数选择的敏感度。"
+            ],
+            "highlights": [
+              "波长覆盖范围为0.6至2.8微米。",
+              "H2O检测显著性达到6.4sigma。"
+            ]
+          },
+          "de": {
+            "title": "JWST-Spektroskopie zeigt Wasserdampf in der Atmosphäre von WASP-17 b",
+            "summary": "Forschende präsentieren das erste Emissionsspektrum des heißen Jupiters WASP-17 b anhand von JWST-Finsternisbeobachtungen. Die Analyse zeigt eine starke Wasserdampf-Detektion.",
+            "why_it_matters": "Die Arbeit vertieft das Verständnis von Exoplanetenatmosphären und zeigt methodische Empfindlichkeiten bei der Datenmodellierung auf.",
+            "extended_analysis": "Die Daten im Wellenlängenbereich von 0,6 bis 2,8 Mikrometern begünstigen eine übersolare Häufigkeit von H2O sowie ein nicht-invertiertes Temperatur-Druck-Profil. Zudem deuten Untersuchungen der Helligkeitstemperatur auf mögliche innere Temperaturen hin.",
+            "context": "Die Studie ist Teil einer Untersuchungsreihe des JWST Telescope Scientist Teams zur Erkundung von Exoplanetenatmosphären.",
+            "key_takeaways": [
+              "Erstes Emissionsspektrum von WASP-17 b mittels JWST erstellt.",
+              "Starke Detektion von H2O in der Tagseite der Atmosphäre.",
+              "Hervorhebung von Modellabhängigkeiten bei der Lichtkurvenanpassung."
+            ],
+            "highlights": [
+              "Wellenlängenbereich von 0,6 bis 2,8 Mikrometern.",
+              "H2O-Nachweis mit einer Signifikanz von 6,4 Sigma."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 45,
+        "editor_pick_reason": ""
+      }
     }
   },
   "daily": {
     "date": "2026-12-29",
-    "count": 1,
+    "count": 3,
     "picks": 0
   }
 }
