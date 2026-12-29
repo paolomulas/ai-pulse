@@ -18423,8 +18423,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "b7f5f3480081d2aa31161b6a627fc7ca44ba0477f19e08d74f67c5a7307f2595",
-      "retry_after": "2026-12-29T01:01:33.206016+00:00"
+      "fingerprint": "a26412a6f68a2611510def3fa574acd4af3df6069487af7c517a475b31982873",
+      "retry_after": "2026-12-29T08:25:49.827714+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -20615,7 +20615,96 @@
     },
     "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8": {
       "fingerprint": "9fa340d3ec4fc06064ac23bfa65676a8c47df1bd0fc71a68a6e37697bdd2f35f",
-      "retry_after": "2026-12-24T07:57:00.840155+00:00"
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "L'adozione dell'IA aziendale accelera nel 2026",
+            "summary": "L'utilizzo dell'IA aziendale è più che raddoppiato nel 2026, con la diffusione di agenti autonomi in vari settori. OpenAI News evidenzia come le aziende pioniere lavorano con l'IA per prepararsi alle imprese basate su agenti nel 2027.",
+            "why_it_matters": "La crescita dell'adozione evidenzia una divisione crescente tra le aziende, rendendo cruciale comprendere le strategie delle imprese pioniere per restare competitivi nel 2027.",
+            "extended_analysis": "Nel corso del 2026 l'utilizzo dell'intelligenza artificiale nelle imprese ha registrato un'accelerazione significativa, superando i livelli precedenti. La diffusione di agenti autonomi in differenti settori industriali sta ridisegnando i processi operativi, sebbene si registri un divario marcato tra le aziende. Le organizzazioni all'avanguardia stanno ridefinendo i propri flussi di lavoro, ponendo le basi per l'era delle imprese basate su agenti nel 2027.\n\nPer gli operatori economici e i professionisti del settore, analizzare il divario tra le imprese consente di anticipare le dinamiche di mercato future. Sarà fondamentale monitorare l'evoluzione delle strategie di adozione e l'impatto operativo concreto degli agenti nel corso del prossimo anno.",
+            "context": "I dati descrivono lo stato dell'adozione dell'IA aziendale registrato nel 2026, evidenziando una forte crescita e un divario tecnologico tra le imprese che richiede una preparazione mirata per il 2027.",
+            "key_takeaways": [
+              "L'uso dell'IA aziendale è più che raddoppiato nel 2026.",
+              "Gli agenti intelligenti si sono diffusi in diversi settori industriali.",
+              "È emerso un divario marcato tra le aziende nell'adozione delle tecnologie."
+            ],
+            "highlights": [
+              "Raddoppio dell'utilizzo dell'IA aziendale nel 2026 secondo OpenAI News.",
+              "Preparazione in corso per le imprese basate su agenti nel 2027."
+            ]
+          },
+          "en": {
+            "title": "Enterprise AI Adoption Accelerates in 2026",
+            "summary": "Enterprise AI use more than doubled in 2026 as agents spread across industries. OpenAI News explores how frontier firms work with AI and how organizations can prepare for agentic enterprises in 2027.",
+            "why_it_matters": "The dramatic growth in AI adoption highlights a widening gap between companies, making it essential to understand pioneer strategies to remain competitive in 2027.",
+            "extended_analysis": "Throughout 2026, enterprise artificial intelligence utilization experienced a rapid acceleration, more than doubling previous levels. The proliferation of AI agents across various industrial sectors is actively transforming operations, while an expanding gap separates early adopters from lagging firms. Frontier organizations are adapting their workflows to prepare for fully agentic enterprises expected to take shape in 2027.\n\nObserving these shifts offers crucial insight into the economic and structural changes driven by enterprise technology. Observers should watch how companies bridge the adoption gap and how agentic workflows mature in the upcoming year.",
+            "context": "The data reflects reported corporate AI adoption trends during 2026, illustrating widespread agent deployment and an increasing divergence in readiness among organizations.",
+            "key_takeaways": [
+              "Enterprise AI use more than doubled over the course of 2026.",
+              "AI agents spread broadly across various industrial sectors.",
+              "A growing technological gap has emerged between companies."
+            ],
+            "highlights": [
+              "Enterprise AI use more than doubled in 2026.",
+              "Focus shifts toward preparing for agentic enterprises in 2027."
+            ]
+          },
+          "es": {
+            "title": "La adopción de la IA empresarial se acelera en 2026",
+            "summary": "El uso de la IA empresarial más que se duplicó en 2026 y los agentes se extendieron por diversas industrias. OpenAI News analiza cómo las empresas pioneras trabajan con la inteligencia artificial y se preparan para las empresas agénticas en 2027.",
+            "why_it_matters": "La rápida expansión de la IA revela una brecha creciente entre las compañías, lo que hace vital examinar las tácticas de las firmas punteras para afrontar el horizonte de 2027.",
+            "extended_analysis": "A lo largo de 2026, la utilización de la inteligencia artificial en el ámbito corporativo experimentó un crecimiento acelerado. La adopción se duplicó con creces mientras los agentes autónomos ganaban terreno en múltiples sectores, acentuando las diferencias operativas entre las organizaciones. Las firmas líderes están reconfigurando sus operaciones para anticiparse al auge de las empresas agénticas en 2027.\n\nEste panorama subraya la necesidad de comprender las dinámicas de transformación digital en curso. Será clave observar de cerca cómo evoluciona la brecha tecnológica y qué impacto real tendrán los agentes en los modelos de negocio durante el próximo año.",
+            "context": "El informe describe el estado de la adopción corporativa de IA en 2026, señalando un incremento notable en el uso y una separación evidente en la preparación digital de las empresas.",
+            "key_takeaways": [
+              "El uso de la IA empresarial más que se duplicó en 2026.",
+              "Los agentes autónomos se expandieron por múltiples sectores industriales.",
+              "Se consolidó una brecha significativa entre las compañías."
+            ],
+            "highlights": [
+              "El uso corporativo de la IA duplicó con creces sus cifras en 2026.",
+              "Las empresas se preparan para modelos agénticos en 2027."
+            ]
+          },
+          "zh-CN": {
+            "title": "2026年企业人工智能应用加速普及",
+            "summary": "2026年企业人工智能的使用量增加了一倍以上，智能体在各行业中广泛传播。OpenAI News探讨了领先企业如何与人工智能协作，以及如何为2027年的智能体企业做好准备。",
+            "why_it_matters": "应用规模的大幅增长凸显了企业间日益扩大的差距，了解领先企业的运作方式对于在2027年保持竞争力至关重要。",
+            "extended_analysis": "在2026年期间，企业级人工智能的应用实现了显著加速，使用量较以往翻了一番多。随着各类智能体在不同行业中不断普及，企业的日常运营模式正在发生深刻变化，同时领先企业与落后企业之间的差距也在拉开。前沿机构正在重新审视工作流程，为迎接2027年智能体企业的到来奠定基础。\n\n观察这些市场变化有助于理解企业技术转型的宏观经济与结构性趋势。未来需要密切关注企业如何缩小应用差距，以及智能体工作流在接下来的发展情况。",
+            "context": "该动态反映了2026年企业人工智能应用的发展趋势，展示了智能体的广泛部署以及各类机构在技术准备度上的分化现象。",
+            "key_takeaways": [
+              "2026年企业人工智能的使用量增加了一倍以上。",
+              "人工智能智能体在各大工业领域实现广泛传播。",
+              "企业在技术应用方面出现了日益明显的差距。"
+            ],
+            "highlights": [
+              "2026年企业人工智能使用量实现翻倍增长。",
+              "重点关注2027年面向智能体企业的筹备工作。"
+            ]
+          },
+          "de": {
+            "title": "Unternehmens-KI-Nutzung beschleunigt sich im Jahr 2026",
+            "summary": "Die Nutzung von Unternehmens-KI hat sich 2026 mehr als verdoppelt, während sich KI-Agenten über Branchen hinweg ausbreiteten. OpenAI News zeigt, wie Vorreiterunternehmen mit KI arbeiten und sich auf agentenbasierte Unternehmen im Jahr 2027 vorbereiten.",
+            "why_it_matters": "Das rasante Wachstum verdeutlicht eine größer werdende Kluft zwischen Unternehmen. Das Verstehen von Pionierstrategien ist entscheidend, um im Jahr 2027 wettbewerbsfähig zu bleiben.",
+            "extended_analysis": "Im Verlauf des Jahres 2026 erlebte der Einsatz künstlicher Intelligenz in Unternehmen eine starke Beschleunigung, wobei sich die Nutzung mehr als verdoppelte. Die Verbreitung von KI-Agenten in verschiedenen Branchen verändert betriebliche Abläufe nachhaltig, während gleichzeitig eine spürbare Kluft zwischen Vorreitern und Nachzüglern entsteht. Führende Organisationen passen ihre Arbeitsabläufe an, um sich auf voll agentenbasierte Unternehmen im Jahr 2027 vorzubereiten.\n\nDiese Entwicklung liefert wichtige Einblicke in den wirtschaftlichen und strukturellen Wandel durch Unternehmestechnologie. Es wird wichtig sein zu beobachten, wie Unternehmen die Kluft bei der Einführung überwinden und sich agentenbasierte Workflows im kommenden Jahr entwickeln.",
+            "context": "Die Berichterstattung beleuchtet Trends bei der unternehmerischen KI-Nutzung im Jahr 2026 und zeigt eine starke Ausbreitung von Agenten sowie eine zunehmende Divergenz bei der technologischen Bereitschaft.",
+            "key_takeaways": [
+              "Die Nutzung von Unternehmens-KI hat sich 2026 mehr als verdoppelt.",
+              "KI-Agenten breiteten sich branchenübergreifend aus.",
+              "Zwischen den Unternehmen hat sich eine technologische Kluft gebildet."
+            ],
+            "highlights": [
+              "Verdoppelung der unternehmerischen KI-Nutzung im Jahr 2026.",
+              "Vorbereitung auf agentenbasierte Unternehmen im Jahr 2027."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 65,
+        "editor_pick_reason": ""
+      }
     },
     "426d0015ac9915237d670771b8358e1381d0be7482963a410ca2abd077a2e9fd": {
       "fingerprint": "d66290c652840f2214586eeb72c2f956a9b926ae36073c9777148b4aae0e5c8a",
@@ -20817,7 +20906,7 @@
     },
     "654d34ad4d4de377653f6ac443d412168aca72d3dc40fd03b63ad61bd6b1442a": {
       "fingerprint": "82283dc90cf38a821cdf86b881383686b773a644f8278b87e3cdb453894bdf96",
-      "retry_after": "2026-12-29T01:01:26.844245+00:00"
+      "retry_after": "2026-12-29T08:25:42.117897+00:00"
     },
     "2387c8857ccde354707e1afe8dadfc51632e2aa7655307625785511e05645ace": {
       "fingerprint": "b3d3399c533b4102bddd90543030fbd83145c8531d65f8ea101a463f39f52bfd",
@@ -21197,7 +21286,7 @@
     },
     "63ff82b1c011110db1a28c58c3b775bec5e5ccb1069fc09161e79f2f96147fb9": {
       "fingerprint": "db0c4c4c4a24f2f1d119e16c0363215a348fa8d410f102d16c1fad19c41f8370",
-      "retry_after": "2026-12-29T01:01:24.558134+00:00"
+      "retry_after": "2026-12-29T08:25:31.915155+00:00"
     },
     "7eca088c428ad4edb36b209f6e3db00c62358a710e695e2a27dce4439bb21e1e": {
       "fingerprint": "c88c919100b6c10c9c9bb8f9cf637c25ea91f56944ef2961f63e45d5c26197db",
@@ -21294,8 +21383,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-28",
-    "count": 3,
+    "date": "2026-12-29",
+    "count": 1,
     "picks": 0
   }
 }
