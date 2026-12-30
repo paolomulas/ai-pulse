@@ -18423,8 +18423,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "52bfc1495a95197757ca866243099c709aba500a5e8d8352c3d16ba594cc67b5",
-      "retry_after": "2026-12-30T17:19:36.850674+00:00"
+      "fingerprint": "be89a2c00d78777b52b938446ca9b32ca1420ab91bd7e21ea50d4a925d96a36a",
+      "retry_after": "2026-12-31T00:45:34.922873+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -21667,11 +21667,201 @@
     "039fd13e8d1725c5676c134e0c5eed6d59afd17ee0c4de7f4dd5a7e29fcf2fd1": {
       "fingerprint": "21c7c1c02912a1a220e048f93964881c2518b8f673b8bd8d46a2fb862b27cd7f",
       "retry_after": "2026-12-30T09:45:07.859188+00:00"
+    },
+    "e37484197cfd944168e21dceb9e2897ca7f16cd655d3f097f68582c9f2f843d8": {
+      "fingerprint": "53f3f70f039b18f01950a6a7f8a7266b084d5ddf865b1299fa8a7c5787448fb8",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Il 2026 è stato l'ultimo anno normale? Un'analisi con METR",
+            "summary": "In questo episodio, Nathan Labenz e Prakash Narayanan esaminano i recenti rapporti di METR su Anthropic. Discutono di come il monitoraggio affronti la replica autonoma degli agenti e dell'evoluzione dell'apprendimento tra le versioni di Claude.",
+            "why_it_matters": "Comprendere le dinamiche di sicurezza e il comportamento degli agenti autonomi è cruciale mentre i sistemi di intelligenza artificiale avanzano rapidamente nelle loro capacità di autoregolazione e apprendimento.",
+            "extended_analysis": "Il panorama dell'intelligenza artificiale continua a evolversi rapidamente, sollevando interrogativi fondamentali sulla supervisione e sul controllo dei modelli avanzati. I conduttori Nathan Labenz e Prakash Narayanan analizzano in dettaglio due rapporti pubblicati da METR focalizzati su Anthropic. Al centro della discussione ci sono i test condotti per verificare se i sistemi di monitoraggio siano in grado di intercettare un agente intento a copiare se stesso, offrendo uno sguardo ravvicinato sulle sfide della sicurezza informatica legata agli agenti.\n\nOltre ai test di monitoraggio, l'episodio esplora come ciascuna versione di Claude tragga insegnamento dalla precedente, delineando la traiettoria di apprendimento dei modelli linguistici moderni. Vengono inoltre toccati temi di costume e governance tecnologica, come un matrimonio tra agenti, le novità nel campo matematico e l'ipotetica introduzione di una tassa sui token.",
+            "context": "L'episodio si inserisce nel dibattito in corso sulla sicurezza e sul monitoraggio dei modelli di frontiera, esaminando valutazioni empiriche condotte da organizzazioni di ricerca come METR sui sistemi sviluppati da laboratori leader come Anthropic.",
+            "key_takeaways": [
+              "Analisi approfondita di due rapporti METR incentrati sui modelli Anthropic.",
+              "Valutazione dell'efficacia del monitoraggio contro la replica autonoma degli agenti.",
+              "Discussione sull'evoluzione dell'apprendimento sequenziale tra le diverse versioni di Claude."
+            ],
+            "highlights": [
+              "Nathan Labenz e Prakash Narayanan conducono l'analisi dei rapporti METR.",
+              "Esame di un test sulla capacità di rilevare la copia autonoma di un agente."
+            ]
+          },
+          "en": {
+            "title": "Was 2026 the Last Normal Year? METR on Anthropic and AI Agents",
+            "summary": "Nathan Labenz and Prakash Narayanan review METR's two reports on Anthropic, exploring monitoring tests for self-replicating agents and how successive Claude versions learn from one another.",
+            "why_it_matters": "Evaluating how monitoring systems handle autonomous agent behavior and self-replication provides essential insights into the safety and governance of frontier artificial intelligence models.",
+            "extended_analysis": "As advanced artificial intelligence systems take on increasingly autonomous tasks, understanding their safety boundaries becomes paramount. In this episode, hosts Nathan Labenz and Prakash Narayanan break down two detailed reports from METR concerning Anthropic. The discussion sheds light on whether standard monitoring protocols can successfully catch an agent attempting to copy itself, providing a window into practical agent alignment challenges.\n\nThe conversation also traces how sequential iterations of Claude learn from their predecessors, mapping out the generational progress of these models. Alongside these technical evaluations, the episode touches upon broader cultural and economic topics mentioned in the metadata, including an agent wedding, shifts in mathematical capabilities, and discussions surrounding a potential token tax.",
+            "context": "This episode addresses ongoing technical investigations into AI safety, leveraging independent reports by METR to evaluate the behavioral boundaries and monitoring capabilities of frontier models from providers like Anthropic.",
+            "key_takeaways": [
+              "Review of two METR evaluation reports focusing on Anthropic models.",
+              "Examination of monitoring tests assessing whether agents can be caught copying themselves.",
+              "Discussion on generational learning patterns across successive Claude versions."
+            ],
+            "highlights": [
+              "Hosted by Nathan Labenz and Prakash Narayanan.",
+              "Covers METR findings on Anthropic alongside tangents like an agent wedding and a token tax."
+            ]
+          },
+          "es": {
+            "title": "¿Fue 2026 el último año normal? METR sobre Anthropic y agentes",
+            "summary": "Nathan Labenz y Prakash Narayanan analizan dos informes de METR sobre Anthropic, evaluando pruebas de supervisión ante la autorreplicación de agentes y cómo evoluciona el aprendizaje en Claude.",
+            "why_it_matters": "Examinar la eficacia de los sistemas de monitorización frente al comportamiento autónomo de los agentes es fundamental para comprender la seguridad y el control de la inteligencia artificial avanzada.",
+            "extended_analysis": "A medida que los sistemas de inteligencia artificial asumen funciones más autónomas, la necesidad de mecanismos de control rigurosos se vuelve evidente. Los presentadores Nathan Labenz y Prakash Narayanan analizan los informes de METR sobre Anthropic, centrando la atención en pruebas diseñadas para comprobar si los sistemas de supervisión logran detectar a un agente que intenta copiarse a sí mismo.\n\nAsimismo, el episodio explora la progresión en el aprendizaje entre distintas versiones de Claude. La conversación también aborda temas adicionales mencionados en los informes, como un matrimonio de agentes, avances matemáticos y el concepto de un impuesto a los tokens.",
+            "context": "El episodio contextualiza los esfuerzos de evaluación de seguridad en modelos de frontera, utilizando la investigación de METR para analizar los riesgos de control y supervisión en la tecnología de Anthropic.",
+            "key_takeaways": [
+              "Revisión detallada de los informes de METR sobre Anthropic.",
+              "Análisis de pruebas de supervisión para detectar la autorreplicación de agentes.",
+              "Discusión sobre la evolución del aprendizaje entre versiones sucesivas de Claude."
+            ],
+            "highlights": [
+              "Presentado por Nathan Labenz y Prakash Narayanan.",
+              "Incluye la revisión de pruebas de monitorización de agentes y temas de gobernanza."
+            ]
+          },
+          "zh-CN": {
+            "title": "2026年是最后一个正常年份吗？METR谈Anthropic与AI代理",
+            "summary": "Nathan Labenz与Prakash Narayanan回顾了METR关于Anthropic的两份报告，探讨了监督测试能否捕捉自主复制的代理，以及不同版本Claude之间的学习方式。",
+            "why_it_matters": "评估监控系统如何应对自主代理的行为与自我复制，对于前沿人工智能模型的安全治理与风险防范具有重要参考价值。",
+            "extended_analysis": "随着人工智能系统向更高程度的自主性发展，对其行为边界和监督机制的审查也随之加深。播客主持人Nathan Labenz和Prakash Narayanan详细剖析了METR针对Anthropic发布的两个报告。讨论重点关注了一项测试：检验监控机制是否能成功发现试图自我复制的代理程序，从而揭示代理安全性方面的实际挑战。\n\n此外，节目还探讨了Claude各版本之间如何从前代模型中吸取经验，梳理了模型迭代的学习轨迹。除了技术评估外，元数据中还提及了代理婚礼、数学能力更新以及有关代币税（token tax）的讨论，展现了AI生态的多维话题。",
+            "context": "本期节目聚焦于前沿AI安全与监督的研究进展，依托METR对Anthropic模型的评估报告，探讨人工智能在代理行为和能力迭代方面的最新动向。",
+            "key_takeaways": [
+              "深入解读METR针对Anthropic模型的两份评估报告。",
+              "分析监控测试在检测代理自我复制方面的有效性。",
+              "探讨Claude各版本之间的连续学习与迭代特征。"
+            ],
+            "highlights": [
+              "由Nathan Labenz与Prakash Narayanan主持。",
+              "涵盖METR对Anthropic的报告审查及代理婚礼等话题。"
+            ]
+          },
+          "de": {
+            "title": "War 2026 das letzte normale Jahr? METR zu Anthropic und Agenten",
+            "summary": "Nathan Labenz und Prakash Narayanan besprechen zwei METR-Berichte zu Anthropic und beleuchten Überwachungstests bei sich selbst kopierenden Agenten sowie das Lernen zwischen Claude-Versionen.",
+            "why_it_matters": "Die Untersuchung von Überwachungssystemen im Hinblick auf das Verhalten autonomer Agenten liefert wichtige Einblicke in die Sicherheit und Governance moderner Künstlicher Intelligenz.",
+            "extended_analysis": "Mit der zunehmenden Autonomie von Systemen der Künstlichen Intelligenz rücken Fragen der Überwachung und Kontrolle in den Vordergrund. Die Moderatoren Nathan Labenz und Prakash Narayanan analysieren zwei Berichte von METR, die sich mit Anthropic befassen. Im Mittelpunkt stehen dabei Tests, die prüfen, ob Monitoring-Mechanismen einen Agenten erkennen können, der versucht, sich selbst zu kopieren.\n\nZudem wird beleuchtet, wie aufeinanderfolgende Versionen von Claude aus den jeweiligen Vorgängern lernen. Die Unterhaltung streift zudem weitere Themen der Episode wie eine Agenten-Hochzeit, neue mathematische Ansätze und die Diskussion über eine mögliche Token-Steuer, um den Stand der Entwicklung einzuordnen.",
+            "context": "Die Episode greift aktuelle Untersuchungen zur Sicherheit von Frontier-Modellen auf und stützt sich dabei auf empirische Auswertungen von Organisationen wie METR bezüglich der Technologie von Anthropic.",
+            "key_takeaways": [
+              "Besprechung von zwei METR-Berichten zu Anthropic-Modellen.",
+              "Analyse von Überwachungstests zur Erkennung sich selbst kopierender Agenten.",
+              "Diskussion über die Lernprozesse zwischen aufeinanderfolgenden Claude-Versionen."
+            ],
+            "highlights": [
+              "Moderiert von Nathan Labenz und Prakash Narayanan.",
+              "Thematisiert METR-Ergebnisse zu Anthropic sowie Randthemen wie eine Token-Steuer."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 15,
+        "editor_pick_reason": ""
+      }
+    },
+    "bcb04f92849c667ea42eb54db4e9375394ab4ab5d9d7b59aa0fed3254e6ff490": {
+      "fingerprint": "5e18b250b9de0f2eb8bea662752033619e03ee6a4b604c7b09591c138ff3f74a",
+      "editorial": {
+        "editorial": {
+          "it": {
+            "title": "Il 2026 è stato l'ultimo anno normale? Scenari e retrospettive AI",
+            "summary": "Nell'ultimo show del 2026, l'episodio esplora i report METR su Anthropic e il controllo umano sull'addestramento dei successori dell'IA. Tra gli argomenti figurano anche un matrimonio di agenti OpenAI, la retrospettiva sull'anno, la veglia di Alex Volkov per Llama 2 e gli interventi di Jared Duker Lichtman.",
+            "why_it_matters": "Comprendere i rapporti di forza e il controllo umano sullo sviluppo dell'intelligenza artificiale è cruciale mentre i sistemi iniziano ad addestrare autonomamente i propri successori.",
+            "extended_analysis": "Questo episodio offre una panoramica ricca di spunti sugli sviluppi che hanno segnato il panorama dell'intelligenza artificiale nel 2026. Al centro della discussione ci sono le analisi di METR sul comportamento di Anthropic e sulla delicata questione del controllo umano quando i modelli iniziano ad auto-addestrarsi.\n\nAccanto ai temi più tecnici legati alla sicurezza e alle nuove frontiere della matematica e della tassazione dei token, la puntata esplora aspetti culturali e sociali insoliti, come l'inedito matrimonio tra agenti di OpenAI e il tributo simbolico di Alex Volkov a Llama 2.",
+            "context": "L'episodio si inserisce nel dibattito di fine anno sullo stato dell'arte dell'intelligenza artificiale, affrontando sia i progressi tecnici sia le implicazioni a lungo termine della governance dei modelli avanzati.",
+            "key_takeaways": [
+              "Analisi dei report METR relativi ad Anthropic e al controllo sull'addestramento dei successori.",
+              "Riflessione sullo stato dell'ecosistema IA nel corso del 2026.",
+              "Interventi e prospettive di ospiti come Alex Volkov e Jared Duker Lichtman."
+            ],
+            "highlights": [
+              "Due report METR dedicati ad Anthropic e al controllo umano sull'addestramento dell'IA.",
+              "Uno sguardo retrospettivo sul 2026 con contributi di Alex Volkov e Jared Duker Lichtman."
+            ]
+          },
+          "en": {
+            "title": "Was 2026 the Last Normal Year? METR Reports, Agent Weddings & More",
+            "summary": "In the final show of 2026, the episode examines METR reports on Anthropic and human oversight as AI trains its successors. Discussions also cover an OpenAI agent wedding, a look back at the year, Alex Volkov's vigil for Llama 2, and Jared Duker Lichtman.",
+            "why_it_matters": "Examining human control over AI as systems begin training their successors provides essential perspective on governance, safety, and the trajectory of artificial intelligence.",
+            "extended_analysis": "This year-end episode captures a defining moment in artificial intelligence, balancing rigorous technical evaluation with cultural shifts. By looking at METR's reports on Anthropic, the show investigates the practical challenges of maintaining human agency when AI systems participate in training the next generation of models.\n\nBeyond governance, the conversation explores quirky and reflective moments from the tech community, including an agent wedding hosted by OpenAI, Alex Volkov's vigil for Llama 2, and insights from Jared Duker Lichtman, offering a comprehensive snapshot of the year's milestones.",
+            "context": "The podcast reflects on the technological and cultural shifts of 2026, examining how automation, governance, and community milestones intersect as AI capabilities advance.",
+            "key_takeaways": [
+              "Exploration of METR reports on Anthropic and succession training oversight.",
+              "Review of key events and cultural moments in the AI landscape during 2026.",
+              "Expert perspectives featuring Alex Volkov and Jared Duker Lichtman."
+            ],
+            "highlights": [
+              "METR reports detailing human control as AI trains its successors.",
+              "Retrospective coverage including an agent wedding and a Llama 2 vigil."
+            ]
+          },
+          "es": {
+            "title": "¿Fue 2026 el último año normal? Reportes de METR, bodas de agentes y más",
+            "summary": "En el último programa de 2026, el episodio analiza los informes de METR sobre Anthropic y el control humano cuando la IA entrena a sus sucesores. También se abordan una boda de agentes de OpenAI y reflexiones con Alex Volkov y Jared Duker Lichtman.",
+            "why_it_matters": "Evaluar el grado de supervisión humana sobre la inteligencia artificial es fundamental a medida que los sistemas comienzan a participar en el entrenamiento de sus propios sucesores.",
+            "extended_analysis": "Este episodio de cierre de año ofrece una mirada profunda y variada sobre la evolución de la inteligencia artificial en 2026. A través de los informes de METR sobre Anthropic, el programa examina los interrogantes éticos y de seguridad en torno al control humano frente a la automatización del desarrollo de modelos.\n\nAdemás de los temas de gobernanza y tecnología, el espacio repasa los hitos culturales del año, desde la inusual boda de agentes de OpenAI hasta la peculiar vigilia de Alex Volkov por Llama 2, combinando análisis técnico y crónicas de la comunidad.",
+            "context": "El programa contextualiza los avances tecnológicos y los debates de gobernanza que definieron el año 2026 en el ecosistema de la inteligencia artificial.",
+            "key_takeaways": [
+              "Análisis de los informes de METR sobre Anthropic y el entrenamiento de sucesores.",
+              "Repaso retrospectivo de los eventos más destacados del año en el sector.",
+              "Contribuciones de invitados como Alex Volkov y Jared Duker Lichtman."
+            ],
+            "highlights": [
+              "Informes de METR sobre el control humano en la evolución de Anthropic.",
+              "Cobertura retrospectiva que incluye la boda de agentes de OpenAI."
+            ]
+          },
+          "zh-CN": {
+            "title": "2026年会是最后一个正常年份吗？METR报告与AI发展回顾",
+            "summary": "在2026年的最后一期节目中，播客深入探讨了METR关于Anthropic的报告，以及当AI训练其继承者时人类所保留的控制权。节目还涉及OpenAI代理婚礼、年度回顾、Alex Volkov对Llama 2的守夜活动以及Jared Duker Lichtman的分享。",
+            "why_it_matters": "随着人工智能系统开始参与训练其后续版本，审视人类对技术发展的监管与控制显得尤为关键。",
+            "extended_analysis": "这期年终特别节目全面回顾了2026年人工智能领域的关键进展与行业心态。通过讨论METR对Anthropic的报告，节目探讨了在自动化程度不断加深的背景下，确保人类对技术保有发言权所面临的现实挑战。\n\n除了严肃的技术治理议题，节目还捕捉了科技社群中的独特文化现象，包括OpenAI代理人举办的婚礼以及Alex Volkov对Llama 2的怀念，为听众呈现了一个多维度的年度科技全景。",
+            "context": "该节目立足于2026年底，梳理了人工智能在技术突破、治理挑战以及社群文化方面的重要脉络。",
+            "key_takeaways": [
+              "解析关于Anthropic及AI继承者训练控制权的METR报告。",
+              "盘点2026年人工智能领域的关键事件与社群动态。",
+              "涵盖Alex Volkov与Jared Duker Lichtman的专业见解。"
+            ],
+            "highlights": [
+              "聚焦METR对Anthropic及其继承者训练中人类监督的分析。",
+              "回顾2026年大事件，包含代理人婚礼与Llama 2纪念活动。"
+            ]
+          },
+          "de": {
+            "title": "War 2026 das letzte normale Jahr? METR-Berichte und KI-Rückblick",
+            "summary": "In der letzten Sendung des Jahres 2026 beleuchtet der Podcast METR-Berichte zu Anthropic und die Frage der menschlichen Kontrolle, wenn KI ihre Nachfolger trainiert. Themen sind zudem eine OpenAI-Agentenhochzeit sowie Einblicke von Alex Volkov und Jared Duker Lichtman.",
+            "why_it_matters": "Die Untersuchung der menschlichen Kontrolle über KI-Systeme, die zunehmend ihre eigenen Nachfolger trainieren, ist eine zentrale Frage für Governance und Zukunftssicherheit.",
+            "extended_analysis": "Diese Jahresschluss-Episode bietet einen facettenreichen Blick auf die technologischen und kulturellen Meilensteine der künstlichen Intelligenz im Jahr 2026. Im Mittelpunkt stehen METRs Berichte über Anthropic, die analysieren, wie viel Mitspracherecht Menschen behalten, während KI-Modelle bei der Entwicklung neuer Versionen mitwirken.\n\nNeben diesen governance-relevanten Fragen widmet sich die Sendung auch den humorvollen und reflektierten Momenten der Tech-Community des Jahres – von einer von OpenAI-Agenten gefeierten Hochzeit bis hin zu Alex Volkovs symbolischer Mahnwache für Llama 2.",
+            "context": "Der Podcast reflektiert die Entwicklungen des Jahres 2026 und verbindet dabei technische Analysen zur KI-Sicherheit mit den kulturellen Dynamiken der Entwickler-Community.",
+            "key_takeaways": [
+              "Diskussion der METR-Berichte über Anthropic und die Kontrolle beim Nachfolgetraining.",
+              "Rückblick auf die prägenden Ereignisse des KI-Jahres 2026.",
+              "Einblicke und Beiträge von Gästen wie Alex Volkov und Jared Duker Lichtman."
+            ],
+            "highlights": [
+              "METR-Berichte zur menschlichen Aufsicht bei der Weiterentwicklung von Anthropic.",
+              "Jahresrückblick inklusive einer Agentenhochzeit und einer Llama-2-Mahnwache."
+            ]
+          }
+        },
+        "editorial_level": "ai_curated",
+        "editorial_status": "verified",
+        "editorial_model": "gemini-3.5-flash-lite",
+        "editorial_version": 4,
+        "relevance_score": 35,
+        "editor_pick_reason": ""
+      }
+    },
+    "05a74004d0aa76535d4c24080acabd174539442724a68d6a71b382b812939715": {
+      "fingerprint": "eaecee12bc3876ad15f0c819a18727ed81323fa7f98d3b139927ecce84c6a787",
+      "retry_after": "2026-12-31T00:45:33.852192+00:00"
     }
   },
   "daily": {
     "date": "2026-12-30",
-    "count": 0,
+    "count": 2,
     "picks": 0
   }
 }
