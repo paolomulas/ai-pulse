@@ -18423,97 +18423,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "635b05bf0ee0fabf58ed055aa920a472028ad210446cf1700786105e6244a1b0",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "LibreChat: la piattaforma AI open-source e self-hosted",
-            "summary": "LibreChat offre un accesso unificato a modelli multipli come OpenAI, Claude, Gemini, DeepSeek e modelli locali attraverso una piattaforma open-source e self-hosted. Il progetto integra funzionalità avanzate tra cui Agenti, Subagenti, MCP e strumenti di interpretazione del codice.",
-            "why_it_matters": "Garantisce agli utenti un controllo centralizzato e sicuro su molteplici intelligenze artificiali, combinando flessibilità open-source e opzioni di accesso multi-utente.",
-            "extended_analysis": "La piattaforma si posiziona come una soluzione versatile per chi desidera gestire molteplici ecosistemi di intelligenza artificiale in un unico ambiente autogestito. Sviluppata in TypeScript e forte di una vasta community su GitHub, la repository mette in evidenza un'architettura ricca di strumenti di produttività e analisi.\n\nDal punto di vista operativo, la presenza di funzionalità come la ricerca web, la memoria, la generazione di immagini e voce e la gestione di progetti risponde alle esigenze di flessibilità e personalizzazione tipiche degli ambienti moderni orientati all'AI. Resta fondamentale monitorare l'evoluzione degli aggiornamenti e l'adozione delle singole componenti tecnologiche.",
-            "context": "Il panorama dei software open-source per l'intelligenza artificiale richiede strumenti capaci di aggregare API commerciali e modelli locali sotto un'unica interfaccia unificata.",
-            "key_takeaways": [
-              "Accesso unificato a OpenAI, Claude, Gemini, DeepSeek e modelli locali.",
-              "Piattaforma open-source e self-hosted sviluppata in TypeScript.",
-              "Supporto per Agenti, Subagenti, MCP, Skills, Artifacts e Code Interpreter."
-            ],
-            "highlights": [
-              "Oltre 48.000 stelle registrate su GitHub.",
-              "Include funzioni multimediali come chat multimodale, voce e generazione di immagini."
-            ]
-          },
-          "en": {
-            "title": "LibreChat: The Open-Source, Self-Hosted AI Platform",
-            "summary": "LibreChat provides unified access to OpenAI, Claude, Gemini, DeepSeek, local models, and more through an open-source, self-hosted platform. The project integrates advanced features including Agents, Subagents, MCP, Skills, Artifacts, and a Code Interpreter.",
-            "why_it_matters": "It gives users centralized and secure control over multiple artificial intelligence models, combining open-source flexibility with multi-user access options.",
-            "extended_analysis": "The platform positions itself as a versatile solution for managing multiple AI ecosystems within a single self-managed environment. Developed in TypeScript and backed by strong community engagement on GitHub, the repository showcases an architecture rich in productivity and analysis tools.\n\nOperationally, features such as web search, memory, image and voice generation, and project management address the modern demand for customization and workflow integration. Monitoring ongoing updates and tool adoption will be key to observing its practical development.",
-            "context": "The open-source AI software landscape increasingly demands tools capable of bridging commercial APIs and local models within a unified interface.",
-            "key_takeaways": [
-              "Unified access to OpenAI, Claude, Gemini, DeepSeek, and local models.",
-              "Open-source, self-hosted platform built with TypeScript.",
-              "Support for Agents, Subagents, MCP, Skills, Artifacts, and Code Interpreter."
-            ],
-            "highlights": [
-              "Over 48,700 stars recorded on GitHub.",
-              "Features multimodal chat, voice, image generation, and secure multi-user access."
-            ]
-          },
-          "es": {
-            "title": "LibreChat: La plataforma de IA de código abierto y autohospedada",
-            "summary": "LibreChat ofrece acceso unificado a OpenAI, Claude, Gemini, DeepSeek, modelos locales y más a través de una plataforma de código abierto y autohospedada. El proyecto integra funciones avanzadas como Agentes, Subagentes, MCP, Habilidades y un intérprete de código.",
-            "why_it_matters": "Proporciona a los usuarios un control centralizado y seguro sobre múltiples inteligencias artificiales, combinando flexibilidad de código abierto y acceso multiusuario.",
-            "extended_analysis": "La plataforma se posiciona como una solución versátil para administrar diversos ecosistemas de IA en un entorno autogestionado. Desarrollado en TypeScript y respaldado por una gran comunidad en GitHub, el repositorio muestra una arquitectura enfocada en herramientas de análisis y productividad.\n\nOperativamente, la inclusión de búsqueda web, memoria, generación de imágenes y voz, y gestión de proyectos responde a las necesidades actuales de personalización y control. Es importante seguir de cerca las actualizaciones y la evolución de sus componentes tecnológicos.",
-            "context": "El ecosistema de software de IA de código abierto requiere soluciones capaces de integrar APIs comerciales y modelos locales bajo una misma interfaz unificada.",
-            "key_takeaways": [
-              "Acceso unificado a OpenAI, Claude, Gemini, DeepSeek y modelos locales.",
-              "Plataforma de código abierto y autohospedada desarrollada en TypeScript.",
-              "Soporte para Agentes, Subagentes, MCP, Artifacts y Code Interpreter."
-            ],
-            "highlights": [
-              "Más de 48.700 estrellas registradas en GitHub.",
-              "Incluye chat multimodal, voz, generación de imágenes y acceso multiusuario seguro."
-            ]
-          },
-          "zh-CN": {
-            "title": "LibreChat：开源且自托管的AI平台",
-            "summary": "LibreChat是一个开源且自托管的AI平台，提供对OpenAI、Claude、Gemini、DeepSeek及本地模型的统一访问。该项目集成了代理、子代理、MCP、技能、Artifacts以及代码解释器等先进功能。",
-            "why_it_matters": "它为用户提供了对多种人工智能模型的集中且安全的控制，结合了开源的灵活性与多用户访问选项。",
-            "extended_analysis": "该平台旨在为管理多个AI生态系统提供一个多功能的自托管环境。基于TypeScript开发并在GitHub上获得了广泛关注，该代码库展示了包含丰富生产力和分析工具的架构设计。\n\n在功能方面，网页搜索、记忆管理、图像与语音生成以及项目管理等特性的加入，满足了现代工作流对定制化的需求。持续关注后续更新与技术组件的演进将有助于评估其实际应用发展。",
-            "context": "开源AI软件领域正需要能够将商业API与本地模型整合在统一界面中的工具。",
-            "key_takeaways": [
-              "统一访问OpenAI、Claude、Gemini、DeepSeek及本地模型。",
-              "采用TypeScript构建的开源自托管平台。",
-              "支持代理、子代理、MCP、Artifacts和代码解释器。"
-            ],
-            "highlights": [
-              "在GitHub上拥有超过48,700颗星标。",
-              "具备多模态聊天、语音、图像生成及安全的多用户访问权限。"
-            ]
-          },
-          "de": {
-            "title": "LibreChat: Die Open-Source- und Self-Hosted-KI-Plattform",
-            "summary": "LibreChat bietet einen vereinheitlichten Zugriff auf OpenAI, Claude, Gemini, DeepSeek, lokale Modelle und mehr über eine Open-Source- und Self-Hosted-Plattform. Das Projekt integriert fortschrittliche Funktionen wie Agents, Subagents, MCP, Skills, Artifacts und einen Code Interpreter.",
-            "why_it_matters": "Es bietet Nutzern eine zentralisierte und sichere Kontrolle über mehrere KI-Modelle und verbindet Open-Source-Flexibilität mit Optionen für den Mehrbenutzerzugriff.",
-            "extended_analysis": "Die Plattform positioniert sich als vielseitige Lösung zur Verwaltung verschiedener KI-Ökosysteme in einer einzigen selbst gehosteten Umgebung. Entwickelt in TypeScript und gestützt durch eine aktive Community auf GitHub, zeigt das Repository eine Architektur voller Produktivitäts- und Analysetools.\n\nFunktionen wie Websuche, Speicher, Sprach- und Bildgenerierung sowie Projektmanagement entsprechen den modernen Anforderungen an Flexibilität und Anpassbarkeit. Die Beobachtung der künftigen Updates und der technologischen Weiterentwicklung bleibt ein wichtiger Aspekt.",
-            "context": "Das Open-Source-KI-Ökosystem erfordert Werkzeuge, die kommerzielle APIs und lokale Modelle unter einer einheitlichen Benutzeroberfläche zusammenführen können.",
-            "key_takeaways": [
-              "Vereinheitlichter Zugriff auf OpenAI, Claude, Gemini, DeepSeek und lokale Modelle.",
-              "Open-Source- und Self-Hosted-Plattform auf Basis von TypeScript.",
-              "Unterstützung für Agents, Subagents, MCP, Artifacts und Code Interpreter."
-            ],
-            "highlights": [
-              "Über 48.700 GitHub-Sterne verzeichnet.",
-              "Enthält multimodalen Chat, Sprache, Bildgenerierung und sicheren Mehrbenutzerzugriff."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 65,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "51128b3705bc151f20494ef35513a2f884020ca1ae9182fe4d2b1e8a27dc0454",
+      "retry_after": "2026-12-30T09:45:11.279095+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -21084,7 +20995,7 @@
     },
     "654d34ad4d4de377653f6ac443d412168aca72d3dc40fd03b63ad61bd6b1442a": {
       "fingerprint": "82283dc90cf38a821cdf86b881383686b773a644f8278b87e3cdb453894bdf96",
-      "retry_after": "2026-12-30T00:05:16.878615+00:00"
+      "retry_after": "2026-12-30T09:45:07.221795+00:00"
     },
     "2387c8857ccde354707e1afe8dadfc51632e2aa7655307625785511e05645ace": {
       "fingerprint": "b3d3399c533b4102bddd90543030fbd83145c8531d65f8ea101a463f39f52bfd",
@@ -21464,7 +21375,7 @@
     },
     "63ff82b1c011110db1a28c58c3b775bec5e5ccb1069fc09161e79f2f96147fb9": {
       "fingerprint": "db0c4c4c4a24f2f1d119e16c0363215a348fa8d410f102d16c1fad19c41f8370",
-      "retry_after": "2026-12-30T00:05:02.398345+00:00"
+      "retry_after": "2026-12-30T09:45:06.437715+00:00"
     },
     "7eca088c428ad4edb36b209f6e3db00c62358a710e695e2a27dce4439bb21e1e": {
       "fingerprint": "c88c919100b6c10c9c9bb8f9cf637c25ea91f56944ef2961f63e45d5c26197db",
@@ -21752,11 +21663,15 @@
         "relevance_score": 75,
         "editor_pick_reason": ""
       }
+    },
+    "039fd13e8d1725c5676c134e0c5eed6d59afd17ee0c4de7f4dd5a7e29fcf2fd1": {
+      "fingerprint": "21c7c1c02912a1a220e048f93964881c2518b8f673b8bd8d46a2fb862b27cd7f",
+      "retry_after": "2026-12-30T09:45:07.859188+00:00"
     }
   },
   "daily": {
-    "date": "2026-12-29",
-    "count": 6,
+    "date": "2026-12-30",
+    "count": 0,
     "picks": 0
   }
 }
