@@ -18512,8 +18512,8 @@
       }
     },
     "afef75d2fc43212ba48c2a3cfb3f68eaee18c50873036f160dc0b4c6f77439d2": {
-      "fingerprint": "9dcfff1162c796dadd80ba09b83740d806d2bc752f5ae989c00e6d3f54618b96",
-      "retry_after": "2027-01-02T09:29:52.928520+00:00"
+      "fingerprint": "da10c952f6ca5a169c030e6b9f20ea12a15a7adba37c30570ffa70c32fa183c7",
+      "retry_after": "2027-01-02T16:52:02.955486+00:00"
     },
     "52142e77b878dee970a9b815b348a48182ea8d23a7a5abcc97aace7469fb5a0a": {
       "fingerprint": "c70154e7a1f6c491e2543411338c21d56cf574a2a5763779311aba6e03170ec3",
@@ -22300,97 +22300,8 @@
       }
     },
     "05a74004d0aa76535d4c24080acabd174539442724a68d6a71b382b812939715": {
-      "fingerprint": "f904fbeada4c9c493d24b489eec903b780fbff2673c2fdf9a47d52aeea959300",
-      "editorial": {
-        "editorial": {
-          "it": {
-            "title": "GitHub: Text-to-CAD per progettare parti con l'IA",
-            "summary": "Il progetto open source text-to-cad su GitHub consente di progettare prodotti fisici e componenti meccanici utilizzando l'intelligenza artificiale. Tramite script Python automatizzati, il sistema traduce le richieste testuali in modelli tridimensionali visualizzabili.",
-            "why_it_matters": "Questo approccio mira a semplificare la prototipazione e il disegno meccanico, integrando l'intelligenza artificiale direttamente nei flussi di lavoro di ingegneria e robotica.",
-            "extended_analysis": "La repository ospita un sistema orientato alla creazione di prodotti fisici mediante comandi testuali e agenti software. La documentazione indica che il software genera modelli scrivendo script in Python, eseguendoli per costruire la struttura geometrica e visualizzandola tramite strumenti dedicati.\n\nIl progetto evidenzia una crescente convergenza tra linguaggi di programmazione, agenti automatizzati e modellazione parametrica tradizionale, aprendo nuove prospettive per la progettazione assistita.",
-            "context": "L'integrazione tra intelligenza artificiale e strumenti di progettazione CAD rappresenta un'area di sviluppo molto attiva, volta a ridurre le barriere tecniche nella creazione di componenti fisici.",
-            "key_takeaways": [
-              "Progettazione di oggetti fisici tramite input testuali e intelligenza artificiale.",
-              "Generazione automatica di modelli attraverso script Python eseguibili.",
-              "Integrazione con diversi ambienti di sviluppo e agenti software."
-            ],
-            "highlights": [
-              "Progetto ospitato su GitHub sotto licenza MIT.",
-              "Supporto per formati e concetti legati a CAD, STEP e robotica."
-            ]
-          },
-          "en": {
-            "title": "GitHub: Text-to-CAD for AI-Driven Physical Design",
-            "summary": "The text-to-cad open source repository on GitHub lets users design physical products and mechanical parts using artificial intelligence. The system translates text descriptions into 3D models by generating and executing Python scripts.",
-            "why_it_matters": "This project bridges natural language processing and computer-aided design, potentially streamlining prototyping and engineering workflows for developers and designers.",
-            "extended_analysis": "The repository provides tools to create physical products using text instructions and software agents. According to the available documentation, the workflow writes models as Python scripts, executes them to build the geometry, and renders the result in an interactive viewer.\n\nSuch integrations reflect the broader trend of incorporating generative code agents into specialized engineering domains, moving from standard software development to physical hardware generation.",
-            "context": "Combining generative AI with traditional mechanical engineering workflows highlights an ongoing push toward automated, script-based parametric design.",
-            "key_takeaways": [
-              "Design physical products and parts using AI and text instructions.",
-              "Automated generation of 3D models via underlying Python scripts.",
-              "Compatibility with various software agents and development setups."
-            ],
-            "highlights": [
-              "Hosted on GitHub under an MIT license.",
-              "Focuses on mechanical engineering, robotics, and CAD formats."
-            ]
-          },
-          "es": {
-            "title": "GitHub: Text-to-CAD para diseñar piezas físicas con IA",
-            "summary": "El repositorio de código abierto text-to-cad en GitHub permite diseñar productos físicos y componentes mecánicos mediante inteligencia artificial. El sistema traduce descripciones textuales en modelos tridimensionales utilizando scripts de Python.",
-            "why_it_matters": "Esta iniciativa busca simplificar la creación de prototipos y el diseño mecánico, conectando las instrucciones de lenguaje natural con entornos de ingeniería asistida por computadora.",
-            "extended_analysis": "La herramienta está diseñada para interactuar con agentes de software y traducir indicaciones de texto en objetos físicos. La documentación detalla que el proceso redacta modelos como scripts de Python, los ejecuta para generar la geometría y los muestra en un visor.\n\nEste desarrollo ilustra cómo los flujos de trabajo basados en agentes de código buscan expandirse más allá del software tradicional hacia la ingeniería de hardware y la robótica.",
-            "context": "La convergencia entre la inteligencia artificial conversacional y el diseño paramétrico abre nuevas vías para la automatización en la ingeniería mecánica.",
-            "key_takeaways": [
-              "Diseño de productos físicos mediante inteligencia artificial y texto.",
-              "Creación de modelos a través de la ejecución de scripts en Python.",
-              "Integración con diferentes entornos de agentes de software."
-            ],
-            "highlights": [
-              "Proyecto disponible en GitHub bajo licencia MIT.",
-              "Orientado a CAD, ingeniería mecánica y robótica."
-            ]
-          },
-          "zh-CN": {
-            "title": "GitHub：Text-to-CAD利用AI设计物理产品",
-            "summary": "GitHub上的开源项目text-to-cad允许用户通过人工智能设计物理产品和机械部件。该系统将文本描述转化为Python脚本并执行，从而生成可供查看的三维模型。",
-            "why_it_matters": "该项目展示了自然语言处理与计算机辅助设计的结合，旨在简化工程设计与原型开发的工作流程。",
-            "extended_analysis": "该仓库提供了一套利用软件代理和文本指令创建物理产品的工具。根据公开文档，系统通过编写Python脚本来构建几何模型，并在查看器中呈现结果。\n\n这类工具反映了代码生成代理向机械工程和硬件设计领域延伸的技术趋势，为参数化设计带来了新的可能性。",
-            "context": "将生成式人工智能引入工程和CAD领域，是当前探索自动化设计和硬件开发的重要方向。",
-            "key_takeaways": [
-              "通过文本提示和AI设计物理产品及零件。",
-              "自动生成并执行Python脚本以构建3D模型。",
-              "支持多种开发环境与软件代理。"
-            ],
-            "highlights": [
-              "托管于GitHub平台并采用MIT开源许可证。",
-              "涵盖CAD、机械工程与机器人技术相关领域。"
-            ]
-          },
-          "de": {
-            "title": "GitHub: Text-to-CAD für KI-gestütztes Produktdesign",
-            "summary": "Das Open-Source-Repository text-to-cad auf GitHub ermöglicht das Design physischer Produkte und mechanischer Teile mithilfe von Künstlicher Intelligenz. Das System übersetzt Texteingaben in Python-Skripte, um dreidimensionale Modelle zu erstellen.",
-            "why_it_matters": "Das Projekt verbindet natürliche Sprachverarbeitung mit computergestütztem Design und bietet neue Ansätze zur Beschleunigung von Prototypenbau und Ingenieursworkflows.",
-            "extended_analysis": "Die Repository-Dokumentation beschreibt ein System, das physische Produkte über Textanweisungen und Software-Agenten erstellt. Dabei werden Modelle als Python-Skripte geschrieben, ausgeführt und in einem Viewer dargestellt.\n\nSolche Werkzeuge verdeutlichen das Bestreben, generative KI-Agenten über die traditionelle Softwareentwicklung hinaus in technische Fachbereiche wie Maschinenbau und Robotik zu integrieren.",
-            "context": "Die Verbindung von generativer KI und CAD-Technologien spiegelt den anhaltenden Trend zur Automatisierung im Bereich des parametrischen Designs wider.",
-            "key_takeaways": [
-              "Entwurf physischer Bauteile durch textbasierte KI-Anweisungen.",
-              "Automatische Modellerstellung über ausführbare Python-Skripte.",
-              "Integration in verschiedene Software-Entwicklungsumgebungen."
-            ],
-            "highlights": [
-              "Auf GitHub unter einer MIT-Lizenz veröffentlicht.",
-              "Fokus auf CAD, Maschinenbau und Robotik."
-            ]
-          }
-        },
-        "editorial_level": "ai_curated",
-        "editorial_status": "verified",
-        "editorial_model": "gemini-3.5-flash-lite",
-        "editorial_version": 4,
-        "relevance_score": 42,
-        "editor_pick_reason": ""
-      }
+      "fingerprint": "d748b5cf73754a434227950be64a413b8327c4a2f84503131087e294255d74a8",
+      "retry_after": "2027-01-02T16:52:02.890874+00:00"
     },
     "e1200f4444a1e7d62fa8fe022d5d2ef5eef8ddf48f0cfe17b34a2084e2083c02": {
       "fingerprint": "cee56c96954f9181323281667e80cc224908f2208421e54fe356a6bdc8179094",
@@ -22588,7 +22499,7 @@
     },
     "ebc4c32ab7f8f0df338a1c8d865857a5a7c135b1a36fe80174718c2efb74c77f": {
       "fingerprint": "1b915c18a934579d129a35fb5b30f5e4f3c685d3bcd7fa7dccff7be3e94e6cb5",
-      "retry_after": "2027-01-02T09:29:47.344734+00:00"
+      "retry_after": "2027-01-02T16:52:02.536949+00:00"
     },
     "9e23a0f69ef60fff4dd76cc111ec7dc510b20e701846fdf19afeec1bae397fac": {
       "fingerprint": "dbddd26115b7357d9df595c3cf7f8d43856e082defc7e98917f3245350962f66",
@@ -22686,6 +22597,10 @@
     "3b620d37be82dbdfc9191639f40b31d958ca3cf63f26acf3c169a83a5b70ae71": {
       "fingerprint": "402519bafcb1cca80a8a467bc74d8f9601ec224f0beff2996489aafdadde46a9",
       "retry_after": "2027-01-02T09:29:52.862189+00:00"
+    },
+    "abfe8c4bddf8ff6c90e1b39bfce91f670f40bbe2077156198d0dc6845dd59c9d": {
+      "fingerprint": "9de290fcee4baff7c8b3331d0218f38a508500fb36fde2ba9581715b80614b67",
+      "retry_after": "2027-01-02T16:52:02.588683+00:00"
     }
   },
   "daily": {
